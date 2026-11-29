@@ -3507,7 +3507,14 @@
     "MUX BROADBAND (PRIVATE) LIMITED": "AS141421",
     "PT Nawasena Andalan Indonesia": "AS152426",
     "Suzuka Cable Co.,Ltd": "AS9997",
-    "KIBI Cable Television Co.,Ltd.": "AS37908"
+    "KIBI Cable Television Co.,Ltd.": "AS37908",
+    "Amazon Data Services European Sovereign Cloud GmbH": "AS214101",
+    "Topica LLC, Internet Service Provider,Ulaanbaatar, Mongolia": "AS10109",
+    "PT PATRIA LINTAS JAYA": "AS139365",
+    "JSC Elektrosvyaz": "AS44391",
+    "Telenet Ltd.": "AS49136",
+    "Limited Liability Company MVM Technology": "AS41349",
+    "Distributel Communications Limited": "AS11814"
   },
   "asn_to_isp": {
     "AS10001": "Mics Network Corporation",
@@ -6946,7 +6953,16 @@
     "AS39486": "HostRoyale Technologies Pvt Ltd",
     "AS29194": "MTS PJSC",
     "AS9997": "Suzuka Cable Co.,Ltd",
-    "AS37908": "KIBI Cable Television Co.,Ltd."
+    "AS37908": "KIBI Cable Television Co.,Ltd.",
+    "AS214101": "Amazon Data Services European Sovereign Cloud GmbH",
+    "AS42244": "eServer s.r.o.",
+    "AS10109": "Topica LLC, Internet Service Provider,Ulaanbaatar, Mongolia",
+    "AS139365": "PT PATRIA LINTAS JAYA",
+    "AS44391": "JSC Elektrosvyaz",
+    "AS49136": "Telenet Ltd.",
+    "AS41349": "Limited Liability Company MVM Technology",
+    "AS11814": "Distributel Communications Limited",
+    "AS23578": "SK Broadband Co Ltd"
   },
   "asn_to_net_type": {
     "AS10001": "isp",
@@ -11378,6 +11394,15 @@
     "AS39486": "datacenter",
     "AS29194": "isp",
     "AS9997": "isp",
-    "AS37908": "isp"
+    "AS37908": "isp",
+    "AS214101": "datacenter",
+    "AS42244": "datacenter",
+    "AS10109": "isp",
+    "AS139365": "isp",
+    "AS44391": "isp",
+    "AS49136": "isp",
+    "AS41349": "education",
+    "AS11814": "isp",
+    "AS23578": "isp"
   }
 }

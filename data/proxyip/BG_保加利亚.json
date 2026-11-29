@@ -22,6 +22,28 @@
     "source": "@danfeng_chat"
   },
   {
+    "proxy": "185.240.147.103:2053",
+    "ip": "185.240.147.103",
+    "port": 2053,
+    "tls": true,
+    "clientIp": "185.240.147.103",
+    "clientIps": [
+      "185.240.147.103"
+    ],
+    "clientIpv4": "185.240.147.103",
+    "clientIpv6": "",
+    "dual_stack": false,
+    "country": "BG",
+    "country_name": "保加利亚",
+    "country_cn": "保加利亚",
+    "country_emoji": "🇧🇬",
+    "asn": "51582",
+    "asOrganization": "Cifrova Kabelna Korporacia EOOD",
+    "isp": "Cifrova Kabelna Korporacia EOOD",
+    "net_type": "isp",
+    "source": "@cmliussss_all"
+  },
+  {
     "proxy": "83.228.117.233:443",
     "ip": "83.228.117.233",
     "port": 443,
@@ -86,27 +108,5 @@
     "isp": "2E TELEKOMUNIKASYON LTD STI",
     "net_type": "isp",
     "source": "@otcjlq"
-  },
-  {
-    "proxy": "185.240.147.103:2053",
-    "ip": "185.240.147.103",
-    "port": 2053,
-    "tls": true,
-    "clientIp": "185.240.147.103",
-    "clientIps": [
-      "185.240.147.103"
-    ],
-    "clientIpv4": "185.240.147.103",
-    "clientIpv6": "",
-    "dual_stack": false,
-    "country": "BG",
-    "country_name": "保加利亚",
-    "country_cn": "保加利亚",
-    "country_emoji": "🇧🇬",
-    "asn": "51582",
-    "asOrganization": "Cifrova Kabelna Korporacia EOOD",
-    "isp": "Cifrova Kabelna Korporacia EOOD",
-    "net_type": "isp",
-    "source": "@cmliussss_all"
   }
 ]
