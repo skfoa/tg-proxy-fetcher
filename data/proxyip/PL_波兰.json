@@ -22,16 +22,16 @@
     "source": "@cmliussss_all"
   },
   {
-    "proxy": "212.127.90.93:443",
-    "ip": "212.127.90.93",
+    "proxy": "212.127.90.140:443",
+    "ip": "212.127.90.140",
     "port": 443,
     "tls": true,
-    "clientIp": "2a01:96e0:0:545:1::fc",
+    "clientIp": "212.127.90.140",
     "clientIps": [
-      "2a01:96e0:0:545:1::fc"
+      "212.127.90.140"
     ],
-    "clientIpv4": "",
-    "clientIpv6": "2a01:96e0:0:545:1::fc",
+    "clientIpv4": "212.127.90.140",
+    "clientIpv6": "",
     "dual_stack": false,
     "country": "PL",
     "country_name": "波兰",
@@ -44,16 +44,16 @@
     "source": "@danfeng_chat"
   },
   {
-    "proxy": "212.127.90.140:443",
-    "ip": "212.127.90.140",
+    "proxy": "212.127.90.93:443",
+    "ip": "212.127.90.93",
     "port": 443,
     "tls": true,
-    "clientIp": "212.127.90.140",
+    "clientIp": "2a01:96e0:0:545:1::fc",
     "clientIps": [
-      "212.127.90.140"
+      "2a01:96e0:0:545:1::fc"
     ],
-    "clientIpv4": "212.127.90.140",
-    "clientIpv6": "",
+    "clientIpv4": "",
+    "clientIpv6": "2a01:96e0:0:545:1::fc",
     "dual_stack": false,
     "country": "PL",
     "country_name": "波兰",
