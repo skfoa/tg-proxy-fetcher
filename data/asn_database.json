@@ -3534,7 +3534,20 @@
     "PT Trans Link Internasional": "AS153803",
     "XYBER WAVE TRADE & MARKETING - FZCO": "AS217987",
     "EVEREST TV AND RADIO COMPANY LLC": "AS49223",
-    "Pioneer Connect": "AS398777"
+    "Pioneer Connect": "AS398777",
+    "EXONHOST": "AS139016",
+    "Sapinet SAS": "AS39421",
+    "HongKong IRAY Technology Co., Ltd.": "AS213347",
+    "PT Elemen Jaringan Nusantara": "AS152830",
+    "ManagedWay": "AS53292",
+    "JSC \"Severen-Telecom\"": "AS6858",
+    "eSited Solutions": "AS22552",
+    "Glide Student & Residential Limited": "AS42689",
+    "Hawaiian Telcom Services Company, Inc.": "AS36149",
+    "Beidou LTD": "AS152611",
+    "Bel Air Internet, LLC": "AS23316",
+    "Metronet": "AS30600",
+    "Tokyo Bay Network Co.,Ltd.": "AS131916"
   },
   "asn_to_isp": {
     "AS10001": "Mics Network Corporation",
@@ -7002,7 +7015,21 @@
     "AS153803": "PT Trans Link Internasional",
     "AS217987": "XYBER WAVE TRADE & MARKETING - FZCO",
     "AS49223": "EVEREST TV AND RADIO COMPANY LLC",
-    "AS398777": "Pioneer Connect"
+    "AS398777": "Pioneer Connect",
+    "AS139016": "EXONHOST",
+    "AS39421": "Sapinet SAS",
+    "AS213347": "HongKong IRAY Technology Co., Ltd.",
+    "AS152830": "PT Elemen Jaringan Nusantara",
+    "AS53292": "ManagedWay",
+    "AS6858": "JSC \"Severen-Telecom\"",
+    "AS22552": "eSited Solutions",
+    "AS42689": "Glide Student & Residential Limited",
+    "AS36149": "Hawaiian Telcom Services Company, Inc.",
+    "AS152611": "Beidou LTD",
+    "AS23316": "Bel Air Internet, LLC",
+    "AS30600": "Metronet",
+    "AS52207": "JSC \"ER-Telecom Holding\"",
+    "AS131916": "Tokyo Bay Network Co.,Ltd."
   },
   "asn_to_net_type": {
     "AS10001": "isp",
@@ -11463,6 +11490,20 @@
     "AS153803": "isp",
     "AS217987": "datacenter",
     "AS49223": "isp",
-    "AS398777": "isp"
+    "AS398777": "isp",
+    "AS139016": "datacenter",
+    "AS39421": "datacenter",
+    "AS213347": "datacenter",
+    "AS152830": "isp",
+    "AS53292": "datacenter",
+    "AS6858": "isp",
+    "AS22552": "datacenter",
+    "AS42689": "isp",
+    "AS36149": "isp",
+    "AS152611": "datacenter",
+    "AS23316": "isp",
+    "AS30600": "isp",
+    "AS52207": "isp",
+    "AS131916": "isp"
   }
 }
