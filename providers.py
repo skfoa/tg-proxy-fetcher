@@ -3175,8 +3175,8 @@ def save_proxies_by_protocol(rows: list, output_dir: str = "data/proxies") -> di
                 u = urllib.parse.urlparse(url)
                 row_dict["host"] = u.hostname or ""
                 row_dict["port"] = u.port or ""
-                row_dict.setdefault("user", u.username or "")
-                row_dict.setdefault("pwd", u.password or "")
+                row_dict.setdefault("user", urllib.parse.unquote(u.username) if u.username else "")
+                row_dict.setdefault("pwd", urllib.parse.unquote(u.password) if u.password else "")
             except Exception:
                 row_dict["host"] = ""
                 row_dict["port"] = ""
@@ -3288,8 +3288,8 @@ def save_proxies_csv(rows: list, csv_path: str = "data/proxies.csv") -> int:
                 u = urllib.parse.urlparse(url)
                 row_dict["host"] = u.hostname or ""
                 row_dict["port"] = u.port or ""
-                row_dict.setdefault("user", u.username or "")
-                row_dict.setdefault("pwd", u.password or "")
+                row_dict.setdefault("user", urllib.parse.unquote(u.username) if u.username else "")
+                row_dict.setdefault("pwd", urllib.parse.unquote(u.password) if u.password else "")
             except Exception:
                 row_dict["host"] = ""
                 row_dict["port"] = ""

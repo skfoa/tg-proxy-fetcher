@@ -851,6 +851,32 @@ class TestProxiesVerifyTransientErrorsAndFallback(unittest.IsolatedAsyncioTestCa
             self.assertEqual(saved[0]["host"], "73.0.0.10")
             self.assertIn("AS7922", saved[0]["asn"])
 
+    def test_parse_proxy_url_unquotes_percent_encoded_credentials_and_avoids_double_encoding(self):
+        raw_url = "https://abc%2Fdef%3D:ghi%2Bjkl%3D%3D@proxy.example.com:1443"
+        parsed = proxies_verify.parse_proxy_url(raw_url)
+        self.assertIsNotNone(parsed)
+        self.assertEqual(parsed["url"], raw_url)
+        self.assertEqual(parsed["user"], "abc/def=")
+        self.assertEqual(parsed["pwd"], "ghi+jkl==")
+
+        rebuilt = proxies_verify.build_proxy_url_for_cf(
+            parsed["proto"], parsed["host"], parsed["port"], parsed["user"], parsed["pwd"]
+        )
+        self.assertEqual(rebuilt, raw_url)
+        self.assertNotIn("%25", rebuilt)
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            providers.save_proxies_by_protocol(
+                [{"url": raw_url, "proto": "https", "fail_count": 0, "delay_ms": 120, "source": "@user"}],
+                tmpdir,
+            )
+            with open(os.path.join(tmpdir, "https.json"), "r", encoding="utf-8") as f:
+                exported = json.load(f)
+            self.assertEqual(len(exported), 1)
+            self.assertEqual(exported[0]["proxy"], raw_url)
+            self.assertEqual(exported[0]["ip"], "proxy.example.com")
+            self.assertEqual(exported[0]["port"], 1443)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -311,7 +311,7 @@ def build_proxy_url_for_cf(proto: str, host: str, port: int, user: str | None = 
     """构建用于 Cloudflare Worker 代理检测的完整 URL (包含可选认证信息与 IPv6 括弧)"""
     auth_part = ""
     if user and pwd:
-        auth_part = f"{urllib.parse.quote(str(user))}:{urllib.parse.quote(str(pwd))}@"
+        auth_part = f"{urllib.parse.quote(str(user), safe='')}:{urllib.parse.quote(str(pwd), safe='')}@"
     h = f"[{host}]" if (":" in host and not host.startswith("[")) else host
     return f"{proto}://{auth_part}{h}:{port}"
 
@@ -1689,8 +1689,8 @@ def parse_proxy_url(url: str) -> dict | None:
             "proto": u.scheme.lower(),
             "host": u.hostname,
             "port": u.port,
-            "user": u.username or "",
-            "pwd": u.password or "",
+            "user": urllib.parse.unquote(u.username) if u.username else "",
+            "pwd": urllib.parse.unquote(u.password) if u.password else "",
             "delay_ms": 0,
             "fail_count": 0,
             "status": "pending",
