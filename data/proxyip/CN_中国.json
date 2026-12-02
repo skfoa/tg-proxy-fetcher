@@ -22,28 +22,6 @@
     "source": "@danfeng_chat"
   },
   {
-    "proxy": "202.163.9.195:443",
-    "ip": "202.163.9.195",
-    "port": 443,
-    "tls": true,
-    "clientIp": "58.251.139.192",
-    "clientIps": [
-      "58.251.139.192"
-    ],
-    "clientIpv4": "58.251.139.192",
-    "clientIpv6": "",
-    "dual_stack": false,
-    "country": "CN",
-    "country_name": "中国",
-    "country_cn": "中国",
-    "country_emoji": "🇨🇳",
-    "asn": "17623",
-    "asOrganization": "China Unicom Guangdong province network",
-    "isp": "China Unicom Guangdong province network",
-    "net_type": "isp",
-    "source": "@danfeng2"
-  },
-  {
     "proxy": "139.177.244.53:443",
     "ip": "139.177.244.53",
     "port": 443,
@@ -62,6 +40,28 @@
     "asn": "4134",
     "asOrganization": "China Telecom",
     "isp": "China Telecom",
+    "net_type": "isp",
+    "source": "@danfeng2"
+  },
+  {
+    "proxy": "202.163.9.195:443",
+    "ip": "202.163.9.195",
+    "port": 443,
+    "tls": true,
+    "clientIp": "58.251.139.192",
+    "clientIps": [
+      "58.251.139.192"
+    ],
+    "clientIpv4": "58.251.139.192",
+    "clientIpv6": "",
+    "dual_stack": false,
+    "country": "CN",
+    "country_name": "中国",
+    "country_cn": "中国",
+    "country_emoji": "🇨🇳",
+    "asn": "17623",
+    "asOrganization": "China Unicom Guangdong province network",
+    "isp": "China Unicom Guangdong province network",
     "net_type": "isp",
     "source": "@danfeng2"
   }
