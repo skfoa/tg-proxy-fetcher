@@ -1,489 +1,497 @@
 ﻿url,proto,host,port,delay_ms,fail_count,status,colo,country,egress_ip,asn,isp,net_type,first_seen,source
-sstp://vpn:vpn@laud.opengw.net:443,sstp,laud.opengw.net,443,560,0,alive,-,JP,115.179.206.241,AS2519 ARTERIA Networks Corporation,ARTERIA Networks Corporation,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn748539980.opengw.net:1717,sstp,vpn748539980.opengw.net,1717,586,0,alive,-,JP,60.93.7.71,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-16 08:16:14,vpngate
-sstp://vpn:vpn@vpn636051265.opengw.net:1595,sstp,vpn636051265.opengw.net,1595,612,0,alive,-,JP,125.14.137.233,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn379858910.opengw.net:1224,sstp,vpn379858910.opengw.net,1224,618,0,alive,-,JP,126.115.253.212,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn808136125.opengw.net:1772,sstp,vpn808136125.opengw.net,1772,636,0,alive,-,JP,118.153.226.74,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn801875041.opengw.net:1382,sstp,vpn801875041.opengw.net,1382,699,0,alive,-,US,74.83.248.218,AS6181 CINCINNATI BELL,CINCINNATI BELL,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn179014998.opengw.net:1578,sstp,vpn179014998.opengw.net,1578,790,0,alive,-,US,68.224.150.59,AS22773 Cox Communications Inc.,Cox Communications Inc.,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn396939205.opengw.net:1797,sstp,vpn396939205.opengw.net,1797,791,0,alive,-,CA,181.200.8.158,AS5769 Videotron Ltee,Videotron Ltee,isp,2026-11-18 08:16:22,vpngate
-sstp://vpn:vpn@vpn354406831.opengw.net:1783,sstp,vpn354406831.opengw.net,1783,862,0,alive,-,VN,113.22.203.149,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn917374884.opengw.net:1822,sstp,vpn917374884.opengw.net,1822,891,0,alive,-,JP,218.226.0.144,"AS9997 Suzuka Cable Co.,Ltd","Suzuka Cable Co.,Ltd",isp,2026-11-28 08:16:36,vpngate
-sstp://vpn:vpn@vpn106798950.opengw.net:1688,sstp,vpn106798950.opengw.net,1688,1018,0,alive,-,JP,118.240.49.38,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn371090610.opengw.net:1605,sstp,vpn371090610.opengw.net,1605,1035,0,alive,-,JP,58.87.159.9,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-22 08:16:43,vpngate
-sstp://vpn:vpn@vpn500270442.opengw.net:1361,sstp,vpn500270442.opengw.net,1361,1038,0,alive,-,JP,121.109.224.163,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-09 14:39:00,vpngate
-sstp://vpn:vpn@vpn357871887.opengw.net:1938,sstp,vpn357871887.opengw.net,1938,1040,0,alive,-,KR,175.205.4.66,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn129214879.opengw.net:1767,sstp,vpn129214879.opengw.net,1767,1040,0,alive,-,JP,59.138.218.10,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-12 15:18:03,vpngate
-sstp://vpn:vpn@vpn604676767.opengw.net:1463,sstp,vpn604676767.opengw.net,1463,1053,0,alive,-,JP,180.28.85.203,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn711674780.opengw.net:1603,sstp,vpn711674780.opengw.net,1603,1054,0,alive,-,JP,124.32.30.64,AS17506 ARTERIA Networks Corporation,ARTERIA Networks Corporation,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn750706241.opengw.net:1995,sstp,vpn750706241.opengw.net,1995,1056,0,alive,-,JP,118.104.101.56,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn673622597.opengw.net:1592,sstp,vpn673622597.opengw.net,1592,1056,0,alive,-,JP,60.121.223.189,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn468833361.opengw.net:1259,sstp,vpn468833361.opengw.net,1259,1058,0,alive,-,JP,60.108.251.162,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn329987705.opengw.net:1483,sstp,vpn329987705.opengw.net,1483,1059,0,alive,-,JP,120.74.54.109,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn320780275.opengw.net:1754,sstp,vpn320780275.opengw.net,1754,1059,0,alive,-,JP,182.169.5.250,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-17 08:16:24,vpngate
-sstp://vpn:vpn@vpn137812529.opengw.net:1240,sstp,vpn137812529.opengw.net,1240,1062,0,alive,-,JP,218.228.192.151,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn438625619.opengw.net:1843,sstp,vpn438625619.opengw.net,1843,1064,0,alive,-,JP,101.142.251.35,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-08 14:06:45,vpngate
-sstp://vpn:vpn@vpn177768996.opengw.net:1635,sstp,vpn177768996.opengw.net,1635,1065,0,alive,-,JP,221.44.173.56,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-20 08:16:22,@otcjlq
-sstp://vpn:vpn@vpn736504438.opengw.net:1834,sstp,vpn736504438.opengw.net,1834,1065,0,alive,-,JP,126.103.157.140,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-10-14 12:57:52,vpngate
-sstp://vpn:vpn@vpn389621244.opengw.net:1338,sstp,vpn389621244.opengw.net,1338,1066,0,alive,-,JP,124.219.147.24,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn853382218.opengw.net:1554,sstp,vpn853382218.opengw.net,1554,1074,0,alive,-,JP,14.133.214.98,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn953960224.opengw.net:1223,sstp,vpn953960224.opengw.net,1223,1075,0,alive,-,JP,106.173.94.75,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-10-13 14:49:54,vpngate
-sstp://vpn:vpn@vpn630461743.opengw.net:1378,sstp,vpn630461743.opengw.net,1378,1075,0,alive,-,JP,223.133.135.144,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-05 14:53:11,vpngate
-sstp://vpn:vpn@vpn579453483.opengw.net:1730,sstp,vpn579453483.opengw.net,1730,1082,0,alive,-,JP,111.169.157.96,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn679769325.opengw.net:1701,sstp,vpn679769325.opengw.net,1701,1083,0,alive,-,JP,183.77.92.122,"AS4685 ASAHI Net, Inc.","ASAHI Net, Inc.",isp,2026-11-16 08:16:14,vpngate
-sstp://vpn:vpn@vpn576080304.opengw.net:1901,sstp,vpn576080304.opengw.net,1901,1084,0,alive,-,JP,126.145.125.132,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-20 08:16:22,vpngate
-sstp://vpn:vpn@vpn310993318.opengw.net:1242,sstp,vpn310993318.opengw.net,1242,1084,0,alive,-,JP,115.65.187.82,AS9595 NTT-ME Corporation,NTT-ME Corporation,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@vpn245744006.opengw.net:1855,sstp,vpn245744006.opengw.net,1855,1085,0,alive,-,JP,60.103.240.103,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn748367065.opengw.net:1642,sstp,vpn748367065.opengw.net,1642,1088,0,alive,-,JP,60.150.170.138,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn475680815.opengw.net:1376,sstp,vpn475680815.opengw.net,1376,1090,0,alive,-,JP,126.34.160.86,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-22 08:16:43,vpngate
-sstp://vpn:vpn@vpn338576803.opengw.net:1818,sstp,vpn338576803.opengw.net,1818,1091,0,alive,-,JP,106.179.215.196,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@kaerusaga.opengw.net:1275,sstp,kaerusaga.opengw.net,1275,1095,0,alive,-,JP,203.135.231.8,"AS7679 QTnet, Inc.","QTnet, Inc.",isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn267531295.opengw.net:995,sstp,vpn267531295.opengw.net,995,1098,0,alive,-,KR,125.130.119.2,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn574906134.opengw.net:1463,sstp,vpn574906134.opengw.net,1463,1099,0,alive,-,KR,114.205.246.213,AS9318 SK Broadband,SK Broadband,isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn762463221.opengw.net:995,sstp,vpn762463221.opengw.net,995,1104,0,alive,-,KR,112.168.137.126,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn581649262.opengw.net:1907,sstp,vpn581649262.opengw.net,1907,1105,0,alive,-,RU,109.235.25.103,AS43761 SvyazService Ltd,SvyazService Ltd,isp,2026-11-20 08:16:22,vpngate
-sstp://vpn:vpn@vpn602568162.opengw.net:1828,sstp,vpn602568162.opengw.net,1828,1107,0,alive,-,KR,49.165.136.156,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-10-21 15:52:42,vpngate
-sstp://vpn:vpn@vpn144440524.opengw.net:995,sstp,vpn144440524.opengw.net,995,1112,0,alive,-,KR,121.139.54.121,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-17 12:31:38,vpngate
-sstp://vpn:vpn@vpn535457630.opengw.net:1757,sstp,vpn535457630.opengw.net,1757,1112,0,alive,-,KR,49.174.213.183,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-18 08:16:22,vpngate
-sstp://vpn:vpn@vpn579502788.opengw.net:1954,sstp,vpn579502788.opengw.net,1954,1114,0,alive,-,KR,211.216.167.19,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn718624938.opengw.net:995,sstp,vpn718624938.opengw.net,995,1118,0,alive,-,KR,182.222.252.240,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-28 08:16:36,vpngate
-sstp://vpn:vpn@vpn270057496.opengw.net:995,sstp,vpn270057496.opengw.net,995,1120,0,alive,-,KR,210.99.126.188,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-25 08:16:29,vpngate
-sstp://vpn:vpn@vpn812357243.opengw.net:1752,sstp,vpn812357243.opengw.net,1752,1121,0,alive,-,KR,222.99.195.19,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-07 14:03:05,vpngate
-sstp://vpn:vpn@vpn718496341.opengw.net:1625,sstp,vpn718496341.opengw.net,1625,1122,0,alive,-,JP,110.135.205.179,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn322188285.opengw.net:995,sstp,vpn322188285.opengw.net,995,1124,0,alive,-,KR,121.168.218.148,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn948322276.opengw.net:1236,sstp,vpn948322276.opengw.net,1236,1125,0,alive,-,KR,116.123.14.251,AS9318 SK Broadband,SK Broadband,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn711658835.opengw.net:995,sstp,vpn711658835.opengw.net,995,1127,0,alive,-,KR,121.174.230.9,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn201053993.opengw.net:1386,sstp,vpn201053993.opengw.net,1386,1138,0,alive,-,KR,121.161.33.240,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-04 14:35:03,vpngate
-sstp://vpn:vpn@vpn662317581.opengw.net:1817,sstp,vpn662317581.opengw.net,1817,1147,0,alive,-,JP,133.218.189.167,AS2497 Internet Initiative Japan Inc.,Internet Initiative Japan Inc.,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn844843933.opengw.net:1757,sstp,vpn844843933.opengw.net,1757,1151,0,alive,-,JP,149.54.231.94,"AS7524 ITEC HANKYU HANSHIN CO.,LTD.","ITEC HANKYU HANSHIN CO.,LTD.",isp,2026-11-20 08:16:22,vpngate
-sstp://vpn:vpn@vpn461782020.opengw.net:995,sstp,vpn461782020.opengw.net,995,1151,0,alive,-,KR,180.65.115.60,AS9318 SK Broadband,SK Broadband,isp,2026-11-04 14:35:03,vpngate
-sstp://vpn:vpn@vpn759761201.opengw.net:1521,sstp,vpn759761201.opengw.net,1521,1157,0,alive,-,AU,125.253.56.120,AS38195 SUPERLOOP (AUSTRALIA) PTY LTD,SUPERLOOP (AUSTRALIA) PTY LTD,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn540846288.opengw.net:1679,sstp,vpn540846288.opengw.net,1679,1161,0,alive,-,JP,36.14.180.163,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn728522540.opengw.net:1227,sstp,vpn728522540.opengw.net,1227,1167,0,alive,-,RU,78.29.54.56,AS8369 Intersvyaz-2 JSC,Intersvyaz-2 JSC,isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn474602972.opengw.net:995,sstp,vpn474602972.opengw.net,995,1170,0,alive,-,KR,119.198.13.79,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-20 12:55:22,vpngate
-sstp://vpn:vpn@vpn812971513.opengw.net:995,sstp,vpn812971513.opengw.net,995,1185,0,alive,-,RU,188.186.107.143,AS41682 JSC ER-Telecom Holding Tyumen branch,JSC ER-Telecom Holding Tyumen branch,isp,2026-11-25 08:16:29,vpngate
-sstp://vpn:vpn@wams.opengw.net:992,sstp,wams.opengw.net,992,1199,0,alive,-,AE,83.110.98.6,AS5384 Emirates Telecommunications Corporation,Emirates Telecommunications Corporation,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn932007079.opengw.net:1293,sstp,vpn932007079.opengw.net,1293,1208,0,alive,-,JP,121.85.13.80,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-18 08:16:22,vpngate
-sstp://vpn:vpn@vpn423652482.opengw.net:992,sstp,vpn423652482.opengw.net,992,1222,0,alive,-,PE,190.117.30.185,AS12252 America Movil Peru S.A.C.,America Movil Peru S.A.C.,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn853980609.opengw.net:1313,sstp,vpn853980609.opengw.net,1313,1258,0,alive,-,RU,95.191.248.168,AS12389 Primorye NET,Primorye NET,isp,2026-11-15 14:38:37,vpngate
-sstp://vpn:vpn@vpn759294708.opengw.net:1903,sstp,vpn759294708.opengw.net,1903,1277,0,alive,-,RU,178.185.11.142,AS12389 Primorye NET,Primorye NET,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn513500594.opengw.net:1291,sstp,vpn513500594.opengw.net,1291,1283,0,alive,-,ID,111.95.58.226,AS23700 Linknet-Fastnet ASN,Linknet-Fastnet ASN,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@vpn923730258.opengw.net:1343,sstp,vpn923730258.opengw.net,1343,1290,0,alive,-,VN,113.22.125.144,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn590399715.opengw.net:1532,sstp,vpn590399715.opengw.net,1532,1299,0,alive,-,RU,46.43.232.14,"AS44347 Limited Company ""SiNT""","Limited Company ""SiNT""",isp,2026-11-22 08:16:43,vpngate
-sstp://vpn:vpn@vpn948645988.opengw.net:1350,sstp,vpn948645988.opengw.net,1350,1321,0,alive,-,TH,49.48.100.54,AS45758 TRIPLETNET,TRIPLETNET,isp,2026-11-16 08:16:14,vpngate
-sstp://vpn:vpn@vpn359610091.opengw.net:995,sstp,vpn359610091.opengw.net,995,1340,0,alive,-,IN,103.78.12.208,AS135818 Green Tech Net Com Pvt Ltd,Green Tech Net Com Pvt Ltd,isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn830143932.opengw.net:1527,sstp,vpn830143932.opengw.net,1527,1372,0,alive,-,JP,126.51.222.208,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn667888734.opengw.net:443,sstp,vpn667888734.opengw.net,443,1397,0,alive,-,MY,175.139.186.213,AS4788 TM TECHNOLOGY SERVICES SDN. BHD.,TM TECHNOLOGY SERVICES SDN. BHD.,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@shooran.opengw.net:443,sstp,shooran.opengw.net,443,1417,0,alive,-,KR,121.136.113.227,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-22 08:16:43,vpngate
-sstp://vpn:vpn@vpn221983504.opengw.net:1299,sstp,vpn221983504.opengw.net,1299,1468,0,alive,-,JP,125.29.103.65,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn603266989.opengw.net:1497,sstp,vpn603266989.opengw.net,1497,1536,0,alive,-,RU,185.112.224.250,AS50427 Orion Telecom LLC,Orion Telecom LLC,isp,2026-10-12 15:18:13,vpngate
-sstp://vpn:vpn@vpn184169581.opengw.net:1713,sstp,vpn184169581.opengw.net,1713,1745,0,alive,-,JP,61.46.101.187,AS9617 SUTV,SUTV,isp,2026-11-02 14:11:43,vpngate
-sstp://vpn:vpn@vpn823585109.opengw.net:1730,sstp,vpn823585109.opengw.net,1730,1895,0,alive,-,JP,122.211.190.167,AS17506 ARTERIA Networks Corporation,ARTERIA Networks Corporation,isp,2026-11-02 14:11:43,vpngate
-sstp://vpn:vpn@vpn615869912.opengw.net:1853,sstp,vpn615869912.opengw.net,1853,1980,0,alive,-,US,216.240.53.25,"AS23316 Bel Air Internet, LLC","Bel Air Internet, LLC",isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn597302924.opengw.net:1217,sstp,vpn597302924.opengw.net,1217,1981,0,alive,-,US,72.180.86.104,AS11427 Charter Communications,Charter Communications,isp,2026-11-22 08:16:43,vpngate
-sstp://vpn:vpn@vpn320086889.opengw.net:1886,sstp,vpn320086889.opengw.net,1886,2030,0,alive,-,CA,142.122.104.113,AS577 Bell Canada,Bell Canada,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@cetsssa.opengw.net:992,sstp,cetsssa.opengw.net,992,2047,0,alive,-,MX,187.149.113.30,AS8151 UNINET,UNINET,isp,2026-10-04 17:03:41,vpngate
-sstp://vpn:vpn@vpn611290657.opengw.net:1555,sstp,vpn611290657.opengw.net,1555,2132,0,alive,-,JP,219.67.74.155,AS4725 SoftBank Corp.,SoftBank Corp.,isp,2026-11-09 14:39:00,vpngate
-sstp://vpn:vpn@vpn435819101.opengw.net:1845,sstp,vpn435819101.opengw.net,1845,2232,0,alive,-,US,47.141.29.68,"AS5650 Frontier Communications of America, Inc.","Frontier Communications of America, Inc.",isp,2026-11-16 08:16:14,vpngate
-sstp://vpn:vpn@vpn650462492.opengw.net:1884,sstp,vpn650462492.opengw.net,1884,2405,0,alive,-,US,98.199.42.72,"AS7922 Comcast Cable Communications, LLC","Comcast Cable Communications, LLC",isp,2026-11-02 14:11:43,vpngate
-sstp://vpn:vpn@vpn562993494.opengw.net:1343,sstp,vpn562993494.opengw.net,1343,2522,0,alive,-,US,50.123.111.7,AS20055 Wholesail networks LLC,Wholesail networks LLC,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn398736484.opengw.net:1723,sstp,vpn398736484.opengw.net,1723,2607,0,alive,-,IT,45.89.183.66,AS28716 Retelit Digital Services S.p.A.,Retelit Digital Services S.p.A.,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn924983651.opengw.net:1442,sstp,vpn924983651.opengw.net,1442,2619,0,alive,-,US,50.39.199.184,AS20055 Wholesail networks LLC,Wholesail networks LLC,isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn421416087.opengw.net:995,sstp,vpn421416087.opengw.net,995,2621,0,alive,-,CA,70.79.245.188,AS6327 Shaw Communications,Shaw Communications,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn568234833.opengw.net:1718,sstp,vpn568234833.opengw.net,1718,2704,0,alive,-,US,70.176.61.89,AS22773 Cox Communications Inc.,Cox Communications Inc.,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn113306468.opengw.net:1564,sstp,vpn113306468.opengw.net,1564,2733,0,alive,-,MX,189.228.148.198,AS8151 UNINET,UNINET,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn743273359.opengw.net:1941,sstp,vpn743273359.opengw.net,1941,2788,0,alive,-,PA,186.74.138.23,AS11556 Cable & Wireless Panama,Cable & Wireless Panama,isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn250254447.opengw.net:1362,sstp,vpn250254447.opengw.net,1362,2788,0,alive,-,RU,5.134.220.26,AS21367 TrunkMobile JSC,TrunkMobile JSC,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn683539447.opengw.net:1549,sstp,vpn683539447.opengw.net,1549,2865,0,alive,-,JP,61.25.149.161,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn283397564.opengw.net:995,sstp,vpn283397564.opengw.net,995,2900,0,alive,-,KR,222.232.238.186,AS9318 SK Broadband,SK Broadband,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn820407497.opengw.net:1258,sstp,vpn820407497.opengw.net,1258,2939,0,alive,-,US,47.197.174.44,"AS5650 Frontier Communications of America, Inc.","Frontier Communications of America, Inc.",isp,2026-11-13 14:54:12,vpngate
-sstp://vpn:vpn@vpn313985146.opengw.net:5555,sstp,vpn313985146.opengw.net,5555,2942,0,alive,-,UA,31.43.129.131,AS48438 Corbina Telecom Llc.,Corbina Telecom Llc.,isp,2026-10-03 22:57:17,vpngate
-sstp://vpn:vpn@vpn326464611.opengw.net:995,sstp,vpn326464611.opengw.net,995,2963,0,alive,-,KR,14.42.117.153,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@snmarron.opengw.net:992,sstp,snmarron.opengw.net,992,3026,0,alive,-,FR,45.152.19.83,AS16347 ADISTA SAS,ADISTA SAS,isp,2026-10-13 14:49:54,vpngate
-sstp://vpn:vpn@vpn857992852.opengw.net:1993,sstp,vpn857992852.opengw.net,1993,3041,0,alive,-,JP,122.133.213.251,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn890613352.opengw.net:995,sstp,vpn890613352.opengw.net,995,3067,0,alive,-,KR,110.13.26.111,AS9318 SK Broadband,SK Broadband,isp,2026-11-18 08:16:22,vpngate
-sstp://vpn:vpn@vpn193195706.opengw.net:995,sstp,vpn193195706.opengw.net,995,3108,0,alive,-,JP,153.212.189.81,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-28 08:16:36,vpngate
-sstp://vpn:vpn@vpn530832853.opengw.net:1795,sstp,vpn530832853.opengw.net,1795,3138,0,alive,-,JP,111.238.154.218,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-20 08:16:22,vpngate
-sstp://vpn:vpn@vpn632205453.opengw.net:1771,sstp,vpn632205453.opengw.net,1771,3153,0,alive,-,JP,118.8.110.250,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-17 12:31:38,vpngate
-sstp://vpn:vpn@vpn282026883.opengw.net:1341,sstp,vpn282026883.opengw.net,1341,3178,0,alive,-,JP,124.18.78.137,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-02 14:11:43,vpngate
-sstp://vpn:vpn@vpn449287030.opengw.net:995,sstp,vpn449287030.opengw.net,995,3186,0,alive,-,JP,114.163.101.144,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn102042272.opengw.net:1822,sstp,vpn102042272.opengw.net,1822,3195,0,alive,-,JP,14.132.71.245,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-12 15:18:03,vpngate
-sstp://vpn:vpn@vpn485836114.opengw.net:995,sstp,vpn485836114.opengw.net,995,3197,0,alive,-,RU,5.206.49.76,AS8369 Intersvyaz-2 JSC,Intersvyaz-2 JSC,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@vpn627911050.opengw.net:1475,sstp,vpn627911050.opengw.net,1475,3208,0,alive,-,JP,60.36.27.254,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-05 14:53:11,vpngate
-sstp://vpn:vpn@vpn122916437.opengw.net:1558,sstp,vpn122916437.opengw.net,1558,3210,0,alive,-,JP,123.48.124.169,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-07 14:03:05,vpngate
-sstp://vpn:vpn@vpn960273320.opengw.net:1571,sstp,vpn960273320.opengw.net,1571,3210,0,alive,-,JP,125.196.144.134,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-10-25T10:20:50Z,@user
-sstp://vpn:vpn@vpn607835809.opengw.net:1921,sstp,vpn607835809.opengw.net,1921,3234,0,alive,-,RU,5.228.228.136,AS42610 Rostelecom,Rostelecom,isp,2026-10-15 12:44:41,vpngate
-sstp://vpn:vpn@vpn121128130.opengw.net:1292,sstp,vpn121128130.opengw.net,1292,3286,0,alive,-,JP,27.84.184.174,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn254588575.opengw.net:1856,sstp,vpn254588575.opengw.net,1856,3287,0,alive,-,JP,159.28.242.14,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-10-21 15:52:42,vpngate
-sstp://vpn:vpn@vpn757848378.opengw.net:1362,sstp,vpn757848378.opengw.net,1362,3309,0,alive,-,JP,59.129.4.77,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-03 14:55:56,vpngate
-sstp://vpn:vpn@vpn173092831.opengw.net:1656,sstp,vpn173092831.opengw.net,1656,3316,0,alive,-,JP,126.76.26.123,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn296418523.opengw.net:1714,sstp,vpn296418523.opengw.net,1714,3317,0,alive,-,KR,220.116.212.158,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-06 14:52:45,vpngate
-sstp://vpn:vpn@vpn174985517.opengw.net:1858,sstp,vpn174985517.opengw.net,1858,3319,0,alive,-,ES,94.76.181.135,AS29119 AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL,AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn453085161.opengw.net:443,sstp,vpn453085161.opengw.net,443,3330,0,alive,-,JP,124.35.90.69,AS17506 ARTERIA Networks Corporation,ARTERIA Networks Corporation,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn532403382.opengw.net:1911,sstp,vpn532403382.opengw.net,1911,3332,0,alive,-,JP,223.133.218.118,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-12 15:18:03,vpngate
-sstp://vpn:vpn@vpn836042621.opengw.net:1294,sstp,vpn836042621.opengw.net,1294,3343,0,alive,-,JP,211.128.17.88,"AS17529 STARCAT Co., LTD.","STARCAT Co., LTD.",isp,2026-10-13 14:49:54,vpngate
-sstp://vpn:vpn@vpn583764032.opengw.net:1464,sstp,vpn583764032.opengw.net,1464,3344,0,alive,-,JP,115.36.204.213,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn517690502.opengw.net:1461,sstp,vpn517690502.opengw.net,1461,3351,0,alive,-,JP,118.156.174.68,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-10-03 16:48:27,vpngate
-sstp://vpn:vpn@vpn339013576.opengw.net:1397,sstp,vpn339013576.opengw.net,1397,3360,0,alive,-,JP,153.134.150.194,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-18 12:38:28,vpngate
-sstp://vpn:vpn@vpn764143600.opengw.net:1488,sstp,vpn764143600.opengw.net,1488,3372,0,alive,-,JP,111.99.247.245,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-11 14:31:06,vpngate
-sstp://vpn:vpn@vpn143703231.opengw.net:1372,sstp,vpn143703231.opengw.net,1372,3377,0,alive,-,JP,118.237.36.183,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-16 08:16:14,vpngate
-sstp://vpn:vpn@vpn219650000.opengw.net:1254,sstp,vpn219650000.opengw.net,1254,3378,0,alive,-,JP,116.67.212.245,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn670095336.opengw.net:1622,sstp,vpn670095336.opengw.net,1622,3393,0,alive,-,JP,39.111.204.72,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-15 14:38:37,vpngate
-sstp://vpn:vpn@vpn933450169.opengw.net:1309,sstp,vpn933450169.opengw.net,1309,3398,0,alive,-,JP,106.153.7.87,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-10-18 12:38:28,vpngate
-sstp://vpn:vpn@vpn810318235.opengw.net:1628,sstp,vpn810318235.opengw.net,1628,3405,0,alive,-,JP,124.209.182.165,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-17 08:16:24,vpngate
-sstp://vpn:vpn@vpn813516587.opengw.net:1534,sstp,vpn813516587.opengw.net,1534,3409,0,alive,-,JP,123.48.124.169,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-07 14:03:05,vpngate
-sstp://vpn:vpn@vpn547433109.opengw.net:995,sstp,vpn547433109.opengw.net,995,3410,0,alive,-,JP,60.56.104.129,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-20 08:16:22,vpngate
-sstp://vpn:vpn@vpn844197835.opengw.net:1411,sstp,vpn844197835.opengw.net,1411,3413,0,alive,-,JP,180.198.9.159,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn451752131.opengw.net:1302,sstp,vpn451752131.opengw.net,1302,3416,0,alive,-,JP,126.110.45.38,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn906340167.opengw.net:1701,sstp,vpn906340167.opengw.net,1701,3417,0,alive,-,KR,180.230.30.211,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-10-03 22:57:17,vpngate
-sstp://vpn:vpn@vpn262831086.opengw.net:1510,sstp,vpn262831086.opengw.net,1510,3420,0,alive,-,JP,153.151.191.71,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn491348575.opengw.net:1697,sstp,vpn491348575.opengw.net,1697,3430,0,alive,-,CA,184.68.30.115,AS6327 Shaw Communications,Shaw Communications,isp,2026-11-10 15:23:16,vpngate
-sstp://vpn:vpn@vpn660300968.opengw.net:995,sstp,vpn660300968.opengw.net,995,3436,0,alive,-,KR,211.109.119.190,AS9318 SK Broadband,SK Broadband,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn647204175.opengw.net:1667,sstp,vpn647204175.opengw.net,1667,3441,0,alive,-,JP,126.107.144.157,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn345560266.opengw.net:1440,sstp,vpn345560266.opengw.net,1440,3446,0,alive,-,JP,221.49.38.126,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn525742377.opengw.net:1511,sstp,vpn525742377.opengw.net,1511,3449,0,alive,-,JP,153.185.220.222,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn367701259.opengw.net:1818,sstp,vpn367701259.opengw.net,1818,3451,0,alive,-,JP,114.19.192.131,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@vpn373987497.opengw.net:995,sstp,vpn373987497.opengw.net,995,3452,0,alive,-,KR,116.38.204.174,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@vpn974047537.opengw.net:995,sstp,vpn974047537.opengw.net,995,3459,0,alive,-,KR,175.212.24.234,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn293016837.opengw.net:995,sstp,vpn293016837.opengw.net,995,3460,0,alive,-,KR,112.172.15.219,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-28 08:16:36,vpngate
-sstp://vpn:vpn@vpn121310799.opengw.net:1519,sstp,vpn121310799.opengw.net,1519,3470,0,alive,-,JP,133.114.223.195,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-10-07 14:04:24,vpngate
-sstp://vpn:vpn@vpn678504843.opengw.net:1926,sstp,vpn678504843.opengw.net,1926,3471,0,alive,-,JP,219.104.84.18,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-12 15:18:03,vpngate
-sstp://vpn:vpn@vpn291090802.opengw.net:1878,sstp,vpn291090802.opengw.net,1878,3477,0,alive,-,JP,118.106.120.218,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-10-06 14:25:18,vpngate
-sstp://vpn:vpn@vpn777651061.opengw.net:1326,sstp,vpn777651061.opengw.net,1326,3484,0,alive,-,JP,118.159.28.138,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-03 14:55:56,vpngate
-sstp://vpn:vpn@vpn844364078.opengw.net:1448,sstp,vpn844364078.opengw.net,1448,3486,0,alive,-,JP,183.176.251.121,"AS7522 STNet, Incorporated","STNet, Incorporated",isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn913900012.opengw.net:1817,sstp,vpn913900012.opengw.net,1817,3489,0,alive,-,JP,170.249.112.233,AS131937 Joetsu Cable Vision,Joetsu Cable Vision,isp,2026-11-25 08:16:29,vpngate
-sstp://vpn:vpn@vpn681398325.opengw.net:1256,sstp,vpn681398325.opengw.net,1256,3490,0,alive,-,JP,126.208.100.178,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-04 14:35:03,vpngate
-sstp://vpn:vpn@vpn313136357.opengw.net:1253,sstp,vpn313136357.opengw.net,1253,3502,0,alive,-,JP,118.156.137.250,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn928523793.opengw.net:1582,sstp,vpn928523793.opengw.net,1582,3503,0,alive,-,JP,60.67.47.213,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn215888696.opengw.net:1342,sstp,vpn215888696.opengw.net,1342,3503,0,alive,-,JP,180.34.14.33,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-22 08:16:43,vpngate
-sstp://vpn:vpn@vpn267947139.opengw.net:1663,sstp,vpn267947139.opengw.net,1663,3507,0,alive,-,JP,122.23.188.196,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-13 14:49:54,vpngate
-sstp://vpn:vpn@vpn946019409.opengw.net:1557,sstp,vpn946019409.opengw.net,1557,3517,0,alive,-,JP,126.130.164.3,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-10-15 12:44:41,vpngate
-sstp://vpn:vpn@vpn528768743.opengw.net:1205,sstp,vpn528768743.opengw.net,1205,3521,0,alive,-,JP,112.68.252.129,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn693348819.opengw.net:1602,sstp,vpn693348819.opengw.net,1602,3527,0,alive,-,JP,115.38.19.244,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-16 08:16:14,vpngate
-sstp://vpn:vpn@vpn394007501.opengw.net:1903,sstp,vpn394007501.opengw.net,1903,3543,0,alive,-,JP,106.168.67.207,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn352310698.opengw.net:1755,sstp,vpn352310698.opengw.net,1755,3552,0,alive,-,JP,106.176.25.38,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn661982.opengw.net:7551,sstp,vpn661982.opengw.net,7551,3556,0,alive,-,JP,14.10.120.193,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-10-03 16:48:27,vpngate
-sstp://vpn:vpn@vpn825915245.opengw.net:1545,sstp,vpn825915245.opengw.net,1545,3563,0,alive,-,JP,60.35.135.188,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn609012261.opengw.net:1276,sstp,vpn609012261.opengw.net,1276,3569,0,alive,-,JP,60.236.15.105,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-11-25 08:16:29,vpngate
-sstp://vpn:vpn@vpn344602886.opengw.net:1566,sstp,vpn344602886.opengw.net,1566,3574,0,alive,-,JP,113.153.88.108,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-07 14:03:05,vpngate
-sstp://vpn:vpn@vpn316272186.opengw.net:1600,sstp,vpn316272186.opengw.net,1600,3583,0,alive,-,KR,175.208.245.143,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-11 14:31:06,vpngate
-sstp://vpn:vpn@vpn413107693.opengw.net:1489,sstp,vpn413107693.opengw.net,1489,3585,0,alive,-,JP,150.147.43.142,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn104717671.opengw.net:1419,sstp,vpn104717671.opengw.net,1419,3586,0,alive,-,JP,36.13.6.150,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-10-17 12:31:38,vpngate
-sstp://vpn:vpn@vpn798802330.opengw.net:1933,sstp,vpn798802330.opengw.net,1933,3589,0,alive,-,KR,14.72.158.13,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-17 08:16:24,vpngate
-sstp://vpn:vpn@vpn419741630.opengw.net:1781,sstp,vpn419741630.opengw.net,1781,3598,0,alive,-,JP,150.9.90.146,"AS4685 ASAHI Net, Inc.","ASAHI Net, Inc.",isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn315315201.opengw.net:1215,sstp,vpn315315201.opengw.net,1215,3605,0,alive,-,KR,14.47.68.46,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-15 12:44:41,vpngate
-sstp://vpn:vpn@vpn223473667.opengw.net:1822,sstp,vpn223473667.opengw.net,1822,3606,0,alive,-,JP,60.140.80.223,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-10-08 14:09:40,vpngate
-sstp://vpn:vpn@vpn570604960.opengw.net:1868,sstp,vpn570604960.opengw.net,1868,3608,0,alive,-,JP,36.2.152.214,AS2519 ARTERIA Networks Corporation,ARTERIA Networks Corporation,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn899099843.opengw.net:1511,sstp,vpn899099843.opengw.net,1511,3610,0,alive,-,JP,118.8.141.146,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn916638706.opengw.net:995,sstp,vpn916638706.opengw.net,995,3614,0,alive,-,KR,222.109.29.10,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-06 14:52:45,vpngate
-sstp://vpn:vpn@vpn486662942.opengw.net:1730,sstp,vpn486662942.opengw.net,1730,3624,0,alive,-,JP,114.156.233.235,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-15 14:38:37,vpngate
-sstp://vpn:vpn@vpn440254653.opengw.net:1665,sstp,vpn440254653.opengw.net,1665,3635,0,alive,-,JP,153.204.230.111,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-11 14:31:06,vpngate
-sstp://vpn:vpn@vpn945367046.opengw.net:1857,sstp,vpn945367046.opengw.net,1857,3637,0,alive,-,JP,42.127.209.199,AS10010 TOKAI Communications Corporation,TOKAI Communications Corporation,isp,2026-10-20 12:55:22,vpngate
-sstp://vpn:vpn@vpn456065584.opengw.net:1511,sstp,vpn456065584.opengw.net,1511,3642,0,alive,-,JP,114.180.104.207,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-14 12:57:52,vpngate
-sstp://vpn:vpn@vpn813440287.opengw.net:1604,sstp,vpn813440287.opengw.net,1604,3665,0,alive,-,KR,119.196.23.11,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-03 14:55:56,vpngate
-sstp://vpn:vpn@vpn954065459.opengw.net:1954,sstp,vpn954065459.opengw.net,1954,3669,0,alive,-,KR,175.113.163.59,AS9318 SK Broadband,SK Broadband,isp,2026-11-08 14:06:45,vpngate
-sstp://vpn:vpn@vpn271901051.opengw.net:995,sstp,vpn271901051.opengw.net,995,3682,0,alive,-,KR,112.172.66.114,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn938522983.opengw.net:1822,sstp,vpn938522983.opengw.net,1822,3685,0,alive,-,JP,153.161.249.162,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-22 08:16:43,vpngate
-sstp://vpn:vpn@vpn561558391.opengw.net:1869,sstp,vpn561558391.opengw.net,1869,3690,0,alive,-,JP,175.135.210.151,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-05 14:53:11,vpngate
-sstp://vpn:vpn@vpn459624604.opengw.net:995,sstp,vpn459624604.opengw.net,995,3694,0,alive,-,KR,211.38.57.123,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-12 21:49:55,vpngate
-sstp://vpn:vpn@vpn451666403.opengw.net:1928,sstp,vpn451666403.opengw.net,1928,3703,0,alive,-,KR,1.223.113.29,AS3786 LG DACOM Corporation,LG DACOM Corporation,isp,2026-10-15 12:44:41,vpngate
-sstp://vpn:vpn@vpn617491321.opengw.net:1931,sstp,vpn617491321.opengw.net,1931,3704,0,alive,-,JP,58.89.185.112,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn741602089.opengw.net:1210,sstp,vpn741602089.opengw.net,1210,3710,0,alive,-,KR,221.138.46.130,AS9318 SK Broadband,SK Broadband,isp,2026-10-12 15:18:13,vpngate
-sstp://vpn:vpn@vpn504195780.opengw.net:995,sstp,vpn504195780.opengw.net,995,3713,0,alive,-,KR,14.33.104.10,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn914058380.opengw.net:1296,sstp,vpn914058380.opengw.net,1296,3721,0,alive,-,JP,60.109.54.100,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn389617472.opengw.net:1861,sstp,vpn389617472.opengw.net,1861,3723,0,alive,-,JP,126.24.178.180,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-08 14:06:45,vpngate
-sstp://vpn:vpn@vpn755967672.opengw.net:1731,sstp,vpn755967672.opengw.net,1731,3728,0,alive,-,JP,203.133.220.104,"AS7524 ITEC HANKYU HANSHIN CO.,LTD.","ITEC HANKYU HANSHIN CO.,LTD.",isp,2026-10-03 16:48:27,vpngate
-sstp://vpn:vpn@vpn499499703.opengw.net:995,sstp,vpn499499703.opengw.net,995,3728,0,alive,-,KR,211.230.30.231,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-09 14:13:10,vpngate
-sstp://vpn:vpn@vpn964639149.opengw.net:1588,sstp,vpn964639149.opengw.net,1588,3733,0,alive,-,KR,210.222.46.145,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-04 14:35:03,vpngate
-sstp://vpn:vpn@vpn355459250.opengw.net:995,sstp,vpn355459250.opengw.net,995,3740,0,alive,-,KR,218.156.241.157,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn258563631.opengw.net:1423,sstp,vpn258563631.opengw.net,1423,3760,0,alive,-,JP,153.232.30.226,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn857724419.opengw.net:1833,sstp,vpn857724419.opengw.net,1833,3763,0,alive,-,JP,118.155.130.9,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-17 08:16:24,vpngate
-sstp://vpn:vpn@vpn162822314.opengw.net:1672,sstp,vpn162822314.opengw.net,1672,3765,0,alive,-,KR,211.245.102.129,AS9318 SK Broadband,SK Broadband,isp,2026-10-16 12:36:06,vpngate
-sstp://vpn:vpn@vpn131652721.opengw.net:995,sstp,vpn131652721.opengw.net,995,3768,0,alive,-,KR,222.120.20.69,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-06 14:25:18,vpngate
-sstp://vpn:vpn@vpn479378455.opengw.net:1517,sstp,vpn479378455.opengw.net,1517,3769,0,alive,-,JP,153.125.21.183,AS9615 TOYOHASHI CABLE NETWORK INC.,TOYOHASHI CABLE NETWORK INC.,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn341010937.opengw.net:1262,sstp,vpn341010937.opengw.net,1262,3770,0,alive,-,JP,222.5.66.192,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn975520107.opengw.net:1929,sstp,vpn975520107.opengw.net,1929,3780,0,alive,-,JP,121.85.118.127,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-11 14:31:06,vpngate
-sstp://vpn:vpn@vpn195809939.opengw.net:1632,sstp,vpn195809939.opengw.net,1632,3782,0,alive,-,KR,221.165.229.38,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-03 14:55:56,vpngate
-sstp://vpn:vpn@vpn641209777.opengw.net:1743,sstp,vpn641209777.opengw.net,1743,3783,0,alive,-,KR,121.146.152.111,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn575872396.opengw.net:1924,sstp,vpn575872396.opengw.net,1924,3785,0,alive,-,MA,197.146.100.98,AS36884 Wana Corporate,Wana Corporate,isp,2026-11-25 08:16:29,vpngate
-sstp://vpn:vpn@vpn333960353.opengw.net:1622,sstp,vpn333960353.opengw.net,1622,3786,0,alive,-,JP,202.239.201.40,AS2519 ARTERIA Networks Corporation,ARTERIA Networks Corporation,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn297018533.opengw.net:1534,sstp,vpn297018533.opengw.net,1534,3786,0,alive,-,JP,60.134.112.16,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-12 15:18:03,vpngate
-sstp://vpn:vpn@vpn543986594.opengw.net:1787,sstp,vpn543986594.opengw.net,1787,3787,0,alive,-,JP,60.32.80.192,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn842570382.opengw.net:995,sstp,vpn842570382.opengw.net,995,3788,0,alive,-,KR,119.203.38.90,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn607155856.opengw.net:995,sstp,vpn607155856.opengw.net,995,3793,0,alive,-,KR,211.197.16.109,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-03 22:57:17,vpngate
-sstp://vpn:vpn@vpn290770797.opengw.net:1792,sstp,vpn290770797.opengw.net,1792,3803,0,alive,-,JP,220.212.22.55,AS4725 SoftBank Corp.,SoftBank Corp.,isp,2026-10-19 12:45:55,vpngate
-sstp://vpn:vpn@vpn249684712.opengw.net:1613,sstp,vpn249684712.opengw.net,1613,3810,0,alive,-,KR,169.211.223.189,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn501052901.opengw.net:1255,sstp,vpn501052901.opengw.net,1255,3812,0,alive,-,JP,180.198.151.32,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn443088592.opengw.net:1607,sstp,vpn443088592.opengw.net,1607,3819,0,alive,-,JP,121.81.40.211,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn981697033.opengw.net:1254,sstp,vpn981697033.opengw.net,1254,3820,0,alive,-,JP,113.145.230.120,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn597695903.opengw.net:1347,sstp,vpn597695903.opengw.net,1347,3822,0,alive,-,KR,210.95.123.32,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-08 14:06:45,vpngate
-sstp://vpn:vpn@vpn152857105.opengw.net:1924,sstp,vpn152857105.opengw.net,1924,3825,0,alive,-,JP,222.6.221.181,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-18 08:16:22,vpngate
-sstp://vpn:vpn@vpn966533712.opengw.net:1941,sstp,vpn966533712.opengw.net,1941,3825,0,alive,-,KR,59.6.114.202,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-03 22:57:17,vpngate
-sstp://vpn:vpn@vpn448073614.opengw.net:1751,sstp,vpn448073614.opengw.net,1751,3831,0,alive,-,JP,118.3.156.240,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn348580824.opengw.net:995,sstp,vpn348580824.opengw.net,995,3842,0,alive,-,KR,112.168.206.160,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-03 16:48:27,vpngate
-sstp://vpn:vpn@vpn883356300.opengw.net:995,sstp,vpn883356300.opengw.net,995,3843,0,alive,-,KR,220.80.129.191,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-11 14:31:06,vpngate
-sstp://vpn:vpn@vpn495179031.opengw.net:1426,sstp,vpn495179031.opengw.net,1426,3844,0,alive,-,JP,119.244.114.221,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-10-15 12:44:41,vpngate
-sstp://vpn:vpn@vpn333824249.opengw.net:995,sstp,vpn333824249.opengw.net,995,3846,0,alive,-,KR,106.250.211.111,AS3786 LG DACOM Corporation,LG DACOM Corporation,isp,2026-11-25 08:16:29,vpngate
-sstp://vpn:vpn@vpn730203756.opengw.net:995,sstp,vpn730203756.opengw.net,995,3850,0,alive,-,KR,211.222.234.156,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@vpn933122006.opengw.net:995,sstp,vpn933122006.opengw.net,995,3851,0,alive,-,KR,121.159.230.105,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-18 12:38:28,vpngate
-sstp://vpn:vpn@vpn110060260.opengw.net:1571,sstp,vpn110060260.opengw.net,1571,3852,0,alive,-,JP,59.135.173.211,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-06 14:52:45,vpngate
-sstp://vpn:vpn@vpn893273760.opengw.net:1572,sstp,vpn893273760.opengw.net,1572,3853,0,alive,-,KR,14.47.236.43,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-04 14:35:03,vpngate
-sstp://vpn:vpn@vpn154861873.opengw.net:995,sstp,vpn154861873.opengw.net,995,3853,0,alive,-,KR,183.107.123.109,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn258365250.opengw.net:1332,sstp,vpn258365250.opengw.net,1332,3855,0,alive,-,KR,115.91.247.102,AS3786 LG DACOM Corporation,LG DACOM Corporation,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn403790020.opengw.net:1833,sstp,vpn403790020.opengw.net,1833,3858,0,alive,-,KR,221.158.213.241,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn917497474.opengw.net:1535,sstp,vpn917497474.opengw.net,1535,3859,0,alive,-,KR,120.29.134.202,AS10054 CMB Kwangju Broadcasting,CMB Kwangju Broadcasting,isp,2026-10-21 15:52:42,vpngate
-sstp://vpn:vpn@vpn774482453.opengw.net:995,sstp,vpn774482453.opengw.net,995,3868,0,alive,-,KR,112.170.75.29,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-03 16:48:27,vpngate
-sstp://vpn:vpn@vpn400598896.opengw.net:1250,sstp,vpn400598896.opengw.net,1250,3870,0,alive,-,KR,116.37.252.7,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn990198929.opengw.net:1228,sstp,vpn990198929.opengw.net,1228,3877,0,alive,-,JP,203.174.205.235,AS17698 Community Network Center Incorporated.,Community Network Center Incorporated.,isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn886191021.opengw.net:1814,sstp,vpn886191021.opengw.net,1814,3884,0,alive,-,KR,211.104.71.136,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-11 14:31:06,vpngate
-sstp://vpn:vpn@vpn490646352.opengw.net:995,sstp,vpn490646352.opengw.net,995,3884,0,alive,-,KR,118.36.86.191,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn302973296.opengw.net:1333,sstp,vpn302973296.opengw.net,1333,3886,0,alive,-,KR,61.82.162.106,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-06 14:52:45,vpngate
-sstp://vpn:vpn@vpn857348997.opengw.net:1544,sstp,vpn857348997.opengw.net,1544,3888,0,alive,-,JP,59.135.18.252,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-07 14:03:05,vpngate
-sstp://vpn:vpn@vpn595298283.opengw.net:995,sstp,vpn595298283.opengw.net,995,3889,0,alive,-,KR,1.247.231.142,AS9318 SK Broadband,SK Broadband,isp,2026-11-20 08:16:22,vpngate
-sstp://vpn:vpn@vpn602978780.opengw.net:1482,sstp,vpn602978780.opengw.net,1482,3898,0,alive,-,JP,124.44.124.148,AS9595 NTT-ME Corporation,NTT-ME Corporation,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn368694634.opengw.net:1545,sstp,vpn368694634.opengw.net,1545,3900,0,alive,-,KR,221.144.30.91,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn368704878.opengw.net:1511,sstp,vpn368704878.opengw.net,1511,3901,0,alive,-,KR,182.220.175.195,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-10-17 12:31:38,vpngate
-sstp://vpn:vpn@vpn841245340.opengw.net:995,sstp,vpn841245340.opengw.net,995,3901,0,alive,-,KR,39.122.7.119,AS9318 SK Broadband,SK Broadband,isp,2026-10-14 12:57:52,vpngate
-sstp://vpn:vpn@vpn801841079.opengw.net:1627,sstp,vpn801841079.opengw.net,1627,3902,0,alive,-,KR,221.162.216.59,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-13 14:54:12,vpngate
-sstp://vpn:vpn@vpn584377130.opengw.net:1822,sstp,vpn584377130.opengw.net,1822,3906,0,alive,-,JP,14.14.148.93,"AS131933 TAMA Television Co., Ltd","TAMA Television Co., Ltd",isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn965205483.opengw.net:1800,sstp,vpn965205483.opengw.net,1800,3908,0,alive,-,KR,124.61.46.28,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn555988806.opengw.net:1834,sstp,vpn555988806.opengw.net,1834,3908,0,alive,-,JP,153.181.0.9,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn579014654.opengw.net:1411,sstp,vpn579014654.opengw.net,1411,3912,0,alive,-,JP,222.150.20.214,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn579932260.opengw.net:1674,sstp,vpn579932260.opengw.net,1674,3912,0,alive,-,JP,114.164.96.126,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-07 14:03:05,vpngate
-sstp://vpn:vpn@vpn757870457.opengw.net:1947,sstp,vpn757870457.opengw.net,1947,3913,0,alive,-,KR,112.187.148.146,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn789825960.opengw.net:995,sstp,vpn789825960.opengw.net,995,3913,0,alive,-,KR,220.77.247.211,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-10 15:23:16,vpngate
-sstp://vpn:vpn@vpn189075188.opengw.net:1737,sstp,vpn189075188.opengw.net,1737,3923,0,alive,-,KR,211.51.80.113,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@vpn508092890.opengw.net:1401,sstp,vpn508092890.opengw.net,1401,3926,0,alive,-,KR,58.123.250.75,AS9318 SK Broadband,SK Broadband,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn919107394.opengw.net:1984,sstp,vpn919107394.opengw.net,1984,3927,0,alive,-,KR,118.47.203.12,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-17 08:16:24,vpngate
-sstp://vpn:vpn@vpn416596627.opengw.net:995,sstp,vpn416596627.opengw.net,995,3928,0,alive,-,KR,119.203.61.190,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn847902032.opengw.net:1914,sstp,vpn847902032.opengw.net,1914,3929,0,alive,-,JP,118.105.178.39,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-10-13 14:49:54,vpngate
-sstp://vpn:vpn@vpn765536599.opengw.net:1797,sstp,vpn765536599.opengw.net,1797,3937,0,alive,-,JP,118.109.228.227,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-11-04 14:35:03,vpngate
-sstp://vpn:vpn@vpn603234016.opengw.net:1768,sstp,vpn603234016.opengw.net,1768,3945,0,alive,-,JP,220.109.55.183,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-02 14:11:43,vpngate
-sstp://vpn:vpn@vpn353146232.opengw.net:1995,sstp,vpn353146232.opengw.net,1995,3947,0,alive,-,RU,212.164.214.213,AS12389 Primorye NET,Primorye NET,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn480.opengw.net:5555,sstp,vpn480.opengw.net,5555,3948,0,alive,-,JP,110.163.143.16,"AS9605 NTT DOCOMO, INC.","NTT DOCOMO, INC.",isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn627806105.opengw.net:995,sstp,vpn627806105.opengw.net,995,3948,0,alive,-,KR,220.117.247.117,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn239647879.opengw.net:1455,sstp,vpn239647879.opengw.net,1455,3951,0,alive,-,KR,106.244.202.130,AS3786 LG DACOM Corporation,LG DACOM Corporation,isp,2026-10-13 14:49:54,vpngate
-sstp://vpn:vpn@vpn832583593.opengw.net:1749,sstp,vpn832583593.opengw.net,1749,3958,0,alive,-,JP,122.135.90.92,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn607845372.opengw.net:995,sstp,vpn607845372.opengw.net,995,3961,0,alive,-,KR,222.113.226.237,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn620563931.opengw.net:1694,sstp,vpn620563931.opengw.net,1694,3966,0,alive,-,KR,112.167.216.2,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn266997445.opengw.net:1544,sstp,vpn266997445.opengw.net,1544,3968,0,alive,-,RU,217.144.174.117,"AS12737 KrasPromStroy, LLC","KrasPromStroy, LLC",isp,2026-11-04 14:35:03,vpngate
-sstp://vpn:vpn@vpn410951036.opengw.net:1395,sstp,vpn410951036.opengw.net,1395,3970,0,alive,-,JP,220.219.199.157,"AS9997 Suzuka Cable Co.,Ltd","Suzuka Cable Co.,Ltd",isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn408435278.opengw.net:1418,sstp,vpn408435278.opengw.net,1418,3970,0,alive,-,KR,183.106.84.223,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-06 14:25:18,vpngate
-sstp://vpn:vpn@vpn883939909.opengw.net:1677,sstp,vpn883939909.opengw.net,1677,3987,0,alive,-,KR,175.114.178.134,AS9318 SK Broadband,SK Broadband,isp,2026-11-17 08:16:24,vpngate
-sstp://vpn:vpn@vpn875209728.opengw.net:995,sstp,vpn875209728.opengw.net,995,3992,0,alive,-,KR,125.133.177.25,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-03 16:48:27,vpngate
-sstp://vpn:vpn@vpn957218909.opengw.net:1814,sstp,vpn957218909.opengw.net,1814,3997,0,alive,-,KR,123.248.163.147,AS9845 LG HelloVision Corp.,LG HelloVision Corp.,isp,2026-11-11 14:31:06,vpngate
-sstp://vpn:vpn@vpn443102765.opengw.net:1700,sstp,vpn443102765.opengw.net,1700,4005,0,alive,-,KR,1.237.1.158,AS9318 SK Broadband,SK Broadband,isp,2026-11-12 15:18:03,vpngate
-sstp://vpn:vpn@vpn544035541.opengw.net:1500,sstp,vpn544035541.opengw.net,1500,4007,0,alive,-,JP,220.153.201.3,"AS18081 Kintetsu Cable Network Co., Ltd.","Kintetsu Cable Network Co., Ltd.",isp,2026-10-04 23:17:15,vpngate
-sstp://vpn:vpn@vpn819073110.opengw.net:1460,sstp,vpn819073110.opengw.net,1460,4012,0,alive,-,JP,175.129.177.154,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-15 14:38:37,vpngate
-sstp://vpn:vpn@vpn754234555.opengw.net:1288,sstp,vpn754234555.opengw.net,1288,4012,0,alive,-,KR,58.120.113.176,AS9318 SK Broadband,SK Broadband,isp,2026-11-18 08:16:22,vpngate
-sstp://vpn:vpn@vpn919060837.opengw.net:1264,sstp,vpn919060837.opengw.net,1264,4015,0,alive,-,JP,59.169.207.134,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn603192043.opengw.net:1410,sstp,vpn603192043.opengw.net,1410,4021,0,alive,-,KR,49.166.176.121,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn934874143.opengw.net:1479,sstp,vpn934874143.opengw.net,1479,4034,0,alive,-,KR,118.36.148.190,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-25 08:16:29,vpngate
-sstp://vpn:vpn@vpn700425050.opengw.net:995,sstp,vpn700425050.opengw.net,995,4036,0,alive,-,KR,121.188.68.177,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn583910894.opengw.net:1594,sstp,vpn583910894.opengw.net,1594,4038,0,alive,-,JP,125.195.150.39,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-11-28 08:16:36,vpngate
-sstp://vpn:vpn@vpn619058677.opengw.net:995,sstp,vpn619058677.opengw.net,995,4038,0,alive,-,RU,93.124.59.45,AS12389 Primorye NET,Primorye NET,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn189346831.opengw.net:1737,sstp,vpn189346831.opengw.net,1737,4040,0,alive,-,KR,182.226.193.209,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-18 08:16:22,vpngate
-sstp://vpn:vpn@vpn836897314.opengw.net:1989,sstp,vpn836897314.opengw.net,1989,4051,0,alive,-,AE,217.164.125.83,AS5384 Emirates Telecommunications Corporation,Emirates Telecommunications Corporation,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn715953533.opengw.net:995,sstp,vpn715953533.opengw.net,995,4064,0,alive,-,KR,220.90.237.122,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-05 14:53:11,vpngate
-sstp://vpn:vpn@vpn578034962.opengw.net:1702,sstp,vpn578034962.opengw.net,1702,4067,0,alive,-,JP,133.218.25.217,AS2497 Internet Initiative Japan Inc.,Internet Initiative Japan Inc.,isp,2026-11-13 14:54:12,vpngate
-sstp://vpn:vpn@intranet-bpkskaboki.opengw.net:443,sstp,intranet-bpkskaboki.opengw.net,443,4074,0,alive,-,ID,182.9.226.40,AS23693 PT. Telekomunikasi Selular,PT. Telekomunikasi Selular,isp,2026-11-06 14:52:45,vpngate
-sstp://vpn:vpn@vpn265216273.opengw.net:1459,sstp,vpn265216273.opengw.net,1459,4082,0,alive,-,KR,118.37.33.91,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-19 12:45:55,vpngate
-sstp://vpn:vpn@vpn127203103.opengw.net:1621,sstp,vpn127203103.opengw.net,1621,4083,0,alive,-,JP,180.144.156.188,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn936512836.opengw.net:1675,sstp,vpn936512836.opengw.net,1675,4083,0,alive,-,KR,61.85.153.157,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn107768805.opengw.net:995,sstp,vpn107768805.opengw.net,995,4085,0,alive,-,KR,211.46.17.141,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn384389733.opengw.net:995,sstp,vpn384389733.opengw.net,995,4090,0,alive,-,KR,14.42.181.138,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-17 08:16:24,vpngate
-sstp://vpn:vpn@vpn314046814.opengw.net:1792,sstp,vpn314046814.opengw.net,1792,4093,0,alive,-,KR,221.151.149.159,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn217330954.opengw.net:1871,sstp,vpn217330954.opengw.net,1871,4093,0,alive,-,KR,27.117.225.40,AS9756 SK Broadband Co Ltd,SK Broadband Co Ltd,isp,2026-11-18 08:16:22,vpngate
-sstp://vpn:vpn@vpn802629635.opengw.net:1878,sstp,vpn802629635.opengw.net,1878,4102,0,alive,-,KR,112.223.241.142,AS3786 LG DACOM Corporation,LG DACOM Corporation,isp,2026-11-10 15:23:16,vpngate
-sstp://vpn:vpn@vpn889393112.opengw.net:1900,sstp,vpn889393112.opengw.net,1900,4104,0,alive,-,JP,153.220.188.97,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-04 14:35:03,vpngate
-sstp://vpn:vpn@vpn909561523.opengw.net:995,sstp,vpn909561523.opengw.net,995,4104,0,alive,-,KR,183.100.246.96,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-08 14:06:45,vpngate
-sstp://vpn:vpn@vpn736555992.opengw.net:1905,sstp,vpn736555992.opengw.net,1905,4105,0,alive,-,KR,125.136.43.108,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn644344996.opengw.net:1628,sstp,vpn644344996.opengw.net,1628,4110,0,alive,-,KR,222.111.8.2,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-21 15:52:42,vpngate
-sstp://vpn:vpn@vpn780884596.opengw.net:995,sstp,vpn780884596.opengw.net,995,4111,0,alive,-,KR,59.15.18.145,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-03 14:55:56,vpngate
-sstp://vpn:vpn@vpn669851144.opengw.net:995,sstp,vpn669851144.opengw.net,995,4118,0,alive,-,KR,123.199.89.86,AS10066 LG HelloVision Corp.,LG HelloVision Corp.,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn245905369.opengw.net:1362,sstp,vpn245905369.opengw.net,1362,4118,0,alive,-,KR,180.211.26.133,AS45361 Ulsan Jung-Ang Broadcasting Network,Ulsan Jung-Ang Broadcasting Network,isp,2026-11-02 14:11:43,vpngate
-sstp://vpn:vpn@vpn385564263.opengw.net:995,sstp,vpn385564263.opengw.net,995,4121,0,alive,-,KR,168.126.161.22,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-09 14:13:10,vpngate
-sstp://vpn:vpn@vpn225306834.opengw.net:1935,sstp,vpn225306834.opengw.net,1935,4131,0,alive,-,JP,58.189.110.188,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn500645444.opengw.net:995,sstp,vpn500645444.opengw.net,995,4133,0,alive,-,KR,121.189.172.218,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-12 15:18:03,vpngate
-sstp://vpn:vpn@vpn237594298.opengw.net:1561,sstp,vpn237594298.opengw.net,1561,4140,0,alive,-,JP,60.155.217.135,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn587535377.opengw.net:995,sstp,vpn587535377.opengw.net,995,4145,0,alive,-,KR,14.53.158.56,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn674389918.opengw.net:995,sstp,vpn674389918.opengw.net,995,4158,0,alive,-,KR,112.171.113.91,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn508575048.opengw.net:1783,sstp,vpn508575048.opengw.net,1783,4167,0,alive,-,JP,123.48.70.74,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn209288240.opengw.net:1445,sstp,vpn209288240.opengw.net,1445,4174,0,alive,-,KR,218.145.215.92,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-20 08:16:22,vpngate
-sstp://vpn:vpn@vpn939092521.opengw.net:995,sstp,vpn939092521.opengw.net,995,4175,0,alive,-,KR,121.136.87.235,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn243982902.opengw.net:1624,sstp,vpn243982902.opengw.net,1624,4177,0,alive,-,JP,119.26.188.175,AS9617 SUTV,SUTV,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn269593454.opengw.net:1211,sstp,vpn269593454.opengw.net,1211,4177,0,alive,-,KR,1.214.177.206,AS3786 LG DACOM Corporation,LG DACOM Corporation,isp,2026-10-14 12:57:52,vpngate
-sstp://vpn:vpn@vpn196331168.opengw.net:1903,sstp,vpn196331168.opengw.net,1903,4184,0,alive,-,KR,220.120.195.200,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn824185996.opengw.net:1819,sstp,vpn824185996.opengw.net,1819,4201,0,alive,-,KR,118.34.210.174,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn448129650.opengw.net:1625,sstp,vpn448129650.opengw.net,1625,4202,0,alive,-,KR,118.91.21.180,AS45374 CCS,CCS,isp,2026-11-02 14:11:43,vpngate
-sstp://vpn:vpn@vpn255201593.opengw.net:1338,sstp,vpn255201593.opengw.net,1338,4205,0,alive,-,KR,220.77.208.68,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-12 15:18:03,vpngate
-sstp://vpn:vpn@vpn631682929.opengw.net:1985,sstp,vpn631682929.opengw.net,1985,4210,0,alive,-,KR,175.199.129.108,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-03 14:55:56,vpngate
-sstp://vpn:vpn@vpn555510505.opengw.net:1982,sstp,vpn555510505.opengw.net,1982,4210,0,alive,-,JP,60.95.184.243,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn835280998.opengw.net:995,sstp,vpn835280998.opengw.net,995,4231,0,alive,-,KR,123.199.109.248,AS10066 LG HelloVision Corp.,LG HelloVision Corp.,isp,2026-11-11 14:31:06,vpngate
-sstp://vpn:vpn@vpn919430003.opengw.net:1384,sstp,vpn919430003.opengw.net,1384,4233,0,alive,-,KR,118.48.244.181,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-16 08:16:14,vpngate
-sstp://vpn:vpn@vpn893972689.opengw.net:1934,sstp,vpn893972689.opengw.net,1934,4233,0,alive,-,KR,121.186.118.191,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn244205492.opengw.net:1697,sstp,vpn244205492.opengw.net,1697,4239,0,alive,-,KR,175.201.195.240,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-22 08:16:43,vpngate
-sstp://vpn:vpn@vpn165898664.opengw.net:995,sstp,vpn165898664.opengw.net,995,4246,0,alive,-,KR,59.13.160.154,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-28 08:16:36,vpngate
-sstp://vpn:vpn@vpn864577769.opengw.net:995,sstp,vpn864577769.opengw.net,995,4256,0,alive,-,KR,183.108.199.213,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-06 14:52:45,vpngate
-sstp://vpn:vpn@vpn937509069.opengw.net:995,sstp,vpn937509069.opengw.net,995,4272,0,alive,-,KR,222.121.5.240,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-06 14:52:45,vpngate
-sstp://vpn:vpn@fing.opengw.net:992,sstp,fing.opengw.net,992,4290,0,alive,-,SA,188.49.69.32,AS25019 Saudi Telecom Company JSC,Saudi Telecom Company JSC,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn176028958.opengw.net:1756,sstp,vpn176028958.opengw.net,1756,4307,0,alive,-,JP,119.171.255.242,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-10-14 12:57:52,vpngate
-sstp://vpn:vpn@vpn275519280.opengw.net:1897,sstp,vpn275519280.opengw.net,1897,4313,0,alive,-,JP,122.197.64.42,AS9617 SUTV,SUTV,isp,2026-11-28 08:16:36,vpngate
-sstp://vpn:vpn@vpn258242456.opengw.net:1659,sstp,vpn258242456.opengw.net,1659,4325,0,alive,-,JP,113.154.38.15,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-18 08:16:22,vpngate
-sstp://vpn:vpn@vpn727893093.opengw.net:1292,sstp,vpn727893093.opengw.net,1292,4339,0,alive,-,KR,121.149.141.149,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn100175592.opengw.net:1313,sstp,vpn100175592.opengw.net,1313,4341,0,alive,-,AR,190.229.110.193,AS7303 Telecom Argentina S.A.,Telecom Argentina S.A.,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn885476520.opengw.net:1830,sstp,vpn885476520.opengw.net,1830,4342,0,alive,-,JP,106.159.116.186,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn258326420.opengw.net:1662,sstp,vpn258326420.opengw.net,1662,4344,0,alive,-,KR,114.203.5.161,AS9318 SK Broadband,SK Broadband,isp,2026-11-16 08:16:14,vpngate
-sstp://vpn:vpn@vpn587057222.opengw.net:1817,sstp,vpn587057222.opengw.net,1817,4344,0,alive,-,JP,133.218.182.132,AS2497 Internet Initiative Japan Inc.,Internet Initiative Japan Inc.,isp,2026-10-18 12:38:28,vpngate
-sstp://vpn:vpn@vpn512980585.opengw.net:1847,sstp,vpn512980585.opengw.net,1847,4346,0,alive,-,KR,121.145.217.199,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn961954281.opengw.net:1890,sstp,vpn961954281.opengw.net,1890,4347,0,alive,-,JP,126.214.179.9,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn833665549.opengw.net:1809,sstp,vpn833665549.opengw.net,1809,4354,0,alive,-,KR,183.105.2.201,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-13 14:54:12,vpngate
-sstp://vpn:vpn@vpn757981971.opengw.net:1440,sstp,vpn757981971.opengw.net,1440,4359,0,alive,-,KR,121.132.2.47,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn521310356.opengw.net:995,sstp,vpn521310356.opengw.net,995,4390,0,alive,-,KR,211.174.64.187,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-07 14:03:05,vpngate
-sstp://vpn:vpn@vpn493435183.opengw.net:1808,sstp,vpn493435183.opengw.net,1808,4404,0,alive,-,KR,211.226.71.219,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-15 12:44:41,vpngate
-sstp://vpn:vpn@vpn953025003.opengw.net:1520,sstp,vpn953025003.opengw.net,1520,4409,0,alive,-,JP,112.70.195.227,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn799731089.opengw.net:995,sstp,vpn799731089.opengw.net,995,4410,0,alive,-,KR,59.27.202.111,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-08 14:09:40,vpngate
-sstp://vpn:vpn@vpn842821628.opengw.net:1954,sstp,vpn842821628.opengw.net,1954,4415,0,alive,-,JP,218.216.14.30,AS10000 Nagasaki Cable Media,Nagasaki Cable Media,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn953140495.opengw.net:995,sstp,vpn953140495.opengw.net,995,4423,0,alive,-,KR,175.195.189.138,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-04 14:35:03,vpngate
-sstp://vpn:vpn@vpn676945411.opengw.net:1236,sstp,vpn676945411.opengw.net,1236,4438,0,alive,-,KR,182.226.193.209,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-09 14:39:00,vpngate
-sstp://vpn:vpn@vpn122714670.opengw.net:1283,sstp,vpn122714670.opengw.net,1283,4474,0,alive,-,RU,5.189.196.204,"AS12737 KrasPromStroy, LLC","KrasPromStroy, LLC",isp,2026-11-20 08:16:22,vpngate
-sstp://vpn:vpn@vpn776183153.opengw.net:1626,sstp,vpn776183153.opengw.net,1626,4499,0,alive,-,KR,42.82.223.31,AS9770 LG HelloVision Corp.,LG HelloVision Corp.,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn817586559.opengw.net:1580,sstp,vpn817586559.opengw.net,1580,4503,0,alive,-,JP,153.200.131.48,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-06 14:52:45,vpngate
-sstp://vpn:vpn@vpn215697364.opengw.net:1663,sstp,vpn215697364.opengw.net,1663,4572,0,alive,-,KR,118.41.251.223,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-10 15:23:16,vpngate
-sstp://vpn:vpn@vpn501671840.opengw.net:1285,sstp,vpn501671840.opengw.net,1285,4575,0,alive,-,JP,119.83.242.105,AS10010 TOKAI Communications Corporation,TOKAI Communications Corporation,isp,2026-11-09 14:39:00,vpngate
-sstp://vpn:vpn@vpn979703323.opengw.net:1456,sstp,vpn979703323.opengw.net,1456,4599,0,alive,-,JP,180.145.54.190,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn405907076.opengw.net:1387,sstp,vpn405907076.opengw.net,1387,4640,0,alive,-,KR,119.195.163.98,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-17 08:16:24,vpngate
-sstp://vpn:vpn@vpn916656683.opengw.net:1457,sstp,vpn916656683.opengw.net,1457,4683,0,alive,-,KR,222.120.166.120,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-09 14:39:00,vpngate
-sstp://vpn:vpn@vpn571765258.opengw.net:1194,sstp,vpn571765258.opengw.net,1194,4683,0,alive,-,KG,213.109.64.130,AS12764 AKNET Ltd.,AKNET Ltd.,isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn305114740.opengw.net:995,sstp,vpn305114740.opengw.net,995,4716,0,alive,-,KR,121.187.145.165,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-13 14:49:54,vpngate
-sstp://vpn:vpn@vpn417968628.opengw.net:1286,sstp,vpn417968628.opengw.net,1286,4814,0,alive,-,KR,121.142.104.60,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-14 12:57:52,vpngate
-sstp://vpn:vpn@vpn929411652.opengw.net:1612,sstp,vpn929411652.opengw.net,1612,4860,0,alive,-,IN,27.4.116.188,AS17488 HATHWAY CABLE AND DATACOM LIMITED,HATHWAY CABLE AND DATACOM LIMITED,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn265457647.opengw.net:1676,sstp,vpn265457647.opengw.net,1676,4975,0,alive,-,KR,211.38.228.168,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn650277207.opengw.net:1571,sstp,vpn650277207.opengw.net,1571,4976,0,alive,-,TH,171.4.86.138,AS138524 Triple T Broadband Public Company Limited,Triple T Broadband Public Company Limited,isp,2026-11-15 14:38:37,vpngate
-sstp://vpn:vpn@vpn178239969.opengw.net:1634,sstp,vpn178239969.opengw.net,1634,4992,0,alive,-,VN,42.114.157.74,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-11-12 15:18:03,vpngate
-sstp://vpn:vpn@vpn309937355.opengw.net:995,sstp,vpn309937355.opengw.net,995,4996,0,alive,-,KR,118.34.249.240,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-09 14:39:00,vpngate
-sstp://vpn:vpn@vpn289683841.opengw.net:995,sstp,vpn289683841.opengw.net,995,5005,0,alive,-,KR,14.38.129.116,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn684766837.opengw.net:1857,sstp,vpn684766837.opengw.net,1857,5066,0,alive,-,RU,45.140.95.8,AS8749 JSC Redcom-Internet,JSC Redcom-Internet,isp,2026-10-04 17:03:41,vpngate
-sstp://vpn:vpn@vpn893856919.opengw.net:1547,sstp,vpn893856919.opengw.net,1547,5127,0,alive,-,JP,117.109.39.10,"AS18081 Kintetsu Cable Network Co., Ltd.","Kintetsu Cable Network Co., Ltd.",isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn113281460.opengw.net:1589,sstp,vpn113281460.opengw.net,1589,5225,0,alive,-,TH,58.136.224.203,AS133481 AIS-Fibre,AIS-Fibre,isp,2026-11-25 08:16:29,vpngate
-sstp://vpn:vpn@vpn809278086.opengw.net:1356,sstp,vpn809278086.opengw.net,1356,5227,0,alive,-,VN,42.114.157.74,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-11-28 08:16:36,vpngate
-sstp://vpn:vpn@vpn450328422.opengw.net:1527,sstp,vpn450328422.opengw.net,1527,5308,0,alive,-,RU,88.206.20.68,AS8369 Intersvyaz-2 JSC,Intersvyaz-2 JSC,isp,2026-11-22 08:16:43,vpngate
-sstp://vpn:vpn@vpn716187063.opengw.net:1632,sstp,vpn716187063.opengw.net,1632,5356,0,alive,-,JP,133.114.90.172,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn514703500.opengw.net:1754,sstp,vpn514703500.opengw.net,1754,5500,0,alive,-,TH,27.130.47.18,AS133481 AIS-Fibre,AIS-Fibre,isp,2026-11-25 08:16:29,vpngate
-sstp://vpn:vpn@vpn279190265.opengw.net:1901,sstp,vpn279190265.opengw.net,1901,5504,0,alive,-,VN,42.114.157.74,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-11-12 15:18:03,vpngate
-sstp://vpn:vpn@vpn281352524.opengw.net:1821,sstp,vpn281352524.opengw.net,1821,5505,0,alive,-,KR,220.71.96.160,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-05 14:53:11,vpngate
-sstp://vpn:vpn@vpn693963656.opengw.net:995,sstp,vpn693963656.opengw.net,995,5662,0,alive,-,VN,42.117.205.248,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@vpn698373679.opengw.net:1911,sstp,vpn698373679.opengw.net,1911,5712,0,alive,-,KR,123.109.244.227,AS38097 SK Broadband Co Ltd,SK Broadband Co Ltd,isp,2026-10-20 12:55:22,vpngate
-sstp://vpn:vpn@vpn553682114.opengw.net:1550,sstp,vpn553682114.opengw.net,1550,5751,0,alive,-,ID,118.137.222.144,AS23700 Linknet-Fastnet ASN,Linknet-Fastnet ASN,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn881516329.opengw.net:1614,sstp,vpn881516329.opengw.net,1614,5780,0,alive,-,CA,72.53.71.173,AS11814 Distributel Communications Limited,Distributel Communications Limited,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn198732322.opengw.net:1312,sstp,vpn198732322.opengw.net,1312,6260,0,alive,-,JP,153.132.115.193,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-16 08:16:14,vpngate
-sstp://vpn:vpn@vpn506288440.opengw.net:1598,sstp,vpn506288440.opengw.net,1598,6530,0,alive,-,JP,59.135.146.174,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn993748122.opengw.net:1564,sstp,vpn993748122.opengw.net,1564,6869,0,alive,-,US,67.149.59.86,AS12083 WideOpenWest Finance LLC,WideOpenWest Finance LLC,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn312291996.opengw.net:995,sstp,vpn312291996.opengw.net,995,7182,0,alive,-,KR,220.92.176.69,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn887613862.opengw.net:1524,sstp,vpn887613862.opengw.net,1524,8907,0,alive,-,KR,211.194.138.171,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn884521498.opengw.net:995,sstp,vpn884521498.opengw.net,995,13411,0,alive,-,KR,58.29.140.252,AS9316 DACOM-PUBNETPLUS,DACOM-PUBNETPLUS,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn915274355.opengw.net:1504,sstp,vpn915274355.opengw.net,1504,266,1,timeout,-,US,73.44.77.130,"AS7922 Comcast Cable Communications, LLC","Comcast Cable Communications, LLC",isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@vpn554018431.opengw.net:995,sstp,vpn554018431.opengw.net,995,643,1,timeout,-,KR,121.170.29.237,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn330446180.opengw.net:1542,sstp,vpn330446180.opengw.net,1542,669,1,timeout,-,JP,61.11.157.161,"AS23783 Cable Networks Akita Co., ltd.","Cable Networks Akita Co., ltd.",isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn562173292.opengw.net:995,sstp,vpn562173292.opengw.net,995,671,1,timeout,-,KR,183.99.11.5,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn843244898.opengw.net:1695,sstp,vpn843244898.opengw.net,1695,693,1,timeout,-,KR,218.37.127.4,AS17864 SK Broadband Co Ltd,SK Broadband Co Ltd,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn126377407.opengw.net:1958,sstp,vpn126377407.opengw.net,1958,695,1,timeout,-,JP,126.219.0.177,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn450657493.opengw.net:1279,sstp,vpn450657493.opengw.net,1279,696,1,timeout,-,RU,90.157.3.61,AS12668 LLC KomTehCentr,LLC KomTehCentr,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn952825947.opengw.net:1419,sstp,vpn952825947.opengw.net,1419,718,1,timeout,-,KR,124.51.253.126,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-08 14:06:45,vpngate
-sstp://vpn:vpn@vpn182757269.opengw.net:1443,sstp,vpn182757269.opengw.net,1443,728,1,timeout,-,VN,183.80.71.140,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn765941161.opengw.net:1271,sstp,vpn765941161.opengw.net,1271,801,1,timeout,-,AE,2.50.202.231,AS5384 Emirates Telecommunications Corporation,Emirates Telecommunications Corporation,isp,2026-11-06 14:52:45,vpngate
-sstp://vpn:vpn@vpn163522777.opengw.net:1570,sstp,vpn163522777.opengw.net,1570,835,1,timeout,-,US,149.137.171.7,AS398777 Pioneer Connect,Pioneer Connect,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn825186256.opengw.net:1352,sstp,vpn825186256.opengw.net,1352,1161,1,timeout,-,JP,14.101.10.239,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-10-08 14:09:40,vpngate
-sstp://vpn:vpn@vpn592198160.opengw.net:1762,sstp,vpn592198160.opengw.net,1762,1199,1,timeout,-,JP,58.95.82.230,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn793900501.opengw.net:1387,sstp,vpn793900501.opengw.net,1387,1712,1,timeout,-,US,46.110.67.14,AS30600 Metronet,Metronet,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn615343043.opengw.net:1600,sstp,vpn615343043.opengw.net,1600,2045,1,timeout,-,US,47.229.129.14,AS20115 Charter Communications,Charter Communications,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@vpn398717146.opengw.net:1289,sstp,vpn398717146.opengw.net,1289,3037,1,timeout,-,JP,180.198.191.71,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn927671187.opengw.net:1759,sstp,vpn927671187.opengw.net,1759,3076,1,timeout,-,JP,180.36.129.121,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-02 14:11:43,vpngate
-sstp://vpn:vpn@vpn223114256.opengw.net:1210,sstp,vpn223114256.opengw.net,1210,3172,1,timeout,-,JP,126.26.219.99,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-06 14:52:45,vpngate
-sstp://vpn:vpn@vpn198331677.opengw.net:1515,sstp,vpn198331677.opengw.net,1515,3173,1,timeout,-,JP,114.183.38.13,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn616337766.opengw.net:1914,sstp,vpn616337766.opengw.net,1914,3318,1,timeout,-,JP,61.245.205.8,"AS23786 San-in Cable Vision CO.,LTD","San-in Cable Vision CO.,LTD",isp,2026-11-13 14:54:12,vpngate
-sstp://vpn:vpn@vpn232688011.opengw.net:1676,sstp,vpn232688011.opengw.net,1676,3423,1,timeout,-,JP,222.226.230.206,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-15 14:38:37,vpngate
-sstp://vpn:vpn@vpn393913001.opengw.net:1288,sstp,vpn393913001.opengw.net,1288,3475,1,timeout,-,JP,114.187.215.46,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-20 12:55:22,vpngate
-sstp://vpn:vpn@vpn911056332.opengw.net:1220,sstp,vpn911056332.opengw.net,1220,3478,1,timeout,-,JP,27.139.137.106,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-11-28 08:16:36,vpngate
-sstp://vpn:vpn@vpn160014288.opengw.net:1701,sstp,vpn160014288.opengw.net,1701,3489,1,timeout,-,JP,106.157.175.170,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn700189518.opengw.net:1843,sstp,vpn700189518.opengw.net,1843,3504,1,timeout,-,JP,175.129.193.120,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn984155907.opengw.net:1605,sstp,vpn984155907.opengw.net,1605,3523,1,timeout,-,BG,84.238.233.12,AS47402 Multimedia BG EOOD,Multimedia BG EOOD,isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn834141580.opengw.net:1451,sstp,vpn834141580.opengw.net,1451,3527,1,timeout,-,JP,183.176.42.161,"AS7522 STNet, Incorporated","STNet, Incorporated",isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn964630803.opengw.net:1568,sstp,vpn964630803.opengw.net,1568,3554,1,timeout,-,JP,126.206.11.243,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-20 08:16:22,vpngate
-sstp://vpn:vpn@vpn794119202.opengw.net:1592,sstp,vpn794119202.opengw.net,1592,3608,1,timeout,-,JP,160.13.215.192,AS2497 Internet Initiative Japan Inc.,Internet Initiative Japan Inc.,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn230691282.opengw.net:1779,sstp,vpn230691282.opengw.net,1779,3632,1,timeout,-,KR,183.104.166.210,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn660186524.opengw.net:1915,sstp,vpn660186524.opengw.net,1915,3635,1,timeout,-,KR,14.42.230.125,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-18 12:38:28,vpngate
-sstp://vpn:vpn@vpn629557345.opengw.net:1486,sstp,vpn629557345.opengw.net,1486,3674,1,timeout,-,JP,58.95.141.223,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn789082285.opengw.net:1411,sstp,vpn789082285.opengw.net,1411,3743,1,timeout,-,JP,114.182.70.143,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@vpn867088117.opengw.net:1598,sstp,vpn867088117.opengw.net,1598,3779,1,timeout,-,KR,211.213.226.149,AS9318 SK Broadband,SK Broadband,isp,2026-11-23 08:16:10,vpngate
-sstp://vpn:vpn@vpn564776824.opengw.net:1987,sstp,vpn564776824.opengw.net,1987,3788,1,timeout,-,JP,110.135.102.73,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn173812527.opengw.net:1410,sstp,vpn173812527.opengw.net,1410,3814,1,timeout,-,JP,125.48.49.130,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn953971298.opengw.net:1970,sstp,vpn953971298.opengw.net,1970,3834,1,timeout,-,RU,178.49.60.95,AS31200 Novotelecom Ltd,Novotelecom Ltd,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn226365648.opengw.net:1202,sstp,vpn226365648.opengw.net,1202,3844,1,timeout,-,KR,175.214.151.148,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-18 08:16:22,vpngate
-sstp://vpn:vpn@vpn329333029.opengw.net:995,sstp,vpn329333029.opengw.net,995,3877,1,timeout,-,KR,211.200.84.132,AS9318 SK Broadband,SK Broadband,isp,2026-11-22 08:16:43,vpngate
-sstp://vpn:vpn@vpn641679555.opengw.net:1602,sstp,vpn641679555.opengw.net,1602,3925,1,timeout,-,KR,182.212.242.209,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn103948172.opengw.net:1785,sstp,vpn103948172.opengw.net,1785,4029,1,timeout,-,AU,120.147.155.231,AS1221 Telstra Limited,Telstra Limited,isp,2026-10-03 16:48:27,vpngate
-sstp://vpn:vpn@vpn251616582.opengw.net:995,sstp,vpn251616582.opengw.net,995,4411,1,timeout,-,KR,175.196.206.107,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn689600419.opengw.net:1456,sstp,vpn689600419.opengw.net,1456,4649,1,timeout,-,RU,87.225.82.239,AS12389 Primorye NET,Primorye NET,isp,2026-11-11 14:31:06,vpngate
-sstp://vpn:vpn@vpn764427404.opengw.net:1716,sstp,vpn764427404.opengw.net,1716,4693,1,timeout,-,VN,14.226.222.20,AS45899 VNPT Corp,VNPT Corp,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn560167748.opengw.net:1432,sstp,vpn560167748.opengw.net,1432,4886,1,timeout,-,VN,171.240.181.142,AS7552 Viettel Group,Viettel Group,isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn140213830.opengw.net:1513,sstp,vpn140213830.opengw.net,1513,4960,1,timeout,-,KR,14.41.61.73,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-20 08:16:22,vpngate
-sstp://vpn:vpn@vpn521965128.opengw.net:1754,sstp,vpn521965128.opengw.net,1754,5221,1,timeout,-,JP,113.145.220.179,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn753108762.opengw.net:1847,sstp,vpn753108762.opengw.net,1847,5431,1,timeout,-,RU,82.162.185.10,AS12389 Primorye NET,Primorye NET,isp,2026-11-21 08:16:56,vpngate
-sstp://vpn:vpn@vpn398848953.opengw.net:1482,sstp,vpn398848953.opengw.net,1482,5466,1,timeout,-,RU,95.154.89.139,AS44724 Octopusnet LTD,Octopusnet LTD,isp,2026-11-15 14:38:37,vpngate
-sstp://vpn:vpn@vpn643142339.opengw.net:1205,sstp,vpn643142339.opengw.net,1205,7238,1,timeout,-,KR,125.129.66.184,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn673197455.opengw.net:1323,sstp,vpn673197455.opengw.net,1323,8923,1,timeout,-,KR,220.126.84.181,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn907463033.opengw.net:1327,sstp,vpn907463033.opengw.net,1327,9816,1,timeout,-,JP,218.220.155.188,AS9617 SUTV,SUTV,isp,2026-11-17 08:16:24,vpngate
-sstp://vpn:vpn@vpn404729389.opengw.net:1997,sstp,vpn404729389.opengw.net,1997,11652,1,timeout,-,KR,119.65.135.214,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn257212106.opengw.net:1472,sstp,vpn257212106.opengw.net,1472,0,1,timeout,,KR,14.32.199.89,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn396012273.opengw.net:1291,sstp,vpn396012273.opengw.net,1291,0,1,timeout,,JP,49.129.59.123,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn103832537.opengw.net:1347,sstp,vpn103832537.opengw.net,1347,0,1,timeout,,RU,2.63.104.187,AS12389 Primorye NET,Primorye NET,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn441293240.opengw.net:1471,sstp,vpn441293240.opengw.net,1471,0,1,timeout,,KR,58.76.160.111,AS7562 HCN Dongjak,HCN Dongjak,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn108518620.opengw.net:995,sstp,vpn108518620.opengw.net,995,0,1,timeout,,KR,222.98.239.107,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn394246060.opengw.net:995,sstp,vpn394246060.opengw.net,995,0,1,timeout,,KR,59.6.212.201,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn704958282.opengw.net:1986,sstp,vpn704958282.opengw.net,1986,0,1,timeout,,RU,78.36.88.89,AS12389 Primorye NET,Primorye NET,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn935079673.opengw.net:995,sstp,vpn935079673.opengw.net,995,0,1,timeout,,KR,121.147.227.61,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn349283646.opengw.net:1800,sstp,vpn349283646.opengw.net,1800,0,1,timeout,,JP,180.197.114.104,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn666480754.opengw.net:995,sstp,vpn666480754.opengw.net,995,0,1,timeout,,KR,220.78.160.253,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
-sstp://vpn:vpn@vpn431914003.opengw.net:1526,sstp,vpn431914003.opengw.net,1526,950,2,timeout,-,JP,175.129.64.205,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn928426686.opengw.net:1743,sstp,vpn928426686.opengw.net,1743,955,2,timeout,-,JP,59.129.181.59,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-28 08:16:36,vpngate
-sstp://vpn:vpn@vpn436881174.opengw.net:995,sstp,vpn436881174.opengw.net,995,1028,2,timeout,-,KR,58.232.223.51,AS9318 SK Broadband,SK Broadband,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn201135917.opengw.net:995,sstp,vpn201135917.opengw.net,995,1177,2,timeout,-,RU,89.250.5.130,AS41349 Limited Liability Company MVM Technology,Limited Liability Company MVM Technology,education,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn592186041.opengw.net:1279,sstp,vpn592186041.opengw.net,1279,2125,2,timeout,-,US,69.201.144.202,AS12271 Charter Communications Inc,Charter Communications Inc,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn131624878.opengw.net:1244,sstp,vpn131624878.opengw.net,1244,2144,2,timeout,-,JP,124.143.105.110,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-11-28 08:16:36,vpngate
-sstp://vpn:vpn@vpn291007099.opengw.net:1522,sstp,vpn291007099.opengw.net,1522,2248,2,timeout,-,JP,126.28.218.117,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-10-01 00:00:00,vpngate
-sstp://vpn:vpn@vpn705687526.opengw.net:1932,sstp,vpn705687526.opengw.net,1932,2363,2,timeout,-,JP,147.192.42.21,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn911251431.opengw.net:1661,sstp,vpn911251431.opengw.net,1661,2645,2,timeout,-,JP,126.109.240.160,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-02 14:11:43,vpngate
-sstp://vpn:vpn@vpn641759273.opengw.net:1754,sstp,vpn641759273.opengw.net,1754,2661,2,timeout,-,JP,113.154.3.100,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-08 14:06:45,vpngate
-sstp://vpn:vpn@vpn705026594.opengw.net:1774,sstp,vpn705026594.opengw.net,1774,2665,2,timeout,-,JP,124.44.143.68,AS9595 NTT-ME Corporation,NTT-ME Corporation,isp,2026-11-24 08:16:34,vpngate
-sstp://vpn:vpn@vpn622613092.opengw.net:1496,sstp,vpn622613092.opengw.net,1496,2669,2,timeout,-,JP,221.188.59.229,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-10 15:23:16,vpngate
-sstp://vpn:vpn@vpn913413223.opengw.net:1888,sstp,vpn913413223.opengw.net,1888,2704,2,timeout,-,JP,182.164.51.10,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn778963836.opengw.net:1678,sstp,vpn778963836.opengw.net,1678,2707,2,timeout,-,JP,119.173.200.77,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn657969707.opengw.net:1622,sstp,vpn657969707.opengw.net,1622,2722,2,timeout,-,JP,150.31.13.219,AS2497 Internet Initiative Japan Inc.,Internet Initiative Japan Inc.,isp,2026-10-17 12:31:38,vpngate
-sstp://vpn:vpn@vpn530288126.opengw.net:1508,sstp,vpn530288126.opengw.net,1508,2761,2,timeout,-,JP,153.171.71.209,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-25 08:16:29,vpngate
-sstp://vpn:vpn@vpn353909792.opengw.net:1760,sstp,vpn353909792.opengw.net,1760,2770,2,timeout,-,JP,124.213.90.207,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-20 08:16:22,vpngate
-sstp://vpn:vpn@vpn164052449.opengw.net:1327,sstp,vpn164052449.opengw.net,1327,2889,2,timeout,-,JP,153.169.215.101,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn303071146.opengw.net:1684,sstp,vpn303071146.opengw.net,1684,2905,2,timeout,-,KR,116.121.173.112,AS9318 SK Broadband,SK Broadband,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn683811137.opengw.net:1703,sstp,vpn683811137.opengw.net,1703,2910,2,timeout,-,KR,182.215.174.9,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-19 08:16:21,vpngate
-sstp://vpn:vpn@vpn395965941.opengw.net:1793,sstp,vpn395965941.opengw.net,1793,2918,2,timeout,-,KR,59.18.191.96,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn515221279.opengw.net:995,sstp,vpn515221279.opengw.net,995,3045,2,timeout,-,KR,183.101.91.157,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-27 08:17:07,vpngate
-sstp://vpn:vpn@vpn362982314.opengw.net:995,sstp,vpn362982314.opengw.net,995,3050,2,timeout,-,KR,14.41.120.180,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn977196819.opengw.net:995,sstp,vpn977196819.opengw.net,995,3085,2,timeout,-,KR,211.216.117.13,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-28 08:16:36,vpngate
-sstp://vpn:vpn@vpn326161661.opengw.net:995,sstp,vpn326161661.opengw.net,995,3124,2,timeout,-,KR,128.134.220.216,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-14 14:39:09,vpngate
-sstp://vpn:vpn@vpn763610422.opengw.net:995,sstp,vpn763610422.opengw.net,995,3186,2,timeout,-,KR,121.189.132.53,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn227656524.opengw.net:995,sstp,vpn227656524.opengw.net,995,3267,2,timeout,-,KR,14.138.226.224,AS10036 DLIVE,DLIVE,isp,2026-11-29 08:16:29,vpngate
-sstp://vpn:vpn@vpn844268978.opengw.net:1635,sstp,vpn844268978.opengw.net,1635,4122,2,timeout,-,TH,27.130.98.166,AS133481 AIS-Fibre,AIS-Fibre,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn175895065.opengw.net:1237,sstp,vpn175895065.opengw.net,1237,4345,2,timeout,-,RU,194.246.93.151,AS202619 Dovecom LLC,Dovecom LLC,isp,2026-11-30 08:16:22,vpngate
-sstp://vpn:vpn@vpn838674243.opengw.net:1671,sstp,vpn838674243.opengw.net,1671,4603,2,timeout,-,JP,180.23.147.67,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-26 08:16:35,vpngate
-sstp://vpn:vpn@vpn284186363.opengw.net:1694,sstp,vpn284186363.opengw.net,1694,0,2,timeout,,RU,81.4.226.163,AS15774 TTK-Chita/BRAS1 in Hilok,TTK-Chita/BRAS1 in Hilok,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn246359863.opengw.net:1895,sstp,vpn246359863.opengw.net,1895,0,2,timeout,,CA,142.113.194.187,AS577 Bell Canada,Bell Canada,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn407927815.opengw.net:1424,sstp,vpn407927815.opengw.net,1424,0,2,timeout,,KR,14.39.88.203,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn892475707.opengw.net:1386,sstp,vpn892475707.opengw.net,1386,0,2,timeout,,TH,27.130.58.184,AS133481 AIS-Fibre,AIS-Fibre,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn637265506.opengw.net:1259,sstp,vpn637265506.opengw.net,1259,0,2,timeout,,RU,5.189.42.17,AS12668 LLC KomTehCentr,LLC KomTehCentr,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn249879541.opengw.net:1687,sstp,vpn249879541.opengw.net,1687,0,2,timeout,,JP,219.75.155.103,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn193342579.opengw.net:1863,sstp,vpn193342579.opengw.net,1863,0,2,timeout,,JP,111.96.174.175,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn322874312.opengw.net:1224,sstp,vpn322874312.opengw.net,1224,0,2,timeout,,JP,163.131.158.69,"AS131916 Tokyo Bay Network Co.,Ltd.","Tokyo Bay Network Co.,Ltd.",isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn153810364.opengw.net:1752,sstp,vpn153810364.opengw.net,1752,0,2,timeout,,US,68.205.194.135,"AS33363 Charter Communications, Inc","Charter Communications, Inc",isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn458579437.opengw.net:995,sstp,vpn458579437.opengw.net,995,0,2,timeout,,KR,220.71.220.210,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn481014833.opengw.net:1685,sstp,vpn481014833.opengw.net,1685,0,2,timeout,,RU,176.213.117.115,"AS52207 JSC ""ER-Telecom Holding""","JSC ""ER-Telecom Holding""",isp,2026-12-01 08:17:35,vpngate
-sstp://vpn:vpn@vpn293598259.opengw.net:995,sstp,vpn293598259.opengw.net,995,0,2,timeout,,KR,222.101.126.242,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn748539980.opengw.net:1717,sstp,vpn748539980.opengw.net,1717,659,0,alive,-,JP,60.93.7.71,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-16 08:16:14,vpngate
+sstp://vpn:vpn@laud.opengw.net:443,sstp,laud.opengw.net,443,697,0,alive,-,JP,115.179.206.241,AS2519 ARTERIA Networks Corporation,ARTERIA Networks Corporation,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn379858910.opengw.net:1224,sstp,vpn379858910.opengw.net,1224,712,0,alive,-,JP,126.115.253.212,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn801875041.opengw.net:1382,sstp,vpn801875041.opengw.net,1382,717,0,alive,-,US,74.83.248.218,AS6181 CINCINNATI BELL,CINCINNATI BELL,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn435819101.opengw.net:1845,sstp,vpn435819101.opengw.net,1845,851,0,alive,-,US,47.141.29.68,"AS5650 Frontier Communications of America, Inc.","Frontier Communications of America, Inc.",isp,2026-11-16 08:16:14,vpngate
+sstp://vpn:vpn@vpn113306468.opengw.net:1564,sstp,vpn113306468.opengw.net,1564,866,0,alive,-,MX,189.228.148.198,AS8151 UNINET,UNINET,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn396939205.opengw.net:1797,sstp,vpn396939205.opengw.net,1797,880,0,alive,-,CA,181.200.8.158,AS5769 Videotron Ltee,Videotron Ltee,isp,2026-11-18 08:16:22,vpngate
+sstp://vpn:vpn@vpn581649262.opengw.net:1907,sstp,vpn581649262.opengw.net,1907,1028,0,alive,-,RU,109.235.25.103,AS43761 SvyazService Ltd,SvyazService Ltd,isp,2026-11-20 08:16:22,vpngate
+sstp://vpn:vpn@vpn201135917.opengw.net:995,sstp,vpn201135917.opengw.net,995,1037,0,alive,-,RU,89.250.5.130,AS41349 Limited Liability Company MVM Technology,Limited Liability Company MVM Technology,education,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn423652482.opengw.net:992,sstp,vpn423652482.opengw.net,992,1075,0,alive,-,PE,190.117.30.185,AS12252 America Movil Peru S.A.C.,America Movil Peru S.A.C.,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn728522540.opengw.net:1227,sstp,vpn728522540.opengw.net,1227,1097,0,alive,-,RU,78.29.54.56,AS8369 Intersvyaz-2 JSC,Intersvyaz-2 JSC,isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn812971513.opengw.net:995,sstp,vpn812971513.opengw.net,995,1098,0,alive,-,RU,188.186.107.143,AS41682 JSC ER-Telecom Holding Tyumen branch,JSC ER-Telecom Holding Tyumen branch,isp,2026-11-25 08:16:29,vpngate
+sstp://vpn:vpn@vpn777651061.opengw.net:1326,sstp,vpn777651061.opengw.net,1326,1102,0,alive,-,JP,118.159.28.138,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-03 14:55:56,vpngate
+sstp://vpn:vpn@vpn962080154.opengw.net:1688,sstp,vpn962080154.opengw.net,1688,1107,0,alive,-,JP,106.161.52.157,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn637265506.opengw.net:1259,sstp,vpn637265506.opengw.net,1259,1111,0,alive,-,RU,5.189.42.17,AS12668 LLC KomTehCentr,LLC KomTehCentr,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn604676767.opengw.net:1463,sstp,vpn604676767.opengw.net,1463,1115,0,alive,-,JP,180.28.85.203,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@vpn453085161.opengw.net:443,sstp,vpn453085161.opengw.net,443,1120,0,alive,-,JP,124.35.90.69,AS17506 ARTERIA Networks Corporation,ARTERIA Networks Corporation,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@vpn836042621.opengw.net:1294,sstp,vpn836042621.opengw.net,1294,1120,0,alive,-,JP,211.128.17.88,"AS17529 STARCAT Co., LTD.","STARCAT Co., LTD.",isp,2026-10-13 14:49:54,vpngate
+sstp://vpn:vpn@vpn137812529.opengw.net:1240,sstp,vpn137812529.opengw.net,1240,1122,0,alive,-,JP,218.228.192.151,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn221983504.opengw.net:1299,sstp,vpn221983504.opengw.net,1299,1126,0,alive,-,JP,125.29.103.65,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn673622597.opengw.net:1592,sstp,vpn673622597.opengw.net,1592,1128,0,alive,-,JP,60.121.223.189,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn750706241.opengw.net:1995,sstp,vpn750706241.opengw.net,1995,1128,0,alive,-,JP,118.104.101.56,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn320780275.opengw.net:1754,sstp,vpn320780275.opengw.net,1754,1134,0,alive,-,JP,182.169.5.250,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-17 08:16:24,vpngate
+sstp://vpn:vpn@vpn953960224.opengw.net:1223,sstp,vpn953960224.opengw.net,1223,1135,0,alive,-,JP,106.173.94.75,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-10-13 14:49:54,vpngate
+sstp://vpn:vpn@vpn748367065.opengw.net:1642,sstp,vpn748367065.opengw.net,1642,1137,0,alive,-,JP,60.150.170.138,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn844197835.opengw.net:1411,sstp,vpn844197835.opengw.net,1411,1138,0,alive,-,JP,180.198.9.159,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn579453483.opengw.net:1730,sstp,vpn579453483.opengw.net,1730,1139,0,alive,-,JP,111.169.157.96,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn291090802.opengw.net:1878,sstp,vpn291090802.opengw.net,1878,1143,0,alive,-,JP,118.106.120.218,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-10-06 14:25:18,vpngate
+sstp://vpn:vpn@vpn964630803.opengw.net:1568,sstp,vpn964630803.opengw.net,1568,1144,0,alive,-,JP,126.206.11.243,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-20 08:16:22,vpngate
+sstp://vpn:vpn@vpn853980609.opengw.net:1313,sstp,vpn853980609.opengw.net,1313,1144,0,alive,-,RU,95.191.248.168,AS12389 Primorye NET,Primorye NET,isp,2026-11-15 14:38:37,vpngate
+sstp://vpn:vpn@vpn177768996.opengw.net:1635,sstp,vpn177768996.opengw.net,1635,1146,0,alive,-,JP,221.44.173.56,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-20 08:16:22,@otcjlq
+sstp://vpn:vpn@vpn853382218.opengw.net:1554,sstp,vpn853382218.opengw.net,1554,1147,0,alive,-,JP,14.133.214.98,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn352310698.opengw.net:1755,sstp,vpn352310698.opengw.net,1755,1147,0,alive,-,JP,106.176.25.38,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn736504438.opengw.net:1834,sstp,vpn736504438.opengw.net,1834,1148,0,alive,-,JP,126.103.157.140,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-10-14 12:57:52,vpngate
+sstp://vpn:vpn@vpn475680815.opengw.net:1376,sstp,vpn475680815.opengw.net,1376,1152,0,alive,-,JP,126.34.160.86,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-22 08:16:43,vpngate
+sstp://vpn:vpn@vpn961954281.opengw.net:1890,sstp,vpn961954281.opengw.net,1890,1162,0,alive,-,JP,126.214.179.9,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn540846288.opengw.net:1679,sstp,vpn540846288.opengw.net,1679,1163,0,alive,-,JP,36.14.180.163,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn121128130.opengw.net:1292,sstp,vpn121128130.opengw.net,1292,1163,0,alive,-,JP,27.84.184.174,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn341010937.opengw.net:1262,sstp,vpn341010937.opengw.net,1262,1163,0,alive,-,JP,222.5.66.192,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn126377407.opengw.net:1958,sstp,vpn126377407.opengw.net,1958,1166,0,alive,-,JP,126.219.0.177,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn781255925.opengw.net:1674,sstp,vpn781255925.opengw.net,1674,1166,0,alive,-,JP,153.203.26.185,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn953140495.opengw.net:995,sstp,vpn953140495.opengw.net,995,1174,0,alive,-,KR,175.195.189.138,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-04 14:35:03,vpngate
+sstp://vpn:vpn@vpn574906134.opengw.net:1463,sstp,vpn574906134.opengw.net,1463,1174,0,alive,-,KR,114.205.246.213,AS9318 SK Broadband,SK Broadband,isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn195809939.opengw.net:1632,sstp,vpn195809939.opengw.net,1632,1175,0,alive,-,KR,221.165.229.38,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-03 14:55:56,vpngate
+sstp://vpn:vpn@vpn357527127.opengw.net:1611,sstp,vpn357527127.opengw.net,1611,1175,0,alive,-,JP,126.91.244.38,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn416596627.opengw.net:995,sstp,vpn416596627.opengw.net,995,1175,0,alive,-,KR,119.203.61.190,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn679769325.opengw.net:1701,sstp,vpn679769325.opengw.net,1701,1176,0,alive,-,JP,183.77.92.122,"AS4685 ASAHI Net, Inc.","ASAHI Net, Inc.",isp,2026-11-16 08:16:14,vpngate
+sstp://vpn:vpn@vpn812357243.opengw.net:1752,sstp,vpn812357243.opengw.net,1752,1178,0,alive,-,KR,222.99.195.19,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-07 14:03:05,vpngate
+sstp://vpn:vpn@vpn201053993.opengw.net:1386,sstp,vpn201053993.opengw.net,1386,1179,0,alive,-,KR,121.161.33.240,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-04 14:35:03,vpngate
+sstp://vpn:vpn@vpn144440524.opengw.net:995,sstp,vpn144440524.opengw.net,995,1179,0,alive,-,KR,121.139.54.121,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-17 12:31:38,vpngate
+sstp://vpn:vpn@vpn938522983.opengw.net:1822,sstp,vpn938522983.opengw.net,1822,1181,0,alive,-,JP,153.161.249.162,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-22 08:16:43,vpngate
+sstp://vpn:vpn@vpn762463221.opengw.net:995,sstp,vpn762463221.opengw.net,995,1181,0,alive,-,KR,112.168.137.126,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn603192043.opengw.net:1410,sstp,vpn603192043.opengw.net,1410,1182,0,alive,-,KR,49.166.176.121,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn315315201.opengw.net:1215,sstp,vpn315315201.opengw.net,1215,1185,0,alive,-,KR,14.47.68.46,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-15 12:44:41,vpngate
+sstp://vpn:vpn@vpn184169581.opengw.net:1713,sstp,vpn184169581.opengw.net,1713,1186,0,alive,-,JP,61.46.101.187,AS9617 SUTV,SUTV,isp,2026-11-02 14:11:43,vpngate
+sstp://vpn:vpn@vpn592198160.opengw.net:1762,sstp,vpn592198160.opengw.net,1762,1187,0,alive,-,JP,58.95.82.230,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn887613862.opengw.net:1524,sstp,vpn887613862.opengw.net,1524,1189,0,alive,-,KR,211.194.138.171,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn906340167.opengw.net:1701,sstp,vpn906340167.opengw.net,1701,1190,0,alive,-,KR,180.230.30.211,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-10-03 22:57:17,vpngate
+sstp://vpn:vpn@vpn289683841.opengw.net:995,sstp,vpn289683841.opengw.net,995,1199,0,alive,-,KR,14.38.129.116,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn948322276.opengw.net:1236,sstp,vpn948322276.opengw.net,1236,1200,0,alive,-,KR,116.123.14.251,AS9318 SK Broadband,SK Broadband,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn934874143.opengw.net:1479,sstp,vpn934874143.opengw.net,1479,1201,0,alive,-,KR,118.36.148.190,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-25 08:16:29,vpngate
+sstp://vpn:vpn@vpn627806105.opengw.net:995,sstp,vpn627806105.opengw.net,995,1202,0,alive,-,KR,220.117.247.117,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-26 08:16:35,vpngate
+sstp://vpn:vpn@vpn602568162.opengw.net:1828,sstp,vpn602568162.opengw.net,1828,1210,0,alive,-,KR,49.165.136.156,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-10-21 15:52:42,vpngate
+sstp://vpn:vpn@vpn590399715.opengw.net:1532,sstp,vpn590399715.opengw.net,1532,1228,0,alive,-,RU,46.43.232.14,"AS44347 Limited Company ""SiNT""","Limited Company ""SiNT""",isp,2026-11-22 08:16:43,vpngate
+sstp://vpn:vpn@vpn957218909.opengw.net:1814,sstp,vpn957218909.opengw.net,1814,1230,0,alive,-,KR,123.248.163.147,AS9845 LG HelloVision Corp.,LG HelloVision Corp.,isp,2026-11-11 14:31:06,vpngate
+sstp://vpn:vpn@vpn759761201.opengw.net:1521,sstp,vpn759761201.opengw.net,1521,1288,0,alive,-,AU,125.253.56.120,AS38195 SUPERLOOP (AUSTRALIA) PTY LTD,SUPERLOOP (AUSTRALIA) PTY LTD,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@vpn344602886.opengw.net:1566,sstp,vpn344602886.opengw.net,1566,1326,0,alive,-,JP,113.153.88.108,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-07 14:03:05,vpngate
+sstp://vpn:vpn@vpn667888734.opengw.net:443,sstp,vpn667888734.opengw.net,443,1336,0,alive,-,MY,175.139.186.213,AS4788 TM TECHNOLOGY SERVICES SDN. BHD.,TM TECHNOLOGY SERVICES SDN. BHD.,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn513500594.opengw.net:1291,sstp,vpn513500594.opengw.net,1291,1360,0,alive,-,ID,111.95.58.226,AS23700 Linknet-Fastnet ASN,Linknet-Fastnet ASN,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn320086889.opengw.net:1886,sstp,vpn320086889.opengw.net,1886,1409,0,alive,-,CA,142.122.104.113,AS577 Bell Canada,Bell Canada,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn603266989.opengw.net:1497,sstp,vpn603266989.opengw.net,1497,1415,0,alive,-,RU,185.112.224.250,AS50427 Orion Telecom LLC,Orion Telecom LLC,isp,2026-10-12 15:18:13,vpngate
+sstp://vpn:vpn@vpn592186041.opengw.net:1279,sstp,vpn592186041.opengw.net,1279,1419,0,alive,-,US,69.201.144.202,AS12271 Charter Communications Inc,Charter Communications Inc,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn923730258.opengw.net:1343,sstp,vpn923730258.opengw.net,1343,1430,0,alive,-,VN,113.22.125.144,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn283397564.opengw.net:995,sstp,vpn283397564.opengw.net,995,1482,0,alive,-,KR,222.232.238.186,AS9318 SK Broadband,SK Broadband,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn681398325.opengw.net:1256,sstp,vpn681398325.opengw.net,1256,1527,0,alive,-,JP,126.208.100.178,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-04 14:35:03,vpngate
+sstp://vpn:vpn@shooran.opengw.net:443,sstp,shooran.opengw.net,443,1536,0,alive,-,KR,121.136.113.227,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-22 08:16:43,vpngate
+sstp://vpn:vpn@vpn993748122.opengw.net:1564,sstp,vpn993748122.opengw.net,1564,1622,0,alive,-,US,67.149.59.86,AS12083 WideOpenWest Finance LLC,WideOpenWest Finance LLC,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn782053489.opengw.net:1221,sstp,vpn782053489.opengw.net,1221,1622,0,alive,-,IN,183.82.144.243,"AS55577 Atria Convergence Technologies Ltd.,","Atria Convergence Technologies Ltd.,",isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn820407497.opengw.net:1258,sstp,vpn820407497.opengw.net,1258,1707,0,alive,-,US,47.197.174.44,"AS5650 Frontier Communications of America, Inc.","Frontier Communications of America, Inc.",isp,2026-11-13 14:54:12,vpngate
+sstp://vpn:vpn@vpn597302924.opengw.net:1217,sstp,vpn597302924.opengw.net,1217,1779,0,alive,-,US,72.180.86.104,AS11427 Charter Communications,Charter Communications,isp,2026-11-22 08:16:43,vpngate
+sstp://vpn:vpn@vpn491348575.opengw.net:1697,sstp,vpn491348575.opengw.net,1697,1897,0,alive,-,CA,184.68.30.115,AS6327 Shaw Communications,Shaw Communications,isp,2026-11-10 15:23:16,vpngate
+sstp://vpn:vpn@vpn924983651.opengw.net:1442,sstp,vpn924983651.opengw.net,1442,1947,0,alive,-,US,50.39.199.184,AS20055 Wholesail networks LLC,Wholesail networks LLC,isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn698373679.opengw.net:1911,sstp,vpn698373679.opengw.net,1911,1986,0,alive,-,KR,123.109.244.227,AS38097 SK Broadband Co Ltd,SK Broadband Co Ltd,isp,2026-10-20 12:55:22,vpngate
+sstp://vpn:vpn@vpn615869912.opengw.net:1853,sstp,vpn615869912.opengw.net,1853,2037,0,alive,-,US,216.240.53.25,"AS23316 Bel Air Internet, LLC","Bel Air Internet, LLC",isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@cetsssa.opengw.net:992,sstp,cetsssa.opengw.net,992,2094,0,alive,-,MX,187.149.99.126,AS8151 UNINET,UNINET,isp,2026-10-04 17:03:41,vpngate
+sstp://vpn:vpn@vpn568234833.opengw.net:1718,sstp,vpn568234833.opengw.net,1718,2094,0,alive,-,US,70.176.61.89,AS22773 Cox Communications Inc.,Cox Communications Inc.,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn823585109.opengw.net:1730,sstp,vpn823585109.opengw.net,1730,2098,0,alive,-,JP,122.211.190.167,AS17506 ARTERIA Networks Corporation,ARTERIA Networks Corporation,isp,2026-11-02 14:11:43,vpngate
+sstp://vpn:vpn@vpn743273359.opengw.net:1941,sstp,vpn743273359.opengw.net,1941,2182,0,alive,-,PA,186.74.138.23,AS11556 Cable & Wireless Panama,Cable & Wireless Panama,isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn398736484.opengw.net:1723,sstp,vpn398736484.opengw.net,1723,2195,0,alive,-,IT,45.89.183.66,AS28716 Retelit Digital Services S.p.A.,Retelit Digital Services S.p.A.,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn562993494.opengw.net:1343,sstp,vpn562993494.opengw.net,1343,2285,0,alive,-,US,50.123.111.7,AS20055 Wholesail networks LLC,Wholesail networks LLC,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn421416087.opengw.net:995,sstp,vpn421416087.opengw.net,995,2409,0,alive,-,CA,70.79.245.188,AS6327 Shaw Communications,Shaw Communications,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn607835809.opengw.net:1921,sstp,vpn607835809.opengw.net,1921,2828,0,alive,-,RU,5.228.228.136,AS42610 Rostelecom,Rostelecom,isp,2026-10-15 12:44:41,vpngate
+sstp://vpn:vpn@vpn174985517.opengw.net:1858,sstp,vpn174985517.opengw.net,1858,2919,0,alive,-,ES,94.76.181.135,AS29119 AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL,AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn808136125.opengw.net:1772,sstp,vpn808136125.opengw.net,1772,2962,0,alive,-,JP,118.153.226.74,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-26 08:16:35,vpngate
+sstp://vpn:vpn@vpn267947139.opengw.net:1663,sstp,vpn267947139.opengw.net,1663,3060,0,alive,-,JP,122.23.188.196,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-13 14:49:54,vpngate
+sstp://vpn:vpn@vpn632205453.opengw.net:1771,sstp,vpn632205453.opengw.net,1771,3089,0,alive,-,JP,118.8.110.250,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-17 12:31:38,vpngate
+sstp://vpn:vpn@vpn619058677.opengw.net:995,sstp,vpn619058677.opengw.net,995,3121,0,alive,-,RU,93.124.59.45,AS12389 Primorye NET,Primorye NET,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn650462492.opengw.net:1884,sstp,vpn650462492.opengw.net,1884,3148,0,alive,-,US,98.199.42.72,"AS7922 Comcast Cable Communications, LLC","Comcast Cable Communications, LLC",isp,2026-11-02 14:11:43,vpngate
+sstp://vpn:vpn@vpn266997445.opengw.net:1544,sstp,vpn266997445.opengw.net,1544,3198,0,alive,-,RU,217.144.174.117,"AS12737 KrasPromStroy, LLC","KrasPromStroy, LLC",isp,2026-11-04 14:35:03,vpngate
+sstp://vpn:vpn@vpn525742377.opengw.net:1511,sstp,vpn525742377.opengw.net,1511,3198,0,alive,-,JP,153.185.220.222,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn627911050.opengw.net:1475,sstp,vpn627911050.opengw.net,1475,3220,0,alive,-,JP,60.36.27.254,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-05 14:53:11,vpngate
+sstp://vpn:vpn@vpn579014654.opengw.net:1411,sstp,vpn579014654.opengw.net,1411,3224,0,alive,-,JP,222.150.20.214,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn485836114.opengw.net:995,sstp,vpn485836114.opengw.net,995,3236,0,alive,-,RU,5.206.49.76,AS8369 Intersvyaz-2 JSC,Intersvyaz-2 JSC,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn889393112.opengw.net:1900,sstp,vpn889393112.opengw.net,1900,3295,0,alive,-,JP,153.220.188.97,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-04 14:35:03,vpngate
+sstp://vpn:vpn@vpn571765258.opengw.net:1194,sstp,vpn571765258.opengw.net,1194,3308,0,alive,-,KG,213.109.64.130,AS12764 AKNET Ltd.,AKNET Ltd.,isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn129214879.opengw.net:1767,sstp,vpn129214879.opengw.net,1767,3326,0,alive,-,JP,59.138.218.10,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-12 15:18:03,vpngate
+sstp://vpn:vpn@vpn353146232.opengw.net:1995,sstp,vpn353146232.opengw.net,1995,3365,0,alive,-,RU,212.164.214.213,AS12389 Primorye NET,Primorye NET,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn480474476.opengw.net:1699,sstp,vpn480474476.opengw.net,1699,3403,0,alive,-,JP,126.79.205.95,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn544035541.opengw.net:1500,sstp,vpn544035541.opengw.net,1500,3435,0,alive,-,JP,220.153.201.3,"AS18081 Kintetsu Cable Network Co., Ltd.","Kintetsu Cable Network Co., Ltd.",isp,2026-10-04 23:17:15,vpngate
+sstp://vpn:vpn@vpn193195706.opengw.net:995,sstp,vpn193195706.opengw.net,995,3441,0,alive,-,JP,153.212.189.81,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-28 08:16:36,vpngate
+sstp://vpn:vpn@vpn480.opengw.net:5555,sstp,vpn480.opengw.net,5555,3445,0,alive,-,JP,110.163.143.16,"AS9605 NTT DOCOMO, INC.","NTT DOCOMO, INC.",isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn660300968.opengw.net:995,sstp,vpn660300968.opengw.net,995,3445,0,alive,-,KR,211.109.119.190,AS9318 SK Broadband,SK Broadband,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@vpn960273320.opengw.net:1571,sstp,vpn960273320.opengw.net,1571,3459,0,alive,-,JP,125.196.144.134,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-10-25T10:20:50Z,@user
+sstp://vpn:vpn@vpn394007501.opengw.net:1903,sstp,vpn394007501.opengw.net,1903,3470,0,alive,-,JP,106.168.67.207,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn764143600.opengw.net:1488,sstp,vpn764143600.opengw.net,1488,3481,0,alive,-,JP,111.99.247.245,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-11 14:31:06,vpngate
+sstp://vpn:vpn@vpn371090610.opengw.net:1605,sstp,vpn371090610.opengw.net,1605,3495,0,alive,-,JP,58.87.159.9,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-22 08:16:43,vpngate
+sstp://vpn:vpn@vpn566548255.opengw.net:1481,sstp,vpn566548255.opengw.net,1481,3501,0,alive,-,JP,36.13.48.195,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn757848378.opengw.net:1362,sstp,vpn757848378.opengw.net,1362,3508,0,alive,-,JP,59.129.4.77,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-03 14:55:56,vpngate
+sstp://vpn:vpn@vpn500270442.opengw.net:1361,sstp,vpn500270442.opengw.net,1361,3512,0,alive,-,JP,121.109.224.163,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-09 14:39:00,vpngate
+sstp://vpn:vpn@vpn629557345.opengw.net:1486,sstp,vpn629557345.opengw.net,1486,3513,0,alive,-,JP,58.95.141.223,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn296418523.opengw.net:1714,sstp,vpn296418523.opengw.net,1714,3514,0,alive,-,KR,220.116.212.158,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-06 14:52:45,vpngate
+sstp://vpn:vpn@vpn497910382.opengw.net:1213,sstp,vpn497910382.opengw.net,1213,3534,0,alive,-,JP,175.129.117.170,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn579932260.opengw.net:1674,sstp,vpn579932260.opengw.net,1674,3534,0,alive,-,JP,114.164.96.126,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-07 14:03:05,vpngate
+sstp://vpn:vpn@vpn842570382.opengw.net:995,sstp,vpn842570382.opengw.net,995,3538,0,alive,-,KR,119.203.38.90,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn479378455.opengw.net:1517,sstp,vpn479378455.opengw.net,1517,3547,0,alive,-,JP,153.125.21.183,AS9615 TOYOHASHI CABLE NETWORK INC.,TOYOHASHI CABLE NETWORK INC.,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn486662942.opengw.net:1730,sstp,vpn486662942.opengw.net,1730,3547,0,alive,-,JP,114.156.233.235,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-15 14:38:37,vpngate
+sstp://vpn:vpn@vpn933450169.opengw.net:1309,sstp,vpn933450169.opengw.net,1309,3557,0,alive,-,JP,106.153.7.87,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-10-18 12:38:28,vpngate
+sstp://vpn:vpn@vpn262831086.opengw.net:1510,sstp,vpn262831086.opengw.net,1510,3557,0,alive,-,JP,153.151.191.71,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn611290657.opengw.net:1555,sstp,vpn611290657.opengw.net,1555,3560,0,alive,-,JP,219.67.74.155,AS4725 SoftBank Corp.,SoftBank Corp.,isp,2026-11-09 14:39:00,vpngate
+sstp://vpn:vpn@vpn449287030.opengw.net:995,sstp,vpn449287030.opengw.net,995,3560,0,alive,-,JP,114.163.101.144,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn636051265.opengw.net:1595,sstp,vpn636051265.opengw.net,1595,3562,0,alive,-,JP,125.14.137.233,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn711674780.opengw.net:1603,sstp,vpn711674780.opengw.net,1603,3566,0,alive,-,JP,124.32.30.64,AS17506 ARTERIA Networks Corporation,ARTERIA Networks Corporation,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@fing.opengw.net:992,sstp,fing.opengw.net,992,3570,0,alive,-,SA,188.49.69.32,AS25019 Saudi Telecom Company JSC,Saudi Telecom Company JSC,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn754234555.opengw.net:1288,sstp,vpn754234555.opengw.net,1288,3575,0,alive,-,KR,58.120.113.176,AS9318 SK Broadband,SK Broadband,isp,2026-11-18 08:16:22,vpngate
+sstp://vpn:vpn@vpn705026594.opengw.net:1774,sstp,vpn705026594.opengw.net,1774,3584,0,alive,-,JP,124.44.143.68,AS9595 NTT-ME Corporation,NTT-ME Corporation,isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn102800483.opengw.net:1475,sstp,vpn102800483.opengw.net,1475,3588,0,alive,-,JP,124.219.214.107,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn847902032.opengw.net:1914,sstp,vpn847902032.opengw.net,1914,3591,0,alive,-,JP,118.105.178.39,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-10-13 14:49:54,vpngate
+sstp://vpn:vpn@vpn530288126.opengw.net:1508,sstp,vpn530288126.opengw.net,1508,3599,0,alive,-,JP,153.171.71.209,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-25 08:16:29,vpngate
+sstp://vpn:vpn@vpn254588575.opengw.net:1856,sstp,vpn254588575.opengw.net,1856,3600,0,alive,-,JP,159.28.242.14,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-10-21 15:52:42,vpngate
+sstp://vpn:vpn@vpn584377130.opengw.net:1822,sstp,vpn584377130.opengw.net,1822,3603,0,alive,-,JP,14.14.148.93,"AS131933 TAMA Television Co., Ltd","TAMA Television Co., Ltd",isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn661982.opengw.net:7551,sstp,vpn661982.opengw.net,7551,3609,0,alive,-,JP,14.10.120.193,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-10-03 16:48:27,vpngate
+sstp://vpn:vpn@vpn716187063.opengw.net:1632,sstp,vpn716187063.opengw.net,1632,3613,0,alive,-,JP,133.114.90.172,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn393913001.opengw.net:1288,sstp,vpn393913001.opengw.net,1288,3614,0,alive,-,JP,114.187.215.46,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-20 12:55:22,vpngate
+sstp://vpn:vpn@vpn630461743.opengw.net:1378,sstp,vpn630461743.opengw.net,1378,3615,0,alive,-,JP,223.133.135.144,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-05 14:53:11,vpngate
+sstp://vpn:vpn@vpn678504843.opengw.net:1926,sstp,vpn678504843.opengw.net,1926,3621,0,alive,-,JP,219.104.84.18,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-12 15:18:03,vpngate
+sstp://vpn:vpn@vpn152857105.opengw.net:1924,sstp,vpn152857105.opengw.net,1924,3624,0,alive,-,JP,222.6.221.181,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-18 08:16:22,vpngate
+sstp://vpn:vpn@vpn368694634.opengw.net:1545,sstp,vpn368694634.opengw.net,1545,3634,0,alive,-,KR,221.144.30.91,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn495179031.opengw.net:1426,sstp,vpn495179031.opengw.net,1426,3636,0,alive,-,JP,119.244.114.221,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-10-15 12:44:41,vpngate
+sstp://vpn:vpn@vpn106798950.opengw.net:1688,sstp,vpn106798950.opengw.net,1688,3640,0,alive,-,JP,118.240.49.38,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn143703231.opengw.net:1372,sstp,vpn143703231.opengw.net,1372,3665,0,alive,-,JP,118.237.36.183,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-16 08:16:14,vpngate
+sstp://vpn:vpn@vpn410951036.opengw.net:1395,sstp,vpn410951036.opengw.net,1395,3676,0,alive,-,JP,220.219.199.157,"AS9997 Suzuka Cable Co.,Ltd","Suzuka Cable Co.,Ltd",isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn330446180.opengw.net:1542,sstp,vpn330446180.opengw.net,1542,3680,0,alive,-,JP,61.11.157.161,"AS23783 Cable Networks Akita Co., ltd.","Cable Networks Akita Co., ltd.",isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn339013576.opengw.net:1397,sstp,vpn339013576.opengw.net,1397,3686,0,alive,-,JP,153.134.150.194,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-18 12:38:28,vpngate
+sstp://vpn:vpn@vpn778963836.opengw.net:1678,sstp,vpn778963836.opengw.net,1678,3691,0,alive,-,JP,119.173.200.77,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn122916437.opengw.net:1558,sstp,vpn122916437.opengw.net,1558,3691,0,alive,-,JP,123.48.124.169,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-07 14:03:05,vpngate
+sstp://vpn:vpn@vpn616337766.opengw.net:1914,sstp,vpn616337766.opengw.net,1914,3692,0,alive,-,JP,61.245.205.8,"AS23786 San-in Cable Vision CO.,LTD","San-in Cable Vision CO.,LTD",isp,2026-11-13 14:54:12,vpngate
+sstp://vpn:vpn@vpn583764032.opengw.net:1464,sstp,vpn583764032.opengw.net,1464,3697,0,alive,-,JP,115.36.204.213,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn953025003.opengw.net:1520,sstp,vpn953025003.opengw.net,1520,3707,0,alive,-,JP,112.70.195.227,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn258563631.opengw.net:1423,sstp,vpn258563631.opengw.net,1423,3707,0,alive,-,JP,153.232.30.226,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn146183221.opengw.net:1968,sstp,vpn146183221.opengw.net,1968,3714,0,alive,-,JP,124.212.251.101,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn622613092.opengw.net:1496,sstp,vpn622613092.opengw.net,1496,3717,0,alive,-,JP,221.188.59.229,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-10 15:23:16,vpngate
+sstp://vpn:vpn@vpn705687526.opengw.net:1932,sstp,vpn705687526.opengw.net,1932,3718,0,alive,-,JP,147.192.42.21,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn916638706.opengw.net:995,sstp,vpn916638706.opengw.net,995,3727,0,alive,-,KR,222.109.29.10,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-06 14:52:45,vpngate
+sstp://vpn:vpn@vpn293016837.opengw.net:995,sstp,vpn293016837.opengw.net,995,3731,0,alive,-,KR,119.197.245.208,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-28 08:16:36,vpngate
+sstp://vpn:vpn@vpn121310799.opengw.net:1519,sstp,vpn121310799.opengw.net,1519,3733,0,alive,-,JP,133.114.223.195,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-10-07 14:04:24,vpngate
+sstp://vpn:vpn@vpn873142806.opengw.net:1601,sstp,vpn873142806.opengw.net,1601,3737,0,alive,-,JP,60.36.27.254,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn219650000.opengw.net:1254,sstp,vpn219650000.opengw.net,1254,3751,0,alive,-,JP,116.67.212.245,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn326161661.opengw.net:995,sstp,vpn326161661.opengw.net,995,3765,0,alive,-,KR,128.134.220.216,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@vpn617491321.opengw.net:1931,sstp,vpn617491321.opengw.net,1931,3767,0,alive,-,JP,58.89.185.112,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@vpn670095336.opengw.net:1622,sstp,vpn670095336.opengw.net,1622,3769,0,alive,-,JP,39.111.204.72,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-15 14:38:37,vpngate
+sstp://vpn:vpn@vpn587057222.opengw.net:1817,sstp,vpn587057222.opengw.net,1817,3770,0,alive,-,JP,133.218.182.132,AS2497 Internet Initiative Japan Inc.,Internet Initiative Japan Inc.,isp,2026-10-18 12:38:28,vpngate
+sstp://vpn:vpn@vpn198331677.opengw.net:1515,sstp,vpn198331677.opengw.net,1515,3771,0,alive,-,JP,222.150.48.205,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn528768743.opengw.net:1205,sstp,vpn528768743.opengw.net,1205,3778,0,alive,-,JP,112.68.252.129,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn834141580.opengw.net:1451,sstp,vpn834141580.opengw.net,1451,3783,0,alive,-,JP,183.176.42.161,"AS7522 STNet, Incorporated","STNet, Incorporated",isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn715953533.opengw.net:995,sstp,vpn715953533.opengw.net,995,3783,0,alive,-,KR,220.90.237.122,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-05 14:53:11,vpngate
+sstp://vpn:vpn@vpn508092890.opengw.net:1401,sstp,vpn508092890.opengw.net,1401,3790,0,alive,-,KR,58.123.250.75,AS9318 SK Broadband,SK Broadband,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn603234016.opengw.net:1768,sstp,vpn603234016.opengw.net,1768,3792,0,alive,-,JP,220.109.55.183,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-02 14:11:43,vpngate
+sstp://vpn:vpn@vpn448073614.opengw.net:1751,sstp,vpn448073614.opengw.net,1751,3805,0,alive,-,JP,118.3.156.240,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-26 08:16:35,vpngate
+sstp://vpn:vpn@wams.opengw.net:992,sstp,wams.opengw.net,992,3808,0,alive,-,AE,83.110.98.6,AS5384 Emirates Telecommunications Corporation,Emirates Telecommunications Corporation,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@vpn500645444.opengw.net:995,sstp,vpn500645444.opengw.net,995,3810,0,alive,-,KR,121.189.172.218,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-12 15:18:03,vpngate
+sstp://vpn:vpn@vpn303071146.opengw.net:1684,sstp,vpn303071146.opengw.net,1684,3815,0,alive,-,KR,116.121.173.112,AS9318 SK Broadband,SK Broadband,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn532403382.opengw.net:1911,sstp,vpn532403382.opengw.net,1911,3818,0,alive,-,JP,223.133.218.118,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-12 15:18:03,vpngate
+sstp://vpn:vpn@vpn561558391.opengw.net:1869,sstp,vpn561558391.opengw.net,1869,3818,0,alive,-,JP,175.135.210.151,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-05 14:53:11,vpngate
+sstp://vpn:vpn@vpn683539447.opengw.net:1549,sstp,vpn683539447.opengw.net,1549,3821,0,alive,-,JP,61.25.149.161,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn451666403.opengw.net:1928,sstp,vpn451666403.opengw.net,1928,3824,0,alive,-,KR,1.223.113.29,AS3786 LG DACOM Corporation,LG DACOM Corporation,isp,2026-10-15 12:44:41,vpngate
+sstp://vpn:vpn@vpn459624604.opengw.net:995,sstp,vpn459624604.opengw.net,995,3835,0,alive,-,KR,211.38.57.123,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-12 21:49:55,vpngate
+sstp://vpn:vpn@vpn575377343.opengw.net:1428,sstp,vpn575377343.opengw.net,1428,3842,0,alive,-,KR,39.115.28.104,AS9318 SK Broadband,SK Broadband,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn441293240.opengw.net:1471,sstp,vpn441293240.opengw.net,1471,3851,0,alive,-,KR,58.76.160.111,AS7562 HCN Dongjak,HCN Dongjak,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn757870457.opengw.net:1947,sstp,vpn757870457.opengw.net,1947,3853,0,alive,-,KR,112.187.148.146,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn215697364.opengw.net:1663,sstp,vpn215697364.opengw.net,1663,3855,0,alive,-,KR,118.41.251.223,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-10 15:23:16,vpngate
+sstp://vpn:vpn@vpn436881174.opengw.net:995,sstp,vpn436881174.opengw.net,995,3857,0,alive,-,KR,58.232.223.51,AS9318 SK Broadband,SK Broadband,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn543986594.opengw.net:1787,sstp,vpn543986594.opengw.net,1787,3858,0,alive,-,JP,60.32.80.192,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn270057496.opengw.net:995,sstp,vpn270057496.opengw.net,995,3866,0,alive,-,KR,210.99.126.188,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-25 08:16:29,vpngate
+sstp://vpn:vpn@vpn799731089.opengw.net:995,sstp,vpn799731089.opengw.net,995,3867,0,alive,-,KR,59.27.202.111,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-08 14:09:40,vpngate
+sstp://vpn:vpn@vpn176028958.opengw.net:1756,sstp,vpn176028958.opengw.net,1756,3868,0,alive,-,JP,119.171.255.242,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-10-14 12:57:52,vpngate
+sstp://vpn:vpn@vpn813440287.opengw.net:1604,sstp,vpn813440287.opengw.net,1604,3870,0,alive,-,KR,119.196.23.11,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-03 14:55:56,vpngate
+sstp://vpn:vpn@vpn883356300.opengw.net:995,sstp,vpn883356300.opengw.net,995,3870,0,alive,-,KR,220.80.129.191,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-11 14:31:06,vpngate
+sstp://vpn:vpn@vpn937509069.opengw.net:995,sstp,vpn937509069.opengw.net,995,3870,0,alive,-,KR,222.121.5.240,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-06 14:52:45,vpngate
+sstp://vpn:vpn@vpn443088592.opengw.net:1607,sstp,vpn443088592.opengw.net,1607,3873,0,alive,-,JP,121.81.40.211,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn499499703.opengw.net:995,sstp,vpn499499703.opengw.net,995,3879,0,alive,-,KR,211.230.30.231,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-09 14:13:10,vpngate
+sstp://vpn:vpn@vpn774482453.opengw.net:995,sstp,vpn774482453.opengw.net,995,3880,0,alive,-,KR,112.170.75.29,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-03 16:48:27,vpngate
+sstp://vpn:vpn@vpn718624938.opengw.net:995,sstp,vpn718624938.opengw.net,995,3882,0,alive,-,KR,182.222.252.240,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-28 08:16:36,vpngate
+sstp://vpn:vpn@vpn780884596.opengw.net:995,sstp,vpn780884596.opengw.net,995,3883,0,alive,-,KR,59.15.18.145,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-03 14:55:56,vpngate
+sstp://vpn:vpn@vpn893972689.opengw.net:1934,sstp,vpn893972689.opengw.net,1934,3885,0,alive,-,KR,121.186.118.191,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn673197455.opengw.net:1323,sstp,vpn673197455.opengw.net,1323,3886,0,alive,-,KR,220.126.84.181,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn801841079.opengw.net:1627,sstp,vpn801841079.opengw.net,1627,3888,0,alive,-,KR,221.162.216.59,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-13 14:54:12,vpngate
+sstp://vpn:vpn@vpn945367046.opengw.net:1857,sstp,vpn945367046.opengw.net,1857,3890,0,alive,-,JP,42.126.84.87,AS10010 TOKAI Communications Corporation,TOKAI Communications Corporation,isp,2026-10-20 12:55:22,vpngate
+sstp://vpn:vpn@vpn357871887.opengw.net:1938,sstp,vpn357871887.opengw.net,1938,3899,0,alive,-,KR,175.205.4.66,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn154861873.opengw.net:995,sstp,vpn154861873.opengw.net,995,3902,0,alive,-,KR,183.107.123.109,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn456065584.opengw.net:1511,sstp,vpn456065584.opengw.net,1511,3904,0,alive,-,JP,114.180.104.207,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-10-14 12:57:52,vpngate
+sstp://vpn:vpn@vpn104717671.opengw.net:1419,sstp,vpn104717671.opengw.net,1419,3907,0,alive,-,JP,36.13.6.150,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-10-17 12:31:38,vpngate
+sstp://vpn:vpn@vpn842821628.opengw.net:1954,sstp,vpn842821628.opengw.net,1954,3907,0,alive,-,JP,218.216.14.30,AS10000 Nagasaki Cable Media,Nagasaki Cable Media,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn189075188.opengw.net:1737,sstp,vpn189075188.opengw.net,1737,3911,0,alive,-,KR,211.51.80.113,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn835280998.opengw.net:995,sstp,vpn835280998.opengw.net,995,3914,0,alive,-,KR,123.199.109.248,AS10066 LG HelloVision Corp.,LG HelloVision Corp.,isp,2026-11-11 14:31:06,vpngate
+sstp://vpn:vpn@vpn330281238.opengw.net:995,sstp,vpn330281238.opengw.net,995,3915,0,alive,-,KR,211.251.3.250,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn700189518.opengw.net:1843,sstp,vpn700189518.opengw.net,1843,3919,0,alive,-,JP,175.129.193.120,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@vpn730203756.opengw.net:995,sstp,vpn730203756.opengw.net,995,3919,0,alive,-,KR,211.222.234.156,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn813516587.opengw.net:1534,sstp,vpn813516587.opengw.net,1534,3920,0,alive,-,JP,123.48.124.169,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-07 14:03:05,vpngate
+sstp://vpn:vpn@vpn810318235.opengw.net:1628,sstp,vpn810318235.opengw.net,1628,3922,0,alive,-,JP,124.209.182.165,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-17 08:16:24,vpngate
+sstp://vpn:vpn@vpn857724419.opengw.net:1833,sstp,vpn857724419.opengw.net,1833,3924,0,alive,-,JP,118.155.130.9,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-17 08:16:24,vpngate
+sstp://vpn:vpn@vpn597695903.opengw.net:1347,sstp,vpn597695903.opengw.net,1347,3924,0,alive,-,KR,210.95.123.32,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-08 14:06:45,vpngate
+sstp://vpn:vpn@vpn641209777.opengw.net:1743,sstp,vpn641209777.opengw.net,1743,3924,0,alive,-,KR,121.146.152.111,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@vpn239647879.opengw.net:1455,sstp,vpn239647879.opengw.net,1455,3927,0,alive,-,KR,106.244.202.130,AS3786 LG DACOM Corporation,LG DACOM Corporation,isp,2026-10-13 14:49:54,vpngate
+sstp://vpn:vpn@vpn718496341.opengw.net:1625,sstp,vpn718496341.opengw.net,1625,3930,0,alive,-,JP,110.135.205.179,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn403790020.opengw.net:1833,sstp,vpn403790020.opengw.net,1833,3930,0,alive,-,KR,221.158.213.241,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn857992852.opengw.net:1993,sstp,vpn857992852.opengw.net,1993,3932,0,alive,-,JP,122.133.213.251,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-11-26 08:16:35,vpngate
+sstp://vpn:vpn@vpn506288440.opengw.net:1598,sstp,vpn506288440.opengw.net,1598,3932,0,alive,-,JP,59.135.146.174,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-26 08:16:35,vpngate
+sstp://vpn:vpn@vpn676945411.opengw.net:1236,sstp,vpn676945411.opengw.net,1236,3933,0,alive,-,KR,182.226.193.209,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-09 14:39:00,vpngate
+sstp://vpn:vpn@vpn966533712.opengw.net:1941,sstp,vpn966533712.opengw.net,1941,3935,0,alive,-,KR,59.6.114.202,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-03 22:57:17,vpngate
+sstp://vpn:vpn@vpn326464611.opengw.net:995,sstp,vpn326464611.opengw.net,995,3940,0,alive,-,KR,14.42.117.153,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn954697126.opengw.net:1546,sstp,vpn954697126.opengw.net,1546,3944,0,alive,-,JP,58.98.206.102,AS9595 NTT-ME Corporation,NTT-ME Corporation,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn644344996.opengw.net:1628,sstp,vpn644344996.opengw.net,1628,3950,0,alive,-,KR,222.111.8.2,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-21 15:52:42,vpngate
+sstp://vpn:vpn@vpn127203103.opengw.net:1621,sstp,vpn127203103.opengw.net,1621,3951,0,alive,-,JP,180.144.156.188,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn493435183.opengw.net:1808,sstp,vpn493435183.opengw.net,1808,3952,0,alive,-,KR,211.226.71.219,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-15 12:44:41,vpngate
+sstp://vpn:vpn@vpn265216273.opengw.net:1459,sstp,vpn265216273.opengw.net,1459,3954,0,alive,-,KR,118.37.33.91,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-19 12:45:55,vpngate
+sstp://vpn:vpn@vpn400598896.opengw.net:1250,sstp,vpn400598896.opengw.net,1250,3964,0,alive,-,KR,116.37.252.7,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn867088117.opengw.net:1598,sstp,vpn867088117.opengw.net,1598,3964,0,alive,-,KR,211.213.226.149,AS9318 SK Broadband,SK Broadband,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn413107693.opengw.net:1489,sstp,vpn413107693.opengw.net,1489,3969,0,alive,-,JP,150.147.43.142,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn631682929.opengw.net:1985,sstp,vpn631682929.opengw.net,1985,3971,0,alive,-,KR,175.199.129.108,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-03 14:55:56,vpngate
+sstp://vpn:vpn@vpn570604960.opengw.net:1868,sstp,vpn570604960.opengw.net,1868,3972,0,alive,-,JP,36.2.152.214,AS2519 ARTERIA Networks Corporation,ARTERIA Networks Corporation,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn833665549.opengw.net:1809,sstp,vpn833665549.opengw.net,1809,3976,0,alive,-,KR,183.105.2.201,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-13 14:54:12,vpngate
+sstp://vpn:vpn@vpn338576803.opengw.net:1818,sstp,vpn338576803.opengw.net,1818,3981,0,alive,-,JP,106.179.215.196,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn302973296.opengw.net:1333,sstp,vpn302973296.opengw.net,1333,3986,0,alive,-,KR,61.82.162.106,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-06 14:52:45,vpngate
+sstp://vpn:vpn@vpn909561523.opengw.net:995,sstp,vpn909561523.opengw.net,995,3986,0,alive,-,KR,183.100.246.96,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-08 14:06:45,vpngate
+sstp://vpn:vpn@vpn508575048.opengw.net:1783,sstp,vpn508575048.opengw.net,1783,3995,0,alive,-,JP,123.48.70.74,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn281352524.opengw.net:1821,sstp,vpn281352524.opengw.net,1821,3997,0,alive,-,KR,211.198.239.248,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-05 14:53:11,vpngate
+sstp://vpn:vpn@vpn669851144.opengw.net:995,sstp,vpn669851144.opengw.net,995,4000,0,alive,-,KR,123.199.89.86,AS10066 LG HelloVision Corp.,LG HelloVision Corp.,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn562173292.opengw.net:995,sstp,vpn562173292.opengw.net,995,4000,0,alive,-,KR,112.170.95.244,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn258326420.opengw.net:1662,sstp,vpn258326420.opengw.net,1662,4007,0,alive,-,KR,114.203.5.161,AS9318 SK Broadband,SK Broadband,isp,2026-11-16 08:16:14,vpngate
+sstp://vpn:vpn@vpn578034962.opengw.net:1702,sstp,vpn578034962.opengw.net,1702,4010,0,alive,-,JP,133.218.25.217,AS2497 Internet Initiative Japan Inc.,Internet Initiative Japan Inc.,isp,2026-11-13 14:54:12,vpngate
+sstp://vpn:vpn@vpn189346831.opengw.net:1737,sstp,vpn189346831.opengw.net,1737,4017,0,alive,-,KR,182.226.193.209,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-18 08:16:22,vpngate
+sstp://vpn:vpn@vpn875209728.opengw.net:995,sstp,vpn875209728.opengw.net,995,4017,0,alive,-,KR,125.133.177.25,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-03 16:48:27,vpngate
+sstp://vpn:vpn@vpn885476520.opengw.net:1830,sstp,vpn885476520.opengw.net,1830,4019,0,alive,-,JP,106.159.116.186,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-26 08:16:35,vpngate
+sstp://vpn:vpn@vpn408435278.opengw.net:1418,sstp,vpn408435278.opengw.net,1418,4025,0,alive,-,KR,183.106.84.223,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-06 14:25:18,vpngate
+sstp://vpn:vpn@vpn763610422.opengw.net:995,sstp,vpn763610422.opengw.net,995,4026,0,alive,-,KR,121.189.132.53,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn602978780.opengw.net:1482,sstp,vpn602978780.opengw.net,1482,4031,0,alive,-,JP,124.44.124.148,AS9595 NTT-ME Corporation,NTT-ME Corporation,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@kaerusaga.opengw.net:1275,sstp,kaerusaga.opengw.net,1275,4032,0,alive,-,JP,203.135.231.8,"AS7679 QTnet, Inc.","QTnet, Inc.",isp,2026-11-26 08:16:35,vpngate
+sstp://vpn:vpn@vpn312291996.opengw.net:995,sstp,vpn312291996.opengw.net,995,4036,0,alive,-,KR,220.92.176.69,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn333824249.opengw.net:995,sstp,vpn333824249.opengw.net,995,4040,0,alive,-,KR,106.250.211.111,AS3786 LG DACOM Corporation,LG DACOM Corporation,isp,2026-11-25 08:16:29,vpngate
+sstp://vpn:vpn@vpn579502788.opengw.net:1954,sstp,vpn579502788.opengw.net,1954,4041,0,alive,-,KR,211.216.167.19,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@vpn394246060.opengw.net:995,sstp,vpn394246060.opengw.net,995,4050,0,alive,-,KR,121.131.135.83,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn907463033.opengw.net:1327,sstp,vpn907463033.opengw.net,1327,4054,0,alive,-,JP,218.220.155.188,AS9617 SUTV,SUTV,isp,2026-11-17 08:16:24,vpngate
+sstp://vpn:vpn@vpn225306834.opengw.net:1935,sstp,vpn225306834.opengw.net,1935,4055,0,alive,-,JP,58.189.110.188,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn305114740.opengw.net:995,sstp,vpn305114740.opengw.net,995,4061,0,alive,-,KR,121.187.145.165,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-13 14:49:54,vpngate
+sstp://vpn:vpn@vpn440254653.opengw.net:1665,sstp,vpn440254653.opengw.net,1665,4062,0,alive,-,JP,153.204.230.111,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-11 14:31:06,vpngate
+sstp://vpn:vpn@vpn893273760.opengw.net:1572,sstp,vpn893273760.opengw.net,1572,4063,0,alive,-,KR,14.47.236.43,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-04 14:35:03,vpngate
+sstp://vpn:vpn@vpn258365250.opengw.net:1332,sstp,vpn258365250.opengw.net,1332,4064,0,alive,-,KR,115.91.247.102,AS3786 LG DACOM Corporation,LG DACOM Corporation,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn977196819.opengw.net:995,sstp,vpn977196819.opengw.net,995,4065,0,alive,-,KR,211.216.117.13,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-28 08:16:36,vpngate
+sstp://vpn:vpn@vpn419741630.opengw.net:1781,sstp,vpn419741630.opengw.net,1781,4072,0,alive,-,JP,150.9.90.146,"AS4685 ASAHI Net, Inc.","ASAHI Net, Inc.",isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn798802330.opengw.net:1933,sstp,vpn798802330.opengw.net,1933,4075,0,alive,-,KR,14.72.158.13,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-17 08:16:24,vpngate
+sstp://vpn:vpn@vpn954065459.opengw.net:1954,sstp,vpn954065459.opengw.net,1954,4077,0,alive,-,KR,175.113.163.59,AS9318 SK Broadband,SK Broadband,isp,2026-11-08 14:06:45,vpngate
+sstp://vpn:vpn@vpn443102765.opengw.net:1700,sstp,vpn443102765.opengw.net,1700,4078,0,alive,-,KR,1.237.1.158,AS9318 SK Broadband,SK Broadband,isp,2026-11-12 15:18:03,vpngate
+sstp://vpn:vpn@vpn107768805.opengw.net:995,sstp,vpn107768805.opengw.net,995,4079,0,alive,-,KR,211.46.17.141,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn794119202.opengw.net:1592,sstp,vpn794119202.opengw.net,1592,4081,0,alive,-,JP,160.13.155.131,AS2497 Internet Initiative Japan Inc.,Internet Initiative Japan Inc.,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn641679555.opengw.net:1602,sstp,vpn641679555.opengw.net,1602,4086,0,alive,-,KR,182.212.242.209,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn458579437.opengw.net:995,sstp,vpn458579437.opengw.net,995,4086,0,alive,-,KR,118.40.139.112,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn244205492.opengw.net:1697,sstp,vpn244205492.opengw.net,1697,4089,0,alive,-,KR,175.201.195.240,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-22 08:16:43,vpngate
+sstp://vpn:vpn@vpn789825960.opengw.net:995,sstp,vpn789825960.opengw.net,995,4093,0,alive,-,KR,220.77.247.211,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-10 15:23:16,vpngate
+sstp://vpn:vpn@vpn643142339.opengw.net:1205,sstp,vpn643142339.opengw.net,1205,4094,0,alive,-,KR,125.129.66.184,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn417968628.opengw.net:1286,sstp,vpn417968628.opengw.net,1286,4099,0,alive,-,KR,121.142.104.60,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-14 12:57:52,vpngate
+sstp://vpn:vpn@vpn555988806.opengw.net:1834,sstp,vpn555988806.opengw.net,1834,4105,0,alive,-,JP,153.181.0.9,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn373987497.opengw.net:995,sstp,vpn373987497.opengw.net,995,4108,0,alive,-,KR,116.38.204.174,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn981697033.opengw.net:1254,sstp,vpn981697033.opengw.net,1254,4108,0,alive,-,JP,113.145.230.120,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn886191021.opengw.net:1814,sstp,vpn886191021.opengw.net,1814,4111,0,alive,-,KR,211.104.71.136,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-11 14:31:06,vpngate
+sstp://vpn:vpn@vpn660186524.opengw.net:1915,sstp,vpn660186524.opengw.net,1915,4115,0,alive,-,KR,14.42.230.125,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-18 12:38:28,vpngate
+sstp://vpn:vpn@vpn802629635.opengw.net:1878,sstp,vpn802629635.opengw.net,1878,4125,0,alive,-,KR,112.223.241.142,AS3786 LG DACOM Corporation,LG DACOM Corporation,isp,2026-11-10 15:23:16,vpngate
+sstp://vpn:vpn@vpn258242456.opengw.net:1659,sstp,vpn258242456.opengw.net,1659,4135,0,alive,-,JP,113.154.38.15,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-18 08:16:22,vpngate
+sstp://vpn:vpn@vpn314046814.opengw.net:1792,sstp,vpn314046814.opengw.net,1792,4142,0,alive,-,KR,221.151.149.159,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn620563931.opengw.net:1694,sstp,vpn620563931.opengw.net,1694,4148,0,alive,-,KR,112.167.216.2,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn932007079.opengw.net:1293,sstp,vpn932007079.opengw.net,1293,4149,0,alive,-,JP,121.85.13.80,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-18 08:16:22,vpngate
+sstp://vpn:vpn@vpn348580824.opengw.net:995,sstp,vpn348580824.opengw.net,995,4154,0,alive,-,KR,112.168.206.160,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-03 16:48:27,vpngate
+sstp://vpn:vpn@vpn245905369.opengw.net:1362,sstp,vpn245905369.opengw.net,1362,4158,0,alive,-,KR,180.211.26.133,AS45361 Ulsan Jung-Ang Broadcasting Network,Ulsan Jung-Ang Broadcasting Network,isp,2026-11-02 14:11:43,vpngate
+sstp://vpn:vpn@vpn490646352.opengw.net:995,sstp,vpn490646352.opengw.net,995,4164,0,alive,-,KR,118.36.86.191,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn765941161.opengw.net:1271,sstp,vpn765941161.opengw.net,1271,4164,0,alive,-,AE,2.50.207.12,AS5384 Emirates Telecommunications Corporation,Emirates Telecommunications Corporation,isp,2026-11-06 14:52:45,vpngate
+sstp://vpn:vpn@vpn765536599.opengw.net:1797,sstp,vpn765536599.opengw.net,1797,4173,0,alive,-,JP,118.109.228.227,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-11-04 14:35:03,vpngate
+sstp://vpn:vpn@vpn389621244.opengw.net:1338,sstp,vpn389621244.opengw.net,1338,4176,0,alive,-,JP,124.219.147.24,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn587535377.opengw.net:995,sstp,vpn587535377.opengw.net,995,4187,0,alive,-,KR,14.53.158.56,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn461782020.opengw.net:995,sstp,vpn461782020.opengw.net,995,4190,0,alive,-,KR,180.65.115.60,AS9318 SK Broadband,SK Broadband,isp,2026-11-04 14:35:03,vpngate
+sstp://vpn:vpn@vpn103948172.opengw.net:1785,sstp,vpn103948172.opengw.net,1785,4195,0,alive,-,AU,120.147.155.231,AS1221 Telstra Limited,Telstra Limited,isp,2026-10-03 16:48:27,vpngate
+sstp://vpn:vpn@vpn269593454.opengw.net:1211,sstp,vpn269593454.opengw.net,1211,4199,0,alive,-,KR,1.214.177.206,AS3786 LG DACOM Corporation,LG DACOM Corporation,isp,2026-10-14 12:57:52,vpngate
+sstp://vpn:vpn@vpn755967672.opengw.net:1731,sstp,vpn755967672.opengw.net,1731,4222,0,alive,-,JP,203.133.220.104,"AS7524 ITEC HANKYU HANSHIN CO.,LTD.","ITEC HANKYU HANSHIN CO.,LTD.",isp,2026-10-03 16:48:27,vpngate
+sstp://vpn:vpn@vpn674389918.opengw.net:995,sstp,vpn674389918.opengw.net,995,4227,0,alive,-,KR,112.171.113.91,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn776183153.opengw.net:1626,sstp,vpn776183153.opengw.net,1626,4235,0,alive,-,KR,42.82.223.31,AS9770 LG HelloVision Corp.,LG HelloVision Corp.,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn883939909.opengw.net:1677,sstp,vpn883939909.opengw.net,1677,4239,0,alive,-,KR,175.114.178.134,AS9318 SK Broadband,SK Broadband,isp,2026-11-17 08:16:24,vpngate
+sstp://vpn:vpn@vpn919430003.opengw.net:1384,sstp,vpn919430003.opengw.net,1384,4239,0,alive,-,KR,118.48.244.181,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-16 08:16:14,vpngate
+sstp://vpn:vpn@vpn741602089.opengw.net:1210,sstp,vpn741602089.opengw.net,1210,4251,0,alive,-,KR,221.138.46.130,AS9318 SK Broadband,SK Broadband,isp,2026-10-12 15:18:13,vpngate
+sstp://vpn:vpn@vpn290770797.opengw.net:1792,sstp,vpn290770797.opengw.net,1792,4253,0,alive,-,JP,39.3.89.105,AS4725 SoftBank Corp.,SoftBank Corp.,isp,2026-10-19 12:45:55,vpngate
+sstp://vpn:vpn@vpn309937355.opengw.net:995,sstp,vpn309937355.opengw.net,995,4259,0,alive,-,KR,118.34.249.240,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-09 14:39:00,vpngate
+sstp://vpn:vpn@vpn209288240.opengw.net:1445,sstp,vpn209288240.opengw.net,1445,4263,0,alive,-,KR,218.145.215.92,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-20 08:16:22,vpngate
+sstp://vpn:vpn@vpn217330954.opengw.net:1871,sstp,vpn217330954.opengw.net,1871,4264,0,alive,-,KR,27.117.225.40,AS9756 SK Broadband Co Ltd,SK Broadband Co Ltd,isp,2026-11-18 08:16:22,vpngate
+sstp://vpn:vpn@vpn355459250.opengw.net:995,sstp,vpn355459250.opengw.net,995,4278,0,alive,-,KR,218.156.241.157,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn131652721.opengw.net:995,sstp,vpn131652721.opengw.net,995,4283,0,alive,-,KR,222.120.20.69,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-06 14:25:18,vpngate
+sstp://vpn:vpn@vpn939092521.opengw.net:995,sstp,vpn939092521.opengw.net,995,4283,0,alive,-,KR,121.136.87.235,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn607155856.opengw.net:995,sstp,vpn607155856.opengw.net,995,4296,0,alive,-,KR,211.197.16.109,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-03 22:57:17,vpngate
+sstp://vpn:vpn@vpn393724795.opengw.net:1643,sstp,vpn393724795.opengw.net,1643,4296,0,alive,-,IN,183.82.144.243,"AS55577 Atria Convergence Technologies Ltd.,","Atria Convergence Technologies Ltd.,",isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn893856919.opengw.net:1547,sstp,vpn893856919.opengw.net,1547,4316,0,alive,-,JP,117.109.39.10,"AS18081 Kintetsu Cable Network Co., Ltd.","Kintetsu Cable Network Co., Ltd.",isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn405907076.opengw.net:1387,sstp,vpn405907076.opengw.net,1387,4345,0,alive,-,KR,119.195.163.98,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-17 08:16:24,vpngate
+sstp://vpn:vpn@vpn884521498.opengw.net:995,sstp,vpn884521498.opengw.net,995,4368,0,alive,-,KR,58.29.140.252,AS9316 DACOM-PUBNETPLUS,DACOM-PUBNETPLUS,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn965205483.opengw.net:1800,sstp,vpn965205483.opengw.net,1800,4375,0,alive,-,KR,124.61.46.28,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn162822314.opengw.net:1672,sstp,vpn162822314.opengw.net,1672,4378,0,alive,-,KR,211.245.102.129,AS9318 SK Broadband,SK Broadband,isp,2026-10-16 12:36:06,vpngate
+sstp://vpn:vpn@vpn964639149.opengw.net:1588,sstp,vpn964639149.opengw.net,1588,4381,0,alive,-,KR,210.222.46.145,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-04 14:35:03,vpngate
+sstp://vpn:vpn@vpn515221279.opengw.net:995,sstp,vpn515221279.opengw.net,995,4384,0,alive,-,KR,14.36.242.187,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn359610091.opengw.net:995,sstp,vpn359610091.opengw.net,995,4388,0,alive,-,IN,103.78.12.214,AS135818 Green Tech Net Com Pvt Ltd,Green Tech Net Com Pvt Ltd,isp,2026-11-26 08:16:35,vpngate
+sstp://vpn:vpn@vpn919107394.opengw.net:1984,sstp,vpn919107394.opengw.net,1984,4403,0,alive,-,KR,118.47.203.12,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-17 08:16:24,vpngate
+sstp://vpn:vpn@vpn501803801.opengw.net:1577,sstp,vpn501803801.opengw.net,1577,4406,0,alive,-,RU,77.34.252.99,AS12389 Primorye NET,Primorye NET,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn564776824.opengw.net:1987,sstp,vpn564776824.opengw.net,1987,4477,0,alive,-,JP,110.135.102.73,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn817586559.opengw.net:1580,sstp,vpn817586559.opengw.net,1580,4497,0,alive,-,JP,153.200.131.48,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-06 14:52:45,vpngate
+sstp://vpn:vpn@vpn824185996.opengw.net:1819,sstp,vpn824185996.opengw.net,1819,4500,0,alive,-,KR,118.34.210.174,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn310993318.opengw.net:1242,sstp,vpn310993318.opengw.net,1242,4507,0,alive,-,JP,115.65.187.82,AS9595 NTT-ME Corporation,NTT-ME Corporation,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn595298283.opengw.net:995,sstp,vpn595298283.opengw.net,995,4507,0,alive,-,KR,1.247.231.142,AS9318 SK Broadband,SK Broadband,isp,2026-11-20 08:16:22,vpngate
+sstp://vpn:vpn@vpn521310356.opengw.net:995,sstp,vpn521310356.opengw.net,995,4514,0,alive,-,KR,211.174.64.187,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-07 14:03:05,vpngate
+sstp://vpn:vpn@vpn936512836.opengw.net:1675,sstp,vpn936512836.opengw.net,1675,4519,0,alive,-,KR,61.85.153.157,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-01 00:00:00,vpngate
+sstp://vpn:vpn@vpn764427404.opengw.net:1716,sstp,vpn764427404.opengw.net,1716,4528,0,alive,-,VN,14.226.222.20,AS45899 VNPT Corp,VNPT Corp,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn609012261.opengw.net:1276,sstp,vpn609012261.opengw.net,1276,4530,0,alive,-,JP,60.236.15.105,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-11-25 08:16:29,vpngate
+sstp://vpn:vpn@vpn684766837.opengw.net:1857,sstp,vpn684766837.opengw.net,1857,4548,0,alive,-,RU,45.140.95.8,AS8749 JSC Redcom-Internet,JSC Redcom-Internet,isp,2026-10-04 17:03:41,vpngate
+sstp://vpn:vpn@vpn178239969.opengw.net:1634,sstp,vpn178239969.opengw.net,1634,4588,0,alive,-,VN,42.114.157.74,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-11-12 15:18:03,vpngate
+sstp://vpn:vpn@vpn379611862.opengw.net:1357,sstp,vpn379611862.opengw.net,1357,4631,0,alive,-,JP,153.170.155.182,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn198732322.opengw.net:1312,sstp,vpn198732322.opengw.net,1312,4666,0,alive,-,JP,153.132.115.193,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-16 08:16:14,vpngate
+sstp://vpn:vpn@vpn512980585.opengw.net:1847,sstp,vpn512980585.opengw.net,1847,4679,0,alive,-,KR,121.145.217.199,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn946019409.opengw.net:1557,sstp,vpn946019409.opengw.net,1557,4703,0,alive,-,JP,126.130.164.3,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-10-15 12:44:41,vpngate
+sstp://vpn:vpn@vpn928523793.opengw.net:1582,sstp,vpn928523793.opengw.net,1582,4722,0,alive,-,JP,60.67.47.213,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn398848953.opengw.net:1482,sstp,vpn398848953.opengw.net,1482,4725,0,alive,-,RU,95.154.89.139,AS44724 Octopusnet LTD,Octopusnet LTD,isp,2026-11-15 14:38:37,vpngate
+sstp://vpn:vpn@vpn727893093.opengw.net:1292,sstp,vpn727893093.opengw.net,1292,4747,0,alive,-,KR,121.149.141.149,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@vpn345560266.opengw.net:1440,sstp,vpn345560266.opengw.net,1440,4770,0,alive,-,JP,221.49.38.126,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn948645988.opengw.net:1350,sstp,vpn948645988.opengw.net,1350,4792,0,alive,-,TH,49.48.100.54,AS45758 TRIPLETNET,TRIPLETNET,isp,2026-11-16 08:16:14,vpngate
+sstp://vpn:vpn@vpn334775606.opengw.net:1215,sstp,vpn334775606.opengw.net,1215,4801,0,alive,-,JP,60.132.252.39,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn223114256.opengw.net:1210,sstp,vpn223114256.opengw.net,1210,4860,0,alive,-,JP,126.26.219.99,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-06 14:52:45,vpngate
+sstp://vpn:vpn@vpn647204175.opengw.net:1667,sstp,vpn647204175.opengw.net,1667,4865,0,alive,-,JP,126.107.144.157,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn553682114.opengw.net:1550,sstp,vpn553682114.opengw.net,1550,4895,0,alive,-,ID,118.137.222.144,AS23700 Linknet-Fastnet ASN,Linknet-Fastnet ASN,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn844268978.opengw.net:1635,sstp,vpn844268978.opengw.net,1635,4897,0,alive,-,TH,27.130.105.72,AS133481 AIS-Fibre,AIS-Fibre,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn753108762.opengw.net:1847,sstp,vpn753108762.opengw.net,1847,4902,0,alive,-,RU,82.162.185.10,AS12389 Primorye NET,Primorye NET,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn914058380.opengw.net:1296,sstp,vpn914058380.opengw.net,1296,4910,0,alive,-,JP,60.109.54.100,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn521158173.opengw.net:1449,sstp,vpn521158173.opengw.net,1449,4920,0,alive,-,TH,27.130.81.177,AS133481 AIS-Fibre,AIS-Fibre,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn122714670.opengw.net:1283,sstp,vpn122714670.opengw.net,1283,4924,0,alive,-,RU,5.189.196.204,"AS12737 KrasPromStroy, LLC","KrasPromStroy, LLC",isp,2026-11-20 08:16:22,vpngate
+sstp://vpn:vpn@vpn474602972.opengw.net:995,sstp,vpn474602972.opengw.net,995,4940,0,alive,-,KR,119.198.13.79,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-20 12:55:22,vpngate
+sstp://vpn:vpn@vpn113281460.opengw.net:1589,sstp,vpn113281460.opengw.net,1589,4968,0,alive,-,TH,58.136.224.203,AS133481 AIS-Fibre,AIS-Fibre,isp,2026-11-25 08:16:29,vpngate
+sstp://vpn:vpn@vpn271901051.opengw.net:995,sstp,vpn271901051.opengw.net,995,4993,0,alive,-,KR,112.172.66.114,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-14 14:39:09,vpngate
+sstp://vpn:vpn@vpn560167748.opengw.net:1432,sstp,vpn560167748.opengw.net,1432,4999,0,alive,-,VN,171.227.196.87,AS7552 Viettel Group,Viettel Group,isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn576080304.opengw.net:1901,sstp,vpn576080304.opengw.net,1901,5053,0,alive,-,JP,126.145.125.132,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-20 08:16:22,vpngate
+sstp://vpn:vpn@vpn547433109.opengw.net:995,sstp,vpn547433109.opengw.net,995,5065,0,alive,-,JP,60.56.104.129,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-20 08:16:22,vpngate
+sstp://vpn:vpn@vpn650277207.opengw.net:1571,sstp,vpn650277207.opengw.net,1571,5075,0,alive,-,TH,171.4.86.138,AS138524 Triple T Broadband Public Company Limited,Triple T Broadband Public Company Limited,isp,2026-11-15 14:38:37,vpngate
+sstp://vpn:vpn@vpn489644258.opengw.net:1720,sstp,vpn489644258.opengw.net,1720,5083,0,alive,-,JP,126.95.101.235,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn297018533.opengw.net:1534,sstp,vpn297018533.opengw.net,1534,5110,0,alive,-,JP,60.134.112.16,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-12 15:18:03,vpngate
+sstp://vpn:vpn@vpn312735118.opengw.net:1635,sstp,vpn312735118.opengw.net,1635,5146,0,alive,-,VN,42.116.35.125,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn929411652.opengw.net:1612,sstp,vpn929411652.opengw.net,1612,5167,0,alive,-,IN,27.4.116.188,AS17488 HATHWAY CABLE AND DATACOM LIMITED,HATHWAY CABLE AND DATACOM LIMITED,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn890613352.opengw.net:995,sstp,vpn890613352.opengw.net,995,5251,0,alive,-,KR,110.13.26.111,AS9318 SK Broadband,SK Broadband,isp,2026-11-18 08:16:22,vpngate
+sstp://vpn:vpn@vpn279190265.opengw.net:1901,sstp,vpn279190265.opengw.net,1901,5375,0,alive,-,VN,42.114.157.74,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-11-12 15:18:03,vpngate
+sstp://vpn:vpn@vpn237594298.opengw.net:1561,sstp,vpn237594298.opengw.net,1561,5386,0,alive,-,JP,60.155.217.135,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn555510505.opengw.net:1982,sstp,vpn555510505.opengw.net,1982,5488,0,alive,-,JP,60.95.184.243,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn809278086.opengw.net:1356,sstp,vpn809278086.opengw.net,1356,5529,0,alive,-,VN,42.114.157.74,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-11-28 08:16:36,vpngate
+sstp://vpn:vpn@vpn844843933.opengw.net:1757,sstp,vpn844843933.opengw.net,1757,5623,0,alive,-,JP,149.54.231.94,"AS7524 ITEC HANKYU HANSHIN CO.,LTD.","ITEC HANKYU HANSHIN CO.,LTD.",isp,2026-11-20 08:16:22,vpngate
+sstp://vpn:vpn@vpn693963656.opengw.net:995,sstp,vpn693963656.opengw.net,995,5755,0,alive,-,VN,42.117.205.248,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn275519280.opengw.net:1897,sstp,vpn275519280.opengw.net,1897,6279,0,alive,-,JP,122.197.64.42,AS9617 SUTV,SUTV,isp,2026-11-28 08:16:36,vpngate
+sstp://vpn:vpn@vpn535457630.opengw.net:1757,sstp,vpn535457630.opengw.net,1757,6345,0,alive,-,KR,49.174.213.183,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-18 08:16:22,vpngate
+sstp://vpn:vpn@vpn316272186.opengw.net:1600,sstp,vpn316272186.opengw.net,1600,6582,0,alive,-,KR,175.208.245.143,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-11 14:31:06,vpngate
+sstp://vpn:vpn@vpn530832853.opengw.net:1795,sstp,vpn530832853.opengw.net,1795,8190,0,alive,-,JP,111.238.154.218,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-20 08:16:22,vpngate
+sstp://vpn:vpn@vpn179014998.opengw.net:1578,sstp,vpn179014998.opengw.net,1578,790,1,timeout,-,US,68.224.150.59,AS22773 Cox Communications Inc.,Cox Communications Inc.,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn354406831.opengw.net:1783,sstp,vpn354406831.opengw.net,1783,862,1,timeout,-,VN,113.22.203.149,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn917374884.opengw.net:1822,sstp,vpn917374884.opengw.net,1822,891,1,timeout,-,JP,218.226.0.144,"AS9997 Suzuka Cable Co.,Ltd","Suzuka Cable Co.,Ltd",isp,2026-11-28 08:16:36,vpngate
+sstp://vpn:vpn@vpn329987705.opengw.net:1483,sstp,vpn329987705.opengw.net,1483,1059,1,timeout,-,JP,120.74.54.109,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn438625619.opengw.net:1843,sstp,vpn438625619.opengw.net,1843,1064,1,timeout,-,JP,101.142.251.35,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-08 14:06:45,vpngate
+sstp://vpn:vpn@vpn245744006.opengw.net:1855,sstp,vpn245744006.opengw.net,1855,1085,1,timeout,-,JP,60.103.240.103,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn267531295.opengw.net:995,sstp,vpn267531295.opengw.net,995,1098,1,timeout,-,KR,125.130.119.2,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn322188285.opengw.net:995,sstp,vpn322188285.opengw.net,995,1124,1,timeout,-,KR,121.168.218.148,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn711658835.opengw.net:995,sstp,vpn711658835.opengw.net,995,1127,1,timeout,-,KR,121.174.230.9,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn662317581.opengw.net:1817,sstp,vpn662317581.opengw.net,1817,1147,1,timeout,-,JP,133.218.189.167,AS2497 Internet Initiative Japan Inc.,Internet Initiative Japan Inc.,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn759294708.opengw.net:1903,sstp,vpn759294708.opengw.net,1903,1277,1,timeout,-,RU,178.185.11.142,AS12389 Primorye NET,Primorye NET,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn830143932.opengw.net:1527,sstp,vpn830143932.opengw.net,1527,1372,1,timeout,-,JP,126.51.222.208,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn250254447.opengw.net:1362,sstp,vpn250254447.opengw.net,1362,2788,1,timeout,-,RU,5.134.220.26,AS21367 TrunkMobile JSC,TrunkMobile JSC,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn313985146.opengw.net:5555,sstp,vpn313985146.opengw.net,5555,2942,1,timeout,-,UA,31.43.129.131,AS48438 Corbina Telecom Llc.,Corbina Telecom Llc.,isp,2026-10-03 22:57:17,vpngate
+sstp://vpn:vpn@snmarron.opengw.net:992,sstp,snmarron.opengw.net,992,3026,1,timeout,-,FR,45.152.19.83,AS16347 ADISTA SAS,ADISTA SAS,isp,2026-10-13 14:49:54,vpngate
+sstp://vpn:vpn@vpn282026883.opengw.net:1341,sstp,vpn282026883.opengw.net,1341,3178,1,timeout,-,JP,124.18.78.137,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-02 14:11:43,vpngate
+sstp://vpn:vpn@vpn102042272.opengw.net:1822,sstp,vpn102042272.opengw.net,1822,3195,1,timeout,-,JP,14.132.71.245,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-12 15:18:03,vpngate
+sstp://vpn:vpn@vpn173092831.opengw.net:1656,sstp,vpn173092831.opengw.net,1656,3316,1,timeout,-,JP,126.76.26.123,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn517690502.opengw.net:1461,sstp,vpn517690502.opengw.net,1461,3351,1,timeout,-,JP,118.156.174.68,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-10-03 16:48:27,vpngate
+sstp://vpn:vpn@vpn451752131.opengw.net:1302,sstp,vpn451752131.opengw.net,1302,3416,1,timeout,-,JP,126.110.45.38,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn367701259.opengw.net:1818,sstp,vpn367701259.opengw.net,1818,3451,1,timeout,-,JP,114.19.192.131,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn974047537.opengw.net:995,sstp,vpn974047537.opengw.net,995,3459,1,timeout,-,KR,175.212.24.234,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn844364078.opengw.net:1448,sstp,vpn844364078.opengw.net,1448,3486,1,timeout,-,JP,183.176.251.121,"AS7522 STNet, Incorporated","STNet, Incorporated",isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn913900012.opengw.net:1817,sstp,vpn913900012.opengw.net,1817,3489,1,timeout,-,JP,170.249.112.233,AS131937 Joetsu Cable Vision,Joetsu Cable Vision,isp,2026-11-25 08:16:29,vpngate
+sstp://vpn:vpn@vpn313136357.opengw.net:1253,sstp,vpn313136357.opengw.net,1253,3502,1,timeout,-,JP,118.156.137.250,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-26 08:16:35,vpngate
+sstp://vpn:vpn@vpn215888696.opengw.net:1342,sstp,vpn215888696.opengw.net,1342,3503,1,timeout,-,JP,180.34.14.33,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-22 08:16:43,vpngate
+sstp://vpn:vpn@vpn693348819.opengw.net:1602,sstp,vpn693348819.opengw.net,1602,3527,1,timeout,-,JP,115.38.19.244,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-16 08:16:14,vpngate
+sstp://vpn:vpn@vpn825915245.opengw.net:1545,sstp,vpn825915245.opengw.net,1545,3563,1,timeout,-,JP,60.35.135.188,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn223473667.opengw.net:1822,sstp,vpn223473667.opengw.net,1822,3606,1,timeout,-,JP,60.140.80.223,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-10-08 14:09:40,vpngate
+sstp://vpn:vpn@vpn899099843.opengw.net:1511,sstp,vpn899099843.opengw.net,1511,3610,1,timeout,-,JP,118.8.141.146,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn504195780.opengw.net:995,sstp,vpn504195780.opengw.net,995,3713,1,timeout,-,KR,14.33.104.10,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn389617472.opengw.net:1861,sstp,vpn389617472.opengw.net,1861,3723,1,timeout,-,JP,126.24.178.180,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-11-08 14:06:45,vpngate
+sstp://vpn:vpn@vpn975520107.opengw.net:1929,sstp,vpn975520107.opengw.net,1929,3780,1,timeout,-,JP,121.85.118.127,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-11-11 14:31:06,vpngate
+sstp://vpn:vpn@vpn575872396.opengw.net:1924,sstp,vpn575872396.opengw.net,1924,3785,1,timeout,-,MA,197.146.100.98,AS36884 Wana Corporate,Wana Corporate,isp,2026-11-25 08:16:29,vpngate
+sstp://vpn:vpn@vpn333960353.opengw.net:1622,sstp,vpn333960353.opengw.net,1622,3786,1,timeout,-,JP,202.239.201.40,AS2519 ARTERIA Networks Corporation,ARTERIA Networks Corporation,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn249684712.opengw.net:1613,sstp,vpn249684712.opengw.net,1613,3810,1,timeout,-,KR,169.211.223.189,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn501052901.opengw.net:1255,sstp,vpn501052901.opengw.net,1255,3812,1,timeout,-,JP,180.198.151.32,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-19 08:16:21,vpngate
+sstp://vpn:vpn@vpn933122006.opengw.net:995,sstp,vpn933122006.opengw.net,995,3851,1,timeout,-,KR,121.159.230.105,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-18 12:38:28,vpngate
+sstp://vpn:vpn@vpn110060260.opengw.net:1571,sstp,vpn110060260.opengw.net,1571,3852,1,timeout,-,JP,59.135.173.211,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-06 14:52:45,vpngate
+sstp://vpn:vpn@vpn917497474.opengw.net:1535,sstp,vpn917497474.opengw.net,1535,3859,1,timeout,-,KR,120.29.134.202,AS10054 CMB Kwangju Broadcasting,CMB Kwangju Broadcasting,isp,2026-10-21 15:52:42,vpngate
+sstp://vpn:vpn@vpn990198929.opengw.net:1228,sstp,vpn990198929.opengw.net,1228,3877,1,timeout,-,JP,203.174.205.235,AS17698 Community Network Center Incorporated.,Community Network Center Incorporated.,isp,2026-11-26 08:16:35,vpngate
+sstp://vpn:vpn@vpn857348997.opengw.net:1544,sstp,vpn857348997.opengw.net,1544,3888,1,timeout,-,JP,59.135.18.252,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-07 14:03:05,vpngate
+sstp://vpn:vpn@vpn841245340.opengw.net:995,sstp,vpn841245340.opengw.net,995,3901,1,timeout,-,KR,39.122.7.119,AS9318 SK Broadband,SK Broadband,isp,2026-10-14 12:57:52,vpngate
+sstp://vpn:vpn@vpn368704878.opengw.net:1511,sstp,vpn368704878.opengw.net,1511,3901,1,timeout,-,KR,182.220.175.195,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-10-17 12:31:38,vpngate
+sstp://vpn:vpn@vpn832583593.opengw.net:1749,sstp,vpn832583593.opengw.net,1749,3958,1,timeout,-,JP,122.135.90.92,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn607845372.opengw.net:995,sstp,vpn607845372.opengw.net,995,3961,1,timeout,-,KR,222.113.226.237,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn819073110.opengw.net:1460,sstp,vpn819073110.opengw.net,1460,4012,1,timeout,-,JP,175.129.177.154,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-15 14:38:37,vpngate
+sstp://vpn:vpn@vpn919060837.opengw.net:1264,sstp,vpn919060837.opengw.net,1264,4015,1,timeout,-,JP,59.169.207.134,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn700425050.opengw.net:995,sstp,vpn700425050.opengw.net,995,4036,1,timeout,-,KR,121.188.68.177,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-26 08:16:35,vpngate
+sstp://vpn:vpn@vpn583910894.opengw.net:1594,sstp,vpn583910894.opengw.net,1594,4038,1,timeout,-,JP,125.195.150.39,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-11-28 08:16:36,vpngate
+sstp://vpn:vpn@vpn836897314.opengw.net:1989,sstp,vpn836897314.opengw.net,1989,4051,1,timeout,-,AE,217.164.125.83,AS5384 Emirates Telecommunications Corporation,Emirates Telecommunications Corporation,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@intranet-bpkskaboki.opengw.net:443,sstp,intranet-bpkskaboki.opengw.net,443,4074,1,timeout,-,ID,182.9.226.40,AS23693 PT. Telekomunikasi Selular,PT. Telekomunikasi Selular,isp,2026-11-06 14:52:45,vpngate
+sstp://vpn:vpn@vpn384389733.opengw.net:995,sstp,vpn384389733.opengw.net,995,4090,1,timeout,-,KR,14.42.181.138,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-17 08:16:24,vpngate
+sstp://vpn:vpn@vpn736555992.opengw.net:1905,sstp,vpn736555992.opengw.net,1905,4105,1,timeout,-,KR,125.136.43.108,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn385564263.opengw.net:995,sstp,vpn385564263.opengw.net,995,4121,1,timeout,-,KR,168.126.161.22,AS4766 Korea Telecom,Korea Telecom,isp,2026-10-09 14:13:10,vpngate
+sstp://vpn:vpn@vpn243982902.opengw.net:1624,sstp,vpn243982902.opengw.net,1624,4177,1,timeout,-,JP,119.26.188.175,AS9617 SUTV,SUTV,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn196331168.opengw.net:1903,sstp,vpn196331168.opengw.net,1903,4184,1,timeout,-,KR,220.120.195.200,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn448129650.opengw.net:1625,sstp,vpn448129650.opengw.net,1625,4202,1,timeout,-,KR,118.91.21.180,AS45374 CCS,CCS,isp,2026-11-02 14:11:43,vpngate
+sstp://vpn:vpn@vpn255201593.opengw.net:1338,sstp,vpn255201593.opengw.net,1338,4205,1,timeout,-,KR,220.77.208.68,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-12 15:18:03,vpngate
+sstp://vpn:vpn@vpn165898664.opengw.net:995,sstp,vpn165898664.opengw.net,995,4246,1,timeout,-,KR,59.13.160.154,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-28 08:16:36,vpngate
+sstp://vpn:vpn@vpn864577769.opengw.net:995,sstp,vpn864577769.opengw.net,995,4256,1,timeout,-,KR,183.108.199.213,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-06 14:52:45,vpngate
+sstp://vpn:vpn@vpn100175592.opengw.net:1313,sstp,vpn100175592.opengw.net,1313,4341,1,timeout,-,AR,190.229.110.193,AS7303 Telecom Argentina S.A.,Telecom Argentina S.A.,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn757981971.opengw.net:1440,sstp,vpn757981971.opengw.net,1440,4359,1,timeout,-,KR,121.132.2.47,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn501671840.opengw.net:1285,sstp,vpn501671840.opengw.net,1285,4575,1,timeout,-,JP,119.83.242.105,AS10010 TOKAI Communications Corporation,TOKAI Communications Corporation,isp,2026-11-09 14:39:00,vpngate
+sstp://vpn:vpn@vpn979703323.opengw.net:1456,sstp,vpn979703323.opengw.net,1456,4599,1,timeout,-,JP,180.145.54.190,AS17511 OPTAGE Inc.,OPTAGE Inc.,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn916656683.opengw.net:1457,sstp,vpn916656683.opengw.net,1457,4683,1,timeout,-,KR,222.120.166.120,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-09 14:39:00,vpngate
+sstp://vpn:vpn@vpn450328422.opengw.net:1527,sstp,vpn450328422.opengw.net,1527,5308,1,timeout,-,RU,88.206.20.68,AS8369 Intersvyaz-2 JSC,Intersvyaz-2 JSC,isp,2026-11-22 08:16:43,vpngate
+sstp://vpn:vpn@vpn514703500.opengw.net:1754,sstp,vpn514703500.opengw.net,1754,5500,1,timeout,-,TH,27.130.47.18,AS133481 AIS-Fibre,AIS-Fibre,isp,2026-11-25 08:16:29,vpngate
+sstp://vpn:vpn@vpn881516329.opengw.net:1614,sstp,vpn881516329.opengw.net,1614,5780,1,timeout,-,CA,72.53.71.173,AS11814 Distributel Communications Limited,Distributel Communications Limited,isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn760508152.opengw.net:1253,sstp,vpn760508152.opengw.net,1253,0,1,timeout,,KR,182.231.233.37,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn438652722.opengw.net:1947,sstp,vpn438652722.opengw.net,1947,0,1,timeout,,JP,90.149.94.71,AS2527 Sony Network Communications Inc.,Sony Network Communications Inc.,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn707893861.opengw.net:1898,sstp,vpn707893861.opengw.net,1898,0,1,timeout,,RU,37.193.72.48,AS31200 Novotelecom Ltd,Novotelecom Ltd,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn811623882.opengw.net:995,sstp,vpn811623882.opengw.net,995,0,1,timeout,,RU,37.113.159.99,"AS41661 JSC ""ER-Telecom Holding""","JSC ""ER-Telecom Holding""",isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn720772320.opengw.net:1269,sstp,vpn720772320.opengw.net,1269,0,1,timeout,,JP,153.210.67.139,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn111673317.opengw.net:1250,sstp,vpn111673317.opengw.net,1250,0,1,timeout,,FR,83.197.182.24,AS3215 Orange,Orange,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn917256032.opengw.net:1776,sstp,vpn917256032.opengw.net,1776,0,1,timeout,,TH,27.130.168.148,AS133481 AIS-Fibre,AIS-Fibre,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn458294968.opengw.net:995,sstp,vpn458294968.opengw.net,995,0,1,timeout,,KR,222.102.17.143,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn201734936.opengw.net:1212,sstp,vpn201734936.opengw.net,1212,0,1,timeout,,US,76.121.66.199,"AS7922 Comcast Cable Communications, LLC","Comcast Cable Communications, LLC",isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn313325973.opengw.net:995,sstp,vpn313325973.opengw.net,995,0,1,timeout,,KR,119.195.5.247,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn408098597.opengw.net:1373,sstp,vpn408098597.opengw.net,1373,0,1,timeout,,RU,109.194.102.27,"AS41786 JSC ""ER-Telecom Holding""","JSC ""ER-Telecom Holding""",isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn337532103.opengw.net:1624,sstp,vpn337532103.opengw.net,1624,0,1,timeout,,JP,153.125.85.121,AS9615 TOYOHASHI CABLE NETWORK INC.,TOYOHASHI CABLE NETWORK INC.,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn433964826.opengw.net:1316,sstp,vpn433964826.opengw.net,1316,0,1,timeout,,JP,126.57.221.32,AS17676 SoftBank Corp.,SoftBank Corp.,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn711214952.opengw.net:1394,sstp,vpn711214952.opengw.net,1394,0,1,timeout,,EE,85.253.70.121,AS2586 Elisa Eesti AS,Elisa Eesti AS,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn305585175.opengw.net:995,sstp,vpn305585175.opengw.net,995,0,1,timeout,,KR,59.27.145.133,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn667739311.opengw.net:465,sstp,vpn667739311.opengw.net,465,0,1,timeout,,JP,116.220.123.35,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-12-03 08:16:48,vpngate
+sstp://vpn:vpn@vpn915274355.opengw.net:1504,sstp,vpn915274355.opengw.net,1504,266,2,timeout,-,US,73.44.77.130,"AS7922 Comcast Cable Communications, LLC","Comcast Cable Communications, LLC",isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn554018431.opengw.net:995,sstp,vpn554018431.opengw.net,995,643,2,timeout,-,KR,121.170.29.237,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn843244898.opengw.net:1695,sstp,vpn843244898.opengw.net,1695,693,2,timeout,-,KR,218.37.127.4,AS17864 SK Broadband Co Ltd,SK Broadband Co Ltd,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn450657493.opengw.net:1279,sstp,vpn450657493.opengw.net,1279,696,2,timeout,-,RU,90.157.3.61,AS12668 LLC KomTehCentr,LLC KomTehCentr,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn952825947.opengw.net:1419,sstp,vpn952825947.opengw.net,1419,718,2,timeout,-,KR,124.51.253.126,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-11-08 14:06:45,vpngate
+sstp://vpn:vpn@vpn182757269.opengw.net:1443,sstp,vpn182757269.opengw.net,1443,728,2,timeout,-,VN,183.80.71.140,AS18403 FPT Telecom Company,FPT Telecom Company,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn163522777.opengw.net:1570,sstp,vpn163522777.opengw.net,1570,835,2,timeout,-,US,149.137.171.7,AS398777 Pioneer Connect,Pioneer Connect,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn825186256.opengw.net:1352,sstp,vpn825186256.opengw.net,1352,1161,2,timeout,-,JP,14.101.10.239,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-10-08 14:09:40,vpngate
+sstp://vpn:vpn@vpn793900501.opengw.net:1387,sstp,vpn793900501.opengw.net,1387,1712,2,timeout,-,US,46.110.67.14,AS30600 Metronet,Metronet,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn615343043.opengw.net:1600,sstp,vpn615343043.opengw.net,1600,2045,2,timeout,-,US,47.229.129.14,AS20115 Charter Communications,Charter Communications,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn398717146.opengw.net:1289,sstp,vpn398717146.opengw.net,1289,3037,2,timeout,-,JP,180.198.191.71,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-11-29 08:16:29,vpngate
+sstp://vpn:vpn@vpn927671187.opengw.net:1759,sstp,vpn927671187.opengw.net,1759,3076,2,timeout,-,JP,180.36.129.121,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-02 14:11:43,vpngate
+sstp://vpn:vpn@vpn232688011.opengw.net:1676,sstp,vpn232688011.opengw.net,1676,3423,2,timeout,-,JP,222.226.230.206,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-15 14:38:37,vpngate
+sstp://vpn:vpn@vpn911056332.opengw.net:1220,sstp,vpn911056332.opengw.net,1220,3478,2,timeout,-,JP,27.139.137.106,"AS9824 JCOM Co., Ltd.","JCOM Co., Ltd.",isp,2026-11-28 08:16:36,vpngate
+sstp://vpn:vpn@vpn160014288.opengw.net:1701,sstp,vpn160014288.opengw.net,1701,3489,2,timeout,-,JP,106.157.175.170,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-21 08:16:56,vpngate
+sstp://vpn:vpn@vpn984155907.opengw.net:1605,sstp,vpn984155907.opengw.net,1605,3523,2,timeout,-,BG,84.238.233.12,AS47402 Multimedia BG EOOD,Multimedia BG EOOD,isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn230691282.opengw.net:1779,sstp,vpn230691282.opengw.net,1779,3632,2,timeout,-,KR,183.104.166.210,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-30 08:16:22,vpngate
+sstp://vpn:vpn@vpn789082285.opengw.net:1411,sstp,vpn789082285.opengw.net,1411,3743,2,timeout,-,JP,114.182.70.143,AS4713 NTT Communications Corporation,NTT Communications Corporation,isp,2026-11-23 08:16:10,vpngate
+sstp://vpn:vpn@vpn173812527.opengw.net:1410,sstp,vpn173812527.opengw.net,1410,3814,2,timeout,-,JP,125.48.49.130,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-27 08:17:07,vpngate
+sstp://vpn:vpn@vpn953971298.opengw.net:1970,sstp,vpn953971298.opengw.net,1970,3834,2,timeout,-,RU,178.49.60.95,AS31200 Novotelecom Ltd,Novotelecom Ltd,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn226365648.opengw.net:1202,sstp,vpn226365648.opengw.net,1202,3844,2,timeout,-,KR,175.214.151.148,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-18 08:16:22,vpngate
+sstp://vpn:vpn@vpn329333029.opengw.net:995,sstp,vpn329333029.opengw.net,995,3877,2,timeout,-,KR,211.200.84.132,AS9318 SK Broadband,SK Broadband,isp,2026-11-22 08:16:43,vpngate
+sstp://vpn:vpn@vpn251616582.opengw.net:995,sstp,vpn251616582.opengw.net,995,4411,2,timeout,-,KR,175.196.206.107,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-24 08:16:34,vpngate
+sstp://vpn:vpn@vpn689600419.opengw.net:1456,sstp,vpn689600419.opengw.net,1456,4649,2,timeout,-,RU,87.225.82.239,AS12389 Primorye NET,Primorye NET,isp,2026-11-11 14:31:06,vpngate
+sstp://vpn:vpn@vpn140213830.opengw.net:1513,sstp,vpn140213830.opengw.net,1513,4960,2,timeout,-,KR,14.41.61.73,AS4766 Korea Telecom,Korea Telecom,isp,2026-11-20 08:16:22,vpngate
+sstp://vpn:vpn@vpn521965128.opengw.net:1754,sstp,vpn521965128.opengw.net,1754,5221,2,timeout,-,JP,113.145.220.179,AS2516 KDDI CORPORATION,KDDI CORPORATION,isp,2026-11-26 08:16:35,vpngate
+sstp://vpn:vpn@vpn404729389.opengw.net:1997,sstp,vpn404729389.opengw.net,1997,11652,2,timeout,-,KR,119.65.135.214,AS17858 LG POWERCOMM,LG POWERCOMM,isp,2026-12-01 08:17:35,vpngate
+sstp://vpn:vpn@vpn349283646.opengw.net:1800,sstp,vpn349283646.opengw.net,1800,0,2,timeout,,JP,180.197.114.104,"AS18126 Chubu Telecommunications Company, Inc.","Chubu Telecommunications Company, Inc.",isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn103832537.opengw.net:1347,sstp,vpn103832537.opengw.net,1347,0,2,timeout,,RU,2.63.104.187,AS12389 Primorye NET,Primorye NET,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn108518620.opengw.net:995,sstp,vpn108518620.opengw.net,995,0,2,timeout,,KR,222.98.239.107,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn704958282.opengw.net:1986,sstp,vpn704958282.opengw.net,1986,0,2,timeout,,RU,78.36.88.89,AS12389 Primorye NET,Primorye NET,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn666480754.opengw.net:995,sstp,vpn666480754.opengw.net,995,0,2,timeout,,KR,220.78.160.253,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn935079673.opengw.net:995,sstp,vpn935079673.opengw.net,995,0,2,timeout,,KR,121.147.227.61,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn257212106.opengw.net:1472,sstp,vpn257212106.opengw.net,1472,0,2,timeout,,KR,14.32.199.89,AS4766 Korea Telecom,Korea Telecom,isp,2026-12-02 08:17:25,vpngate
+sstp://vpn:vpn@vpn396012273.opengw.net:1291,sstp,vpn396012273.opengw.net,1291,0,2,timeout,,JP,49.129.59.123,AS2518 BIGLOBE Inc.,BIGLOBE Inc.,isp,2026-12-02 08:17:25,vpngate
