@@ -3600,7 +3600,12 @@
     "Elisa Eesti AS": "AS2586",
     "TTNet A.S.": "AS47331",
     "Argon Data Communication": "AS58477",
-    "VIVID-HOSTING LLC": "AS64200"
+    "VIVID-HOSTING LLC": "AS64200",
+    "Bei Jing Cloud Times Technology Co.,Ltd": "AS59048",
+    "WIA spol. s.r.o.": "AS21430",
+    "Hi3G Access AB": "AS44034",
+    "Municipal Office of the City Prague": "AS197694",
+    "Warabi Cable Vision Co., Ltd.": "AS58650"
   },
   "asn_to_isp": {
     "AS10001": "Mics Network Corporation",
@@ -7141,7 +7146,13 @@
     "AS47331": "TTNet A.S.",
     "AS41786": "JSC \"ER-Telecom Holding\"",
     "AS58477": "Argon Data Communication",
-    "AS64200": "VIVID-HOSTING LLC"
+    "AS64200": "VIVID-HOSTING LLC",
+    "AS59048": "Bei Jing Cloud Times Technology Co.,Ltd",
+    "AS138421": "China Unicom",
+    "AS21430": "WIA spol. s.r.o.",
+    "AS44034": "Hi3G Access AB",
+    "AS197694": "Municipal Office of the City Prague",
+    "AS58650": "Warabi Cable Vision Co., Ltd."
   },
   "asn_to_net_type": {
     "AS10001": "isp",
@@ -11675,6 +11686,12 @@
     "AS47331": "isp",
     "AS41786": "isp",
     "AS58477": "isp",
-    "AS64200": "datacenter"
+    "AS64200": "datacenter",
+    "AS59048": "datacenter",
+    "AS138421": "isp",
+    "AS21430": "isp",
+    "AS44034": "isp",
+    "AS197694": "government",
+    "AS58650": "isp"
   }
 }
