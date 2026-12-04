@@ -512,7 +512,7 @@ Step 1: tg_fetch        Step 2: proxies_verify    Step 3: proxyip_verify    Step
 | `EDT_HTTP_URLS` | 专属 HTTP 代理完整 JSON 候选列表（逗号分隔） | 留空（由镜像自动推导） | 可选 | 高级自定义：直接指定抓取非机房 HTTP 代理的完整 JSON 地址列表（支持多源并发竞速，协议级最高优先级） |
 | `EDT_SOCKS5_URLS` | 专属 SOCKS5 代理完整 JSON 候选列表（逗号分隔） | 留空（由镜像自动推导） | 可选 | 高级自定义：直接指定抓取非机房 SOCKS5 代理的完整 JSON 地址列表（支持多源并发竞速，协议级最高优先级） |
 | `PROXIFLY_HTTPS_URLS` | 外部 HTTPS 代理源候选列表（逗号/空格分隔） | 留空（默认并发竞速内置源） | 可选 | 支持自定义传入外部代理源 JSON 链接，并发多源竞速拉取 |
-| `PROXYIP_ZIP_URLS` | 反代 ProxyIP 外部在线归档 URL 列表（逗号/空格分隔） | 内置归档端点（留空默认） | 可选 | 从外部在线归档端点拉取全量反代 ProxyIP 节点并去重入库；如不使用外部归档可留空或自定义指定自建端点 |
+| `PROXYIP_ZIP_URLS` | 反代 ProxyIP 外部 JSON 聚合源 URL 列表（逗号/空格分隔） | 内置多源端点（留空默认） | 可选 | 按来源分组拉取并执行高纯度非机房筛查（同源多镜像并发竞速，默认含 cmliussss 与 Xiaobei09/proxyip 高纯度子集）；可自定义覆盖或设 `off` 禁用 |
 | `CF_CHECK_ENDPOINT` | SSTP 代理出口检测端点 URL | 留空（不执行） | 可选 | 用于存活 SSTP 节点的第二阶段真实出口 IP 与链路鉴真。<br>💡 **建议自行部署**：本项目**默认不预设第三方公共端点**（避免依赖外部私人服务或产生不可控限流）。推荐使用开源项目 [CF-Workers-CheckSocks5](https://github.com/cmliu/CF-Workers-CheckSocks5) 部署到个人 Cloudflare Workers 免费账号，部署后将个人 Worker 域名填入此处。若留空则仅使用本地探测，完全不调用外部服务。 |
 | `CF_CHECK_TOKEN` | SSTP 代理检测端点鉴权 Token | 留空（不鉴权） | 可选 | 当自建的 Cloudflare Worker 开启了 `AUTH_TOKEN` 鉴权时配置，请求时自动附带 `Authorization: Bearer <token>` 请求头（支持自动回退读取 `AUTH_TOKEN`） |
 | `CHECK_PROXYIP_URL` | 外部探针鉴真检测 API 端点 | 留空（不执行） | 可选 | 用于存活反代 ProxyIP 与扫描优选出口画像的穿透鉴真与补全。<br>💡 **建议自行部署**：推荐使用开源项目 [CF-Workers-CheckProxyIP](https://github.com/cmliu/CF-Workers-CheckProxyIP) 部署到个人 Cloudflare Workers 免费账号，部署后将个人 Worker 域名填入此处。配置后系统自动对缺少出口信息或未识别 ASN 的节点进行在线探测；默认留空，仅依赖本地原生探测与自带库，不调用任何外部服务。 |

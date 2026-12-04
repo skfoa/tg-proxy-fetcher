@@ -257,6 +257,15 @@ def _has_complete_profile(row: dict, ip_cache: dict | None = None) -> bool:
     return is_asn_recorded(exit_code)
 
 
+def _needs_external_exit_verification(row: dict, ip_cache: dict | None = None) -> bool:
+    """
+    判断节点是否需要走 Check ProxyIP 外部端点探测（混合分流判定）：
+    - 缺失完整可信出口画像，或尚未完成过本轮实测（delay_ms <= 0）的纯新增候选节点，均需外部端点复核真出口；
+    - 已实测存活且画像完整的老节点直接走本地高并发 TLS 探测。
+    """
+    return (not _has_complete_profile(row, ip_cache)) or safe_int(row.get("delay_ms"), 0) <= 0
+
+
 # ProxyIP 纯净数据表字段定义 (17 字段：解耦入口 asn/isp 与真实出口 exit_asn/exit_isp)
 CSV_FIELDS = PROXYIP_CSV_FIELDS
 
@@ -576,9 +585,9 @@ async def verify_proxyips(
 
         lock_key = f"{ip}:{port}"
         async with sem, get_keyed_lock(lock_key):
-            has_complete_profile = _has_complete_profile(row, ip_cache)
+            needs_worker = _needs_external_exit_verification(row, ip_cache)
 
-            if not has_complete_profile and check_endpoint and check_executor:
+            if needs_worker and check_endpoint and check_executor:
                 worker_checked_cnt += 1
                 loop = asyncio.get_running_loop()
                 alive, latency, colo, reason, is_net_err, profile = await loop.run_in_executor(
@@ -592,14 +601,20 @@ async def verify_proxyips(
                         ip, port, connect_timeout=timeout, http_timeout=http_timeout
                     )
                 elif alive:
-                    exit_ip = profile.get("exit_ip", "")
-                    exit_ipv6 = profile.get("exit_ipv6", "")
-                    exit_asn = profile.get("exit_asn", "")
-                    exit_isp = profile.get("exit_isp", "")
-                    if exit_ip:
-                        row["exit_ip"] = exit_ip
-                    if exit_ipv6:
+                    exit_ip = str(profile.get("exit_ip") or "").strip()
+                    exit_ipv6 = str(profile.get("exit_ipv6") or "").strip()
+                    exit_asn = str(profile.get("exit_asn") or "").strip()
+                    exit_isp = str(profile.get("exit_isp") or "").strip()
+                    old_exits = (
+                        str(row.get("exit_ip") or "").strip(),
+                        str(row.get("exit_ipv6") or "").strip(),
+                    )
+                    if exit_ip or exit_ipv6:
+                        row["exit_ip"] = exit_ip or exit_ipv6
                         row["exit_ipv6"] = exit_ipv6
+                        if (row["exit_ip"], row["exit_ipv6"]) != old_exits and not exit_asn:
+                            row["exit_asn"] = ""
+                            row["exit_isp"] = ""
                     p_city = str(profile.get("city") or "").strip()
                     raw_p_country = str(profile.get("country") or "").strip()
                     p_cc = get_country_code(raw_p_country) or raw_p_country
@@ -814,7 +829,7 @@ async def async_main(args):
     check_concurrency = getattr(args, "check_concurrency", CHECK_CONCURRENCY)
     check_executor = None
 
-    need_worker_cnt = sum(1 for r in rows if not _has_complete_profile(r, ip_cache))
+    need_worker_cnt = sum(1 for r in rows if _needs_external_exit_verification(r, ip_cache))
     if endpoint and need_worker_cnt == 0:
         log.info(
             "所有 %d 条存量节点均已具备完整出口画像，跳过外部端点健康探针，100%% 采用本地原生 TLS 穿透质检（0 消耗 Worker 额度）",

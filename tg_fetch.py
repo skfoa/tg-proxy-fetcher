@@ -319,6 +319,8 @@ PROXIFLY_HTTPS_URLS = _parse_proxifly_https_urls()
 
 DEFAULT_PROXYIP_ZIP_URLS = [
     "https://zip.cm.edu.kg.cmliussss.net/all.json",
+    "https://raw.githubusercontent.com/Xiaobei09/proxyip/main/data/valid/all.json",
+    "https://github.cmliussss.net/raw.githubusercontent.com/Xiaobei09/proxyip/main/data/valid/all.json",
 ]
 
 
@@ -1451,33 +1453,157 @@ def fetch_proxifly_https_proxies(
     return total_added
 
 
-def fetch_zip_proxyips(
-    zip_urls: list[str],
+_RE_IATA_COLO = re.compile(r"^[A-Z]{3}$")
+_RE_GH_RAW_OWNER_REPO = re.compile(r"(?:^|/)raw\.githubusercontent\.com/([^/\s]+)/([^/\s]+)/")
+_RE_JSDELIVR_OWNER_REPO = re.compile(r"cdn\.jsdelivr\.net/gh/([^/\s]+)/([^/\s@/]+)(?:@|/|(?=$))")
+
+
+def _group_proxyip_json_sources(zip_urls: list[str]) -> list[tuple[str, list[str]]]:
+    """按规范来源标签分组聚合 JSON URL：同组多镜像并发竞速，不同来源顺序独立抓取。"""
+    groups: list[tuple[str, list[str]]] = []
+    index_by_tag: dict[str, int] = {}
+    for raw_url in zip_urls or []:
+        u = str(raw_url or "").strip()
+        if not u:
+            continue
+        tag = _channel_tag_for_url(u)
+        if tag not in index_by_tag:
+            index_by_tag[tag] = len(groups)
+            groups.append((tag, [u]))
+        else:
+            urls = groups[index_by_tag[tag]][1]
+            if u not in urls:
+                urls.append(u)
+    return groups
+
+
+def _should_keep_json_proxyip_record(item: dict) -> bool:
+    """
+    基于通用 JSON 字段的高纯度前置筛选：
+    - 无 `type` 键的通用源（如 cmliussss）保持全量放行。
+    - 带 `type` 键的源：丢弃 `type=None` 未定性/DC/PROXY，仅放行 MOB 与 RES 中的 V4/DS 或高信誉 (`rep >= 95` 且 `cn=True`)。
+    """
+    if "type" not in item:
+        return True
+    raw_type = str(item.get("type") or "").strip().upper()
+    if raw_type == "MOB":
+        return True
+    if raw_type == "RES":
+        family = str(item.get("family") or "").strip().upper()
+        if family in ("V4", "DS"):
+            return True
+        return safe_int(item.get("rep"), 0) >= 95 and item.get("cn") is True
+    return False
+
+
+def _extract_json_record_ports(raw_port) -> list[int]:
+    """安全提取并去重 JSON 节点条目中的合法端口列表。"""
+    if isinstance(raw_port, list):
+        candidates = [safe_int(p, 0) for p in raw_port]
+    elif isinstance(raw_port, (int, str)):
+        candidates = [safe_int(raw_port, 0)]
+    else:
+        candidates = [443]
+    seen: set[int] = set()
+    ports: list[int] = []
+    for p in candidates:
+        if 1 <= p <= 65535 and p not in seen:
+            seen.add(p)
+            ports.append(p)
+    return ports
+
+
+def _extract_json_record_exits(item: dict, meta: dict, real_exit: dict) -> tuple[str, str]:
+    """
+    从 meta / item / real_exit 中统一提取真实出口 IP，严格按 IPv4/IPv6 校验分流，
+    避免上游把同个单栈 IP 同时写入 v4 与 v6 字段时引发类型错乱。
+    返回: (exit_ip, exit_ipv6)
+    """
+    cand_ips: list[str] = []
+    seen_raw: set[str] = set()
+    for raw_field in (
+        meta.get("clientIps"),
+        meta.get("client_ips"),
+        meta.get("clientIpv4"),
+        meta.get("client_ipv4"),
+        meta.get("clientIp"),
+        meta.get("client_ip"),
+        meta.get("clientIpv6"),
+        meta.get("client_ipv6"),
+        item.get("clientIp"),
+        item.get("client_ip"),
+        real_exit.get("v4"),
+        real_exit.get("v6"),
+        real_exit.get("ip"),
+        real_exit.get("ips"),
+    ):
+        if raw_field:
+            for ip_item in extract_ips(raw_field):
+                if ip_item not in seen_raw:
+                    seen_raw.add(ip_item)
+                    cand_ips.append(ip_item)
+    v4_candidates = [cip for cip in cand_ips if is_valid_ipv4(cip)]
+    v6_candidates = [cip for cip in cand_ips if is_valid_ipv6(cip)]
+    exit_v4 = v4_candidates[0] if v4_candidates else ""
+    exit_v6 = v6_candidates[0] if v6_candidates else ""
+    return (exit_v4 or exit_v6), exit_v6
+
+
+def _extract_json_record_colo_and_location(
+    item: dict,
+    meta: dict,
+    real_exit: dict,
+    target_ip: str,
+    local_ip_cache: dict[str, dict],
+) -> tuple[str, str]:
+    """安全提取 3 位大写机场码 colo 与规范 cf_location（绝不泄露上游 'ALL'/'-' 伪地区标签）。"""
+    re_geo = real_exit.get("geo") if isinstance(real_exit.get("geo"), dict) else {}
+    colo_obj = meta.get("colo")
+    if isinstance(colo_obj, dict):
+        raw_colo = str(colo_obj.get("iata") or "").strip().upper()
+    elif colo_obj:
+        raw_colo = str(colo_obj).strip().upper()
+    else:
+        raw_colo = str(re_geo.get("colo") or "").strip().upper()
+    colo = raw_colo if _RE_IATA_COLO.fullmatch(raw_colo) else ""
+
+    loc_parts: list[str] = []
+    for part in (
+        meta.get("continent_cn"),
+        meta.get("country_cn") or meta.get("country"),
+        meta.get("city") or meta.get("region"),
+    ):
+        p_str = str(part or "").strip()
+        if p_str and p_str != "-" and p_str not in loc_parts:
+            loc_parts.append(p_str)
+    if loc_parts:
+        return colo, " · ".join(loc_parts)
+
+    cache_country = (local_ip_cache.get(target_ip) or {}).get("country") if isinstance(local_ip_cache.get(target_ip), dict) else ""
+    cc_code = ""
+    for cand_cc in (re_geo.get("country"), item.get("exit"), cache_country):
+        c_u = str(cand_cc or "").strip().upper()
+        if len(c_u) == 2 and c_u.isalpha() and c_u not in ("ALL", "UN"):
+            cc_code = c_u
+            break
+    if not cc_code:
+        return colo, ""
+
+    c_name = COUNTRY_NAME_MAP.get(cc_code, cc_code)
+    geo_parts = [c_name]
+    city_str = str(re_geo.get("city") or "").strip()
+    if city_str and city_str.upper() not in ("-", "ALL", "UN", cc_code) and city_str != c_name:
+        geo_parts.append(city_str)
+    return colo, " · ".join(geo_parts)
+
+
+def _fetch_json_proxyip_group(
+    src_tag: str,
+    mirror_urls: list[str],
     proxy: str,
-    tombstone: dict[str, int],
-    scraped_proxyips: dict[str, dict],
-    timeout: float = 30.0,
-    ip_cache: dict[str, dict] | None = None,
-) -> tuple[int, list[dict]]:
-    """
-    拉取外部 ProxyIP 在线归档聚合源 (如 all.json)，
-    采用【多镜像并发竞速机制】(Concurrent Racing)：同时向所有候选镜像发起请求，最快返回合法数据的镜像胜出。
-    【核心收录策略】：
-      - 严格只收录非机房节点（ISP 宽带、高校教育网、政务网、商业企业专线/金融），
-        net_type == 'datacenter' 的常规机房节点直接过滤剔除。
-      - 自动过滤墓地黑名单、自动提取国家/城市/colo 等详细位置信息。
-      - 动态发现并汇流未收录在权威库中的自治系统 (ASN)。
-    返回: (有效新增 ProxyIP 条数, 未收录 ASN 列表)
-    """
-    if not zip_urls:
-        return 0, []
-
-    log.info("-" * 50)
-    log.info("开始拉取外部 ProxyIP 聚合源: %d 个候选镜像 (并发竞速模式, 严控只收录非机房)", len(zip_urls))
-
-    success_url = ""
-    data = []
-
+    timeout: float,
+) -> tuple[str, list]:
+    """对同源多镜像执行并发竞速拉取（单源直拉），返回 (胜出URL, 原始列表)。"""
     def _fetch_single_zip_mirror(u: str) -> tuple[str, list]:
         txt = fetch_web_page(u, proxy=proxy, timeout=int(timeout))
         if not txt:
@@ -1489,239 +1615,365 @@ def fetch_zip_proxyips(
             raise ValueError("返回 JSON 无有效节点数据列表")
         return u, parsed
 
-    if len(zip_urls) == 1:
-        u = zip_urls[0]
+    if len(mirror_urls) == 1:
+        u = mirror_urls[0]
         try:
             t0 = time.time()
             success_url, data = _fetch_single_zip_mirror(u)
-            log.info("单源拉取 ProxyIP 成功: %s (耗时 %.2fs, 原始记录数 %d)", u, time.time() - t0, len(data))
+            log.info("单源拉取 ProxyIP [%s] 成功: %s (耗时 %.2fs, 原始记录数 %d)", src_tag, u, time.time() - t0, len(data))
+            return success_url, data
         except Exception as e:
-            log.warning("单源拉取 ProxyIP 失败: %s (%s)", u, e)
-    else:
-        t_start = time.time()
-        executor = ThreadPoolExecutor(max_workers=min(len(zip_urls), 8), thread_name_prefix="proxyip-zip-race")
-        try:
-            future_to_url = {executor.submit(_fetch_single_zip_mirror, u): u for u in zip_urls}
-            for future in as_completed(future_to_url):
-                cand_url = future_to_url[future]
-                try:
-                    cand_url, cand_data = future.result()
-                    success_url = cand_url
-                    data = cand_data
-                    cost = time.time() - t_start
-                    log.info(
-                        "🏆 ProxyIP 聚合源镜像并发竞速胜出: %s (耗时 %.2fs, 原始记录 %d 条), 领先并率先采用！",
-                        success_url,
-                        cost,
-                        len(data),
-                    )
-                    break
-                except Exception as e:
-                    log.debug("候选镜像 %s 竞速未达标或较慢: %s", cand_url, e)
-        finally:
-            executor.shutdown(wait=False, cancel_futures=True)
+            log.warning("单源拉取 ProxyIP [%s] 失败: %s (%s)", src_tag, u, e)
+            return "", []
 
-    if not data:
-        log.warning("所有 ProxyIP 聚合源镜像竞速拉取均未成功返回有效数据，跳过本次拉取")
+    t_start = time.time()
+    executor = ThreadPoolExecutor(max_workers=min(len(mirror_urls), 8), thread_name_prefix="proxyip-zip-race")
+    try:
+        future_to_url = {executor.submit(_fetch_single_zip_mirror, u): u for u in mirror_urls}
+        for future in as_completed(future_to_url):
+            cand_url = future_to_url[future]
+            try:
+                success_url, cand_data = future.result()
+                cost = time.time() - t_start
+                log.info(
+                    "🏆 ProxyIP [%s] 镜像并发竞速胜出: %s (耗时 %.2fs, 原始记录 %d 条), 领先并率先采用！",
+                    src_tag,
+                    success_url,
+                    cost,
+                    len(cand_data),
+                )
+                return success_url, cand_data
+            except Exception as e:
+                log.debug("候选镜像 %s 竞速未达标或较慢: %s", cand_url, e)
+    finally:
+        executor.shutdown(wait=False, cancel_futures=True)
+    log.warning("ProxyIP [%s] 所有 %d 个候选镜像竞速拉取均失败，跳过该源", src_tag, len(mirror_urls))
+    return "", []
+
+
+def fetch_zip_proxyips(
+    zip_urls: list[str],
+    proxy: str,
+    tombstone: dict[str, int],
+    scraped_proxyips: dict[str, dict],
+    timeout: float = 30.0,
+    ip_cache: dict[str, dict] | None = None,
+    existing_proxyips: dict | None = None,
+    existing_scan_ips: dict | None = None,
+) -> tuple[int, list[dict]]:
+    """
+    拉取外部 ProxyIP 在线 JSON 聚合源（支持按来源标签自动分组，组内多镜像并发竞速、组间独立聚合）：
+      - 对带 `type` 标签的源执行高纯度前置筛选（仅保留 MOB 与 V4/DS/高信誉 RES）。
+      - 严格遵循「出口即正义」：正确解析 real_exit / clientIps 并防错配校验 IPv4/IPv6，
+        对无 ASN 源的纯新增节点批量补全入/出口 ASN 画像，未收录 ASN 前置权威定性入库。
+      - 拒收 Cloudflare 入口与 WARP/云主机出口，仅收录非机房精品 ProxyIP。
+    返回: (有效新增 ProxyIP 条数, 未收录 ASN 列表)
+    """
+    source_groups = _group_proxyip_json_sources(zip_urls)
+    if not source_groups:
         return 0, []
 
-    log.info("成功采用 %s 的 ProxyIP 聚合源数据: %d 条原始记录", success_url, len(data))
+    log.info("-" * 50)
+    log.info("开始拉取外部 ProxyIP JSON 聚合源: 共 %d 个来源组 (严控只收录非机房)", len(source_groups))
 
+    cache_path = _ip_cache_path()
+    local_ip_cache = ip_cache if isinstance(ip_cache, dict) else load_ip_cache(filepath=cache_path)
+    existing_proxyips = existing_proxyips or {}
+    existing_scan_ips = existing_scan_ips or {}
     now_bjt = datetime.now(TZ_BJT).strftime("%Y-%m-%d %H:%M:%S")
     total_added = 0
-    dc_filtered = 0
     unrecorded_asns_map: dict[str, dict] = {}
-    local_ip_cache = ip_cache if isinstance(ip_cache, dict) else load_ip_cache()
 
-    # 预先收集候选节点中未收录的 ASN 并执行批量在线探针定性入库，避免新 ASN 因默认安全降级为 datacenter 而被提前误滤
-    pre_enrich_map: dict[str, dict] = {}
-    for item in data:
-        if not isinstance(item, dict):
-            continue
-        ip = str(item.get("ip") or "").strip()
-        raw_port = item.get("port")
-        if isinstance(raw_port, list):
-            ports = [safe_int(p, 0) for p in raw_port]
-        elif isinstance(raw_port, (int, str)):
-            ports = [safe_int(raw_port, 0)]
-        else:
-            ports = [443]
-        ports = [p for p in ports if 1 <= p <= 65535]
-        if not ip or not ports or not is_valid_host(ip):
-            continue
-        valid_ports = [p for p in ports if not is_tombstoned(f"{ip}:{p}", tombstone)]
-        if not valid_ports:
-            continue
-        meta = item.get("meta") if isinstance(item.get("meta"), dict) else {}
-        raw_asn = str(meta.get("asn") or item.get("asn") or "").strip()
-        raw_isp = str(meta.get("asOrganization") or meta.get("isp") or item.get("asOrganization") or item.get("isp") or "").strip()
-        asn_code = _extract_asn_code(raw_asn, raw_isp)
-        if is_cloudflare_ingress(ip, asn_code, raw_isp):
-            continue
-        if asn_code and not is_asn_recorded(asn_code):
-            if asn_code not in pre_enrich_map:
-                pre_enrich_map[asn_code] = {"asn": asn_code, "isp": raw_isp, "org": raw_isp, "ip": ip, "count": 0}
-            pre_enrich_map[asn_code]["count"] += len(valid_ports)
-
-    if pre_enrich_map:
-        log.info("外部 ProxyIP 聚合源发现 %d 个未收录候选 ASN，前置执行权威探针定性入库...", len(pre_enrich_map))
-        auto_enrich_and_save_asns(list(pre_enrich_map.values()), proxy=proxy)
-        for asn_code, p_item in pre_enrich_map.items():
-            if is_asn_recorded(asn_code):
-                auth_org = ASN_TO_PROVIDER.get(asn_code) or p_item.get("org") or p_item.get("isp") or ""
-                unrecorded_asns_map[asn_code] = {
-                    "asn": asn_code,
-                    "org": auth_org,
-                    "isp": auth_org,
-                    "ip": p_item.get("ip", ""),
-                    "net_type": classify_asn(asn_code, auth_org),
-                    "count": max(1, safe_int(p_item.get("count"), 1)),
-                    "already_enriched": True,
-                }
-
-    for item in data:
-        if not isinstance(item, dict):
-            continue
-        ip = str(item.get("ip") or "").strip()
-        raw_port = item.get("port")
-        if isinstance(raw_port, list):
-            ports = [safe_int(p, 0) for p in raw_port]
-        elif isinstance(raw_port, (int, str)):
-            ports = [safe_int(raw_port, 0)]
-        else:
-            ports = [443]
-        ports = [p for p in ports if 1 <= p <= 65535]
-        if not ip or not ports or not is_valid_host(ip):
+    for src_tag, mirror_urls in source_groups:
+        success_url, data = _fetch_json_proxyip_group(src_tag, mirror_urls, proxy, timeout)
+        if not data:
             continue
 
-        meta = item.get("meta") if isinstance(item.get("meta"), dict) else {}
-        cand_ips = extract_ips([
-            meta.get("clientIps"),
-            meta.get("client_ips"),
-            meta.get("clientIpv4"),
-            meta.get("client_ipv4"),
-            meta.get("clientIp"),
-            meta.get("client_ip"),
-            meta.get("clientIpv6"),
-            meta.get("client_ipv6"),
-            item.get("clientIp"),
-            item.get("client_ip"),
-        ])
-        v4_candidates = [cip for cip in cand_ips if is_valid_ipv4(cip)]
-        v6_candidates = [cip for cip in cand_ips if is_valid_ipv6(cip)]
-        exit_v4 = v4_candidates[0] if v4_candidates else ""
-        exit_v6 = v6_candidates[0] if v6_candidates else ""
-        exit_ip = exit_v4 or exit_v6
-        exit_ipv6 = exit_v6
+        # Pass 1: 高纯度前置筛选、同源 ip:port 去重、提取真实出口 IP 与入口/出口 Cloudflare 拦截
+        candidates: list[dict] = []
+        seen_source_candidates: dict[str, dict] = {}
+        type_filtered = 0
+        existing_skipped = 0
+        cf_filtered = 0
+        tomb_filtered = 0
+        dc_filtered = 0
+        source_added = 0
 
-        raw_asn = str(meta.get("asn") or item.get("asn") or "").strip()
-        raw_isp = str(meta.get("asOrganization") or meta.get("isp") or item.get("asOrganization") or item.get("isp") or "").strip()
-        asn_code = _extract_asn_code(raw_asn, raw_isp)
-
-        cached_ing_code, cached_ing_isp = resolve_authoritative_cache_asn(local_ip_cache, ip)
-        if cached_ing_code:
-            asn_code = cached_ing_code
-            raw_isp = cached_ing_isp or raw_isp
-
-        # 优先采用本地权威对照表（含刚通过 IPinfo 探针入库的官方标准 ISP），自动补全或修正上游偏差的 asOrganization
-        if asn_code and asn_code in ASN_TO_PROVIDER and ASN_TO_PROVIDER[asn_code]:
-            raw_isp = ASN_TO_PROVIDER[asn_code]
-
-        # 核心策略：拒绝 Cloudflare 入口，严格只收录非机房，常规 datacenter 机房节点直接过滤剔除
-        net_type = classify_asn(asn_code, raw_isp)
-        if net_type == "datacenter" or is_cloudflare_ingress(ip, asn_code, raw_isp):
-            dc_filtered += 1
-            continue
-
-        has_separate_exit = bool((exit_ip and exit_ip != ip) or (exit_ipv6 and exit_ipv6 != ip))
-        sep_exit_asn = ""
-        sep_exit_isp = ""
-        eff_net_type = net_type
-        if has_separate_exit:
-            if (exit_ip and is_cloudflare_ingress(exit_ip, "", "")) or (exit_ipv6 and is_cloudflare_ingress(exit_ipv6, "", "")):
-                dc_filtered += 1
+        for item in data:
+            if not isinstance(item, dict):
                 continue
-            cached_ex_code, cached_ex_isp = resolve_authoritative_cache_asn(local_ip_cache, exit_ip, exit_ipv6)
-            if cached_ex_code:
-                eff_exit_nt = classify_asn(cached_ex_code, cached_ex_isp)
-                if eff_exit_nt == "datacenter" or is_cloudflare_asn_or_isp(cached_ex_code, cached_ex_isp):
-                    dc_filtered += 1
+            if not _should_keep_json_proxyip_record(item):
+                type_filtered += 1
+                continue
+            ip = str(item.get("ip") or "").strip()
+            ports = _extract_json_record_ports(item.get("port"))
+            if not ip or not ports or not is_valid_host(ip):
+                continue
+
+            meta = item.get("meta") if isinstance(item.get("meta"), dict) else {}
+            real_exit = item.get("real_exit") if isinstance(item.get("real_exit"), dict) else {}
+            raw_asn = str(meta.get("asn") or item.get("asn") or "").strip()
+            raw_isp = str(meta.get("asOrganization") or meta.get("isp") or item.get("asOrganization") or item.get("isp") or "").strip()
+            ing_code = _extract_asn_code(raw_asn, raw_isp)
+
+            exit_ip, exit_ipv6 = _extract_json_record_exits(item, meta, real_exit)
+            if (
+                is_cloudflare_ingress(ip, ing_code, raw_isp, ip_cache=local_ip_cache)
+                or (exit_ip and is_cloudflare_ingress(exit_ip, "", "", ip_cache=local_ip_cache))
+                or (exit_ipv6 and is_cloudflare_ingress(exit_ipv6, "", "", ip_cache=local_ip_cache))
+            ):
+                cf_filtered += 1
+                continue
+
+            valid_ports: list[int] = []
+            for p in ports:
+                key = f"{ip}:{p}"
+                if key in seen_source_candidates:
+                    prev = seen_source_candidates[key]
+                    if exit_ip and not prev["exit_ip"] and len(prev["ports"]) == 1:
+                        prev["exit_ip"] = exit_ip
+                        prev["exit_ipv6"] = exit_ipv6
+                        prev["real_exit"] = real_exit
+                        if item.get("exit") and not prev["item"].get("exit"):
+                            prev["item"] = item
                     continue
-                sep_exit_asn = format_asn_isp(cached_ex_code, cached_ex_isp)
-                sep_exit_isp = cached_ex_isp
-                eff_net_type = eff_exit_nt
+                if is_tombstoned(key, tombstone):
+                    tomb_filtered += 1
+                    continue
+                if not raw_asn and (
+                    key in existing_proxyips
+                    or key in existing_scan_ips
+                    or key in scraped_proxyips
+                ):
+                    existing_skipped += 1
+                    continue
+                valid_ports.append(p)
 
-        colo_obj = meta.get("colo")
-        if isinstance(colo_obj, dict):
-            colo = str(colo_obj.get("iata") or "").strip().upper()
-        else:
-            colo = str(colo_obj or "").strip().upper()
-
-        # 规范地理层级顺序：大洲 · 国家 · 城市/地区
-        loc_parts = []
-        for part in (
-            meta.get("continent_cn"),
-            meta.get("country_cn") or meta.get("country"),
-            meta.get("city") or meta.get("region"),
-        ):
-            p_str = str(part or "").strip()
-            if p_str and p_str != "-" and p_str not in loc_parts:
-                loc_parts.append(p_str)
-        cf_location = " · ".join(loc_parts)
-
-        formatted_asn = format_asn_isp(asn_code or raw_asn, raw_isp)
-
-        for port in ports:
-            key = f"{ip}:{port}"
-            if is_tombstoned(key, tombstone):
+            if not valid_ports:
                 continue
 
-            tls = "true" if port in (443, 8443, 2053, 2083, 2087, 2096) else "false"
-            proxyip_item = {
+            cand = {
+                "item": item,
+                "meta": meta,
+                "real_exit": real_exit,
                 "ip": ip,
-                "port": str(port),
-                "tls": tls,
-                "delay_ms": 0,
-                "speed_kbs": 0,
-                "colo": colo,
-                "cf_location": cf_location,
-                "isp": raw_isp,
-                "asn": formatted_asn,
-                "raw_asn": asn_code,
+                "ports": valid_ports,
+                "raw_asn": raw_asn,
+                "raw_isp": raw_isp,
+                "ing_code": ing_code,
                 "exit_ip": exit_ip,
                 "exit_ipv6": exit_ipv6,
-                "exit_asn": sep_exit_asn if has_separate_exit else (formatted_asn if (exit_ip or exit_ipv6) else ""),
-                "exit_isp": sep_exit_isp if has_separate_exit else (raw_isp if (exit_ip or exit_ipv6) else ""),
-                "first_seen": now_bjt,
-                "channel": "@cmliussss_all",
-                "fail_count": 0,
-                "net_type": eff_net_type,
             }
+            candidates.append(cand)
+            for p in valid_ports:
+                seen_source_candidates[f"{ip}:{p}"] = cand
 
-            if key not in scraped_proxyips:
-                scraped_proxyips[key] = proxyip_item
-                total_added += 1
-                # 兜底收集尚未收录的候选 ASN (已前置入库的 ASN 已在 pre_enrich_map 阶段完整登记)
-                if asn_code and asn_code not in unrecorded_asns_map and not is_asn_recorded(asn_code, raw_isp):
+        if not candidates:
+            log.info(
+                "外部 ProxyIP 源 [%s] 无新候选需处理 (类型筛选 %d, 已有跳过 %d, CF 拦截 %d, 墓地 %d)",
+                src_tag, type_filtered, existing_skipped, cf_filtered, tomb_filtered,
+            )
+            continue
+
+        # Pass 2: 仅对上游未提供 ASN 的纯新增记录，按需批量在线补全入/出口 IP 画像
+        missing_ips: list[str] = []
+        missing_seen: set[str] = set()
+        for c in candidates:
+            if c["raw_asn"]:
+                continue
+            for check_ip in (c["ip"], c["exit_ip"], c["exit_ipv6"]):
+                if not check_ip or check_ip in missing_seen or not is_valid_public_ip(check_ip):
+                    continue
+                ent = local_ip_cache.get(check_ip)
+                if isinstance(ent, dict) and ent.get("asn") and ent.get("country"):
+                    continue
+                missing_seen.add(check_ip)
+                missing_ips.append(check_ip)
+
+        if missing_ips:
+            log.info("外部 ProxyIP 源 [%s] 发现 %d 个缺失缓存公网 IP，启动批量 ASN 在线补全...", src_tag, len(missing_ips))
+            batch_res = resolve_asn_batch_online(missing_ips, persist=True, cache_path=cache_path) or {}
+            disk_cache = load_ip_cache(filepath=cache_path)
+            for mip in missing_ips:
+                if mip in disk_cache and isinstance(disk_cache[mip], dict):
+                    local_ip_cache[mip] = disk_cache[mip]
+                elif mip in batch_res and batch_res[mip] and batch_res[mip][0]:
+                    b_asn, b_isp = batch_res[mip]
+                    b_cc = pop_online_country(mip) or ""
+                    local_ip_cache[mip] = {
+                        "asn": b_asn,
+                        "isp": b_isp,
+                        "net_type": classify_asn(b_asn, b_isp),
+                        "country": get_country_code(b_cc) or b_cc,
+                    }
+
+        # Pass 3: 前置定性入/出口未收录 ASN，确保后续 DC 过滤不误杀新收录 ISP
+        pre_enrich_map: dict[str, dict] = {}
+        for c in candidates:
+            ip = c["ip"]
+            ex_ip = c["exit_ip"]
+            ex_ipv6 = c["exit_ipv6"]
+            n_ports = len(c["ports"])
+            c_ing_code, c_ing_isp = resolve_authoritative_cache_asn(local_ip_cache, ip)
+            eff_ing_code = c_ing_code or c["ing_code"]
+            eff_ing_isp = c_ing_isp or c["raw_isp"]
+            if eff_ing_code and not is_cloudflare_asn_or_isp(eff_ing_code, eff_ing_isp) and not is_asn_recorded(eff_ing_code):
+                if eff_ing_code not in pre_enrich_map:
+                    pre_enrich_map[eff_ing_code] = {"asn": eff_ing_code, "isp": eff_ing_isp, "org": eff_ing_isp, "ip": ip, "count": 0}
+                pre_enrich_map[eff_ing_code]["count"] += n_ports
+            has_sep = bool((ex_ip and ex_ip != ip) or (ex_ipv6 and ex_ipv6 != ip))
+            if has_sep:
+                c_ex_code, c_ex_isp = resolve_authoritative_cache_asn(local_ip_cache, ex_ip, ex_ipv6)
+                if c_ex_code and not is_cloudflare_asn_or_isp(c_ex_code, c_ex_isp) and not is_asn_recorded(c_ex_code):
+                    if c_ex_code not in pre_enrich_map:
+                        pre_enrich_map[c_ex_code] = {"asn": c_ex_code, "isp": c_ex_isp, "org": c_ex_isp, "ip": ex_ip or ex_ipv6, "count": 0}
+                    pre_enrich_map[c_ex_code]["count"] += n_ports
+
+        if pre_enrich_map:
+            log.info("外部 ProxyIP 源 [%s] 发现 %d 个未收录候选 ASN，前置执行权威探针定性入库...", src_tag, len(pre_enrich_map))
+            auto_enrich_and_save_asns(list(pre_enrich_map.values()), proxy=proxy)
+            for asn_code, p_item in pre_enrich_map.items():
+                if is_asn_recorded(asn_code):
+                    auth_org = ASN_TO_PROVIDER.get(asn_code) or p_item.get("org") or p_item.get("isp") or ""
                     unrecorded_asns_map[asn_code] = {
                         "asn": asn_code,
-                        "org": raw_isp,
-                        "isp": raw_isp,
-                        "ip": ip,
-                        "net_type": net_type,
-                        "count": 1,
-                        "already_enriched": False,
+                        "org": auth_org,
+                        "isp": auth_org,
+                        "ip": p_item.get("ip", ""),
+                        "net_type": classify_asn(asn_code, auth_org),
+                        "count": max(1, safe_int(p_item.get("count"), 1)),
+                        "already_enriched": True,
                     }
-                elif asn_code and asn_code in unrecorded_asns_map and not unrecorded_asns_map[asn_code].get("already_enriched"):
-                    unrecorded_asns_map[asn_code]["count"] += 1
-            elif isinstance(scraped_proxyips[key], dict):
-                for mk in ("colo", "cf_location", "isp", "asn", "net_type", "exit_ip", "exit_ipv6", "exit_asn", "exit_isp", "raw_asn"):
-                    if proxyip_item.get(mk) and not scraped_proxyips[key].get(mk):
-                        scraped_proxyips[key][mk] = proxyip_item[mk]
+
+        # Pass 4: 出口优先裁决非机房准入，并标准化填充 17 列结构
+        for c in candidates:
+            item = c["item"]
+            meta = c["meta"]
+            real_exit = c["real_exit"]
+            ip = c["ip"]
+            ports = c["ports"]
+            raw_asn = c["raw_asn"]
+            raw_isp = c["raw_isp"]
+            asn_code = c["ing_code"]
+            exit_ip = c["exit_ip"]
+            exit_ipv6 = c["exit_ipv6"]
+
+            cached_ing_code, cached_ing_isp = resolve_authoritative_cache_asn(local_ip_cache, ip)
+            if cached_ing_code:
+                asn_code = cached_ing_code
+                raw_isp = cached_ing_isp or raw_isp
+            if asn_code and asn_code in ASN_TO_PROVIDER and ASN_TO_PROVIDER[asn_code]:
+                raw_isp = ASN_TO_PROVIDER[asn_code]
+
+            if is_cloudflare_ingress(ip, asn_code, raw_isp, ip_cache=local_ip_cache):
+                cf_filtered += 1
+                continue
+
+            has_separate_exit = bool((exit_ip and exit_ip != ip) or (exit_ipv6 and exit_ipv6 != ip))
+            sep_exit_asn = ""
+            sep_exit_isp = ""
+            eff_asn_code = asn_code
+            eff_isp = raw_isp
+
+            if has_separate_exit:
+                if (
+                    (exit_ip and is_cloudflare_ingress(exit_ip, "", "", ip_cache=local_ip_cache))
+                    or (exit_ipv6 and is_cloudflare_ingress(exit_ipv6, "", "", ip_cache=local_ip_cache))
+                ):
+                    dc_filtered += 1
+                    continue
+                cached_ex_code, cached_ex_isp = resolve_authoritative_cache_asn(local_ip_cache, exit_ip, exit_ipv6)
+                if cached_ex_code:
+                    if cached_ex_code in ASN_TO_PROVIDER and ASN_TO_PROVIDER[cached_ex_code]:
+                        cached_ex_isp = ASN_TO_PROVIDER[cached_ex_code]
+                    eff_exit_nt = classify_asn(cached_ex_code, cached_ex_isp)
+                    if eff_exit_nt == "datacenter" or is_cloudflare_asn_or_isp(cached_ex_code, cached_ex_isp):
+                        dc_filtered += 1
+                        continue
+                    sep_exit_asn = format_asn_isp(cached_ex_code, cached_ex_isp)
+                    sep_exit_isp = cached_ex_isp
+                    eff_net_type = eff_exit_nt
+                    eff_asn_code = cached_ex_code
+                    eff_isp = cached_ex_isp
+                else:
+                    ing_net_type = classify_asn(asn_code, raw_isp)
+                    if ing_net_type == "datacenter":
+                        dc_filtered += 1
+                        continue
+                    eff_net_type = ing_net_type
+            else:
+                ing_net_type = classify_asn(asn_code, raw_isp)
+                if ing_net_type == "datacenter":
+                    dc_filtered += 1
+                    continue
+                eff_net_type = ing_net_type
+
+            colo, cf_location = _extract_json_record_colo_and_location(
+                item, meta, real_exit, exit_ip or ip, local_ip_cache
+            )
+            formatted_asn = format_asn_isp(asn_code or raw_asn, raw_isp)
+
+            for port in ports:
+                key = f"{ip}:{port}"
+                if is_tombstoned(key, tombstone):
+                    continue
+
+                tls = "false" if port in _PLAIN_HTTP_PORTS else "true"
+                proxyip_item = {
+                    "ip": ip,
+                    "port": str(port),
+                    "tls": tls,
+                    "delay_ms": 0,
+                    "speed_kbs": 0,
+                    "colo": colo,
+                    "cf_location": cf_location,
+                    "isp": raw_isp,
+                    "asn": formatted_asn,
+                    "raw_asn": asn_code,
+                    "exit_ip": exit_ip,
+                    "exit_ipv6": exit_ipv6,
+                    "exit_asn": sep_exit_asn if has_separate_exit else (formatted_asn if (exit_ip or exit_ipv6) else ""),
+                    "exit_isp": sep_exit_isp if has_separate_exit else (raw_isp if (exit_ip or exit_ipv6) else ""),
+                    "first_seen": now_bjt,
+                    "channel": src_tag,
+                    "fail_count": 0,
+                    "net_type": eff_net_type,
+                }
+
+                if key not in scraped_proxyips:
+                    scraped_proxyips[key] = proxyip_item
+                    source_added += 1
+                    total_added += 1
+                    if eff_asn_code and eff_asn_code not in unrecorded_asns_map and not is_asn_recorded(eff_asn_code, eff_isp):
+                        unrecorded_asns_map[eff_asn_code] = {
+                            "asn": eff_asn_code,
+                            "org": eff_isp,
+                            "isp": eff_isp,
+                            "ip": (exit_ip or exit_ipv6 or ip) if has_separate_exit else ip,
+                            "net_type": eff_net_type,
+                            "count": 1,
+                            "already_enriched": False,
+                        }
+                    elif eff_asn_code and eff_asn_code in unrecorded_asns_map and not unrecorded_asns_map[eff_asn_code].get("already_enriched"):
+                        unrecorded_asns_map[eff_asn_code]["count"] += 1
+                elif isinstance(scraped_proxyips[key], dict):
+                    for mk in ("colo", "cf_location", "isp", "asn", "net_type", "exit_ip", "exit_ipv6", "exit_asn", "exit_isp", "raw_asn"):
+                        if proxyip_item.get(mk) and not scraped_proxyips[key].get(mk):
+                            scraped_proxyips[key][mk] = proxyip_item[mk]
+
+        log.info(
+            "外部 ProxyIP 源 [%s] 过滤与提取完成 (%s): 类型过滤 %d, 已有跳过 %d, CF 拦截 %d, 剔除机房 %d, 新增非机房 %d",
+            src_tag,
+            success_url,
+            type_filtered,
+            existing_skipped,
+            cf_filtered,
+            dc_filtered,
+            source_added,
+        )
 
     log.info(
-        "外部 ProxyIP 源过滤与提取完成: 剔除机房节点 %d 个, 提取非机房 ProxyIP (有效新增: %d 个), 发现未收录 ASN: %d 个",
-        dc_filtered,
+        "外部 ProxyIP JSON 聚合源全组汇总完成: 新增非机房 %d 条, 发现/定性未收录 ASN %d 个",
         total_added,
         len(unrecorded_asns_map),
     )
@@ -1769,11 +2021,23 @@ def _extract_plain_text_proxyip_endpoints(raw_text: str) -> list[tuple[str, int]
 
 
 def _channel_tag_for_url(url: str) -> str:
-    """从外部 HTTP 文本源 URL 生成简洁可溯源的 @host 来源标签。"""
+    """从外部 ProxyIP URL 生成简洁可溯源标签（如 @cmliussss_all / @owner/repo / @host）。"""
+    url_str = str(url or "").strip()
+    if not url_str:
+        return "@external_txt"
     try:
-        host = (urllib.parse.urlparse(str(url or "").strip()).hostname or "").strip().lower()
+        parsed = urllib.parse.urlparse(url_str)
+        host = (parsed.hostname or "").strip().lower()
     except Exception:
         host = ""
+    if "zip.cm.edu.kg" in host:
+        return "@cmliussss_all"
+    m_gh = _RE_GH_RAW_OWNER_REPO.search(url_str)
+    if m_gh:
+        return f"@{m_gh.group(1)}/{m_gh.group(2)}"
+    m_cdn = _RE_JSDELIVR_OWNER_REPO.search(url_str)
+    if m_cdn:
+        return f"@{m_cdn.group(1)}/{m_cdn.group(2)}"
     return f"@{host}" if host else "@external_txt"
 
 
@@ -2399,7 +2663,15 @@ def collect_external_proxyips(
     返回本阶段发现的未收录候选 ASN 列表。
     """
     unrec_all: list[dict] = []
-    _, zip_unrec = fetch_zip_proxyips(PROXYIP_ZIP_URLS, proxy, tombstone, scraped_proxyips)
+    _, zip_unrec = fetch_zip_proxyips(
+        PROXYIP_ZIP_URLS,
+        proxy,
+        tombstone,
+        scraped_proxyips,
+        ip_cache=ip_cache,
+        existing_proxyips=existing_proxyips,
+        existing_scan_ips=existing_scan_ips,
+    )
     unrec_all.extend(zip_unrec)
 
     _, _, text_unrec = fetch_text_proxyips(
