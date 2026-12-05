@@ -1,0 +1,24 @@
+[
+  {
+    "proxy": "102.130.120.40:443",
+    "ip": "102.130.120.40",
+    "port": 443,
+    "tls": true,
+    "clientIp": "102.210.243.7",
+    "clientIps": [
+      "102.210.243.7"
+    ],
+    "clientIpv4": "102.210.243.7",
+    "clientIpv6": "",
+    "dual_stack": false,
+    "country": "ZA",
+    "country_name": "南非",
+    "country_cn": "南非",
+    "country_emoji": "🇿🇦",
+    "asn": "329346",
+    "asOrganization": "Light Bridge Internet (Pty) Ltd",
+    "isp": "Light Bridge Internet (Pty) Ltd",
+    "net_type": "isp",
+    "source": "@Xiaobei09/proxyip"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "proxy": "45.5.79.37:443",
+    "ip": "45.5.79.37",
+    "port": 443,
+    "tls": true,
+    "clientIp": "45.5.79.37",
+    "clientIps": [
+      "45.5.79.37"
+    ],
+    "clientIpv4": "45.5.79.37",
+    "clientIpv6": "",
+    "dual_stack": false,
+    "country": "HN",
+    "country_name": "洪都拉斯",
+    "country_cn": "洪都拉斯",
+    "country_emoji": "🇭🇳",
+    "asn": "265680",
+    "asOrganization": "HNTELCO S.A",
+    "isp": "HNTELCO S.A",
+    "net_type": "isp",
+    "source": "@Xiaobei09/proxyip"
+  }
+]

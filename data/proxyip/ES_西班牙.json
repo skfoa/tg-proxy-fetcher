@@ -22,28 +22,6 @@
     "source": "@cmliussss_all"
   },
   {
-    "proxy": "79.112.73.59:443",
-    "ip": "79.112.73.59",
-    "port": 443,
-    "tls": true,
-    "clientIp": "79.112.73.59",
-    "clientIps": [
-      "79.112.73.59"
-    ],
-    "clientIpv4": "79.112.73.59",
-    "clientIpv6": "",
-    "dual_stack": false,
-    "country": "ES",
-    "country_name": "西班牙",
-    "country_cn": "西班牙",
-    "country_emoji": "🇪🇸",
-    "asn": "57269",
-    "asOrganization": "DIGI Spain Telecom IPv6",
-    "isp": "DIGI Spain Telecom IPv6",
-    "net_type": "isp",
-    "source": "@danfeng_chat"
-  },
-  {
     "proxy": "79.112.138.33:443",
     "ip": "79.112.138.33",
     "port": 443,
@@ -66,25 +44,25 @@
     "source": "@cmliussss_all"
   },
   {
-    "proxy": "89.128.206.51:443",
-    "ip": "89.128.206.51",
+    "proxy": "79.112.73.59:443",
+    "ip": "79.112.73.59",
     "port": 443,
     "tls": true,
-    "clientIp": "89.128.206.51",
+    "clientIp": "79.112.73.59",
     "clientIps": [
-      "89.128.206.51"
+      "79.112.73.59"
     ],
-    "clientIpv4": "89.128.206.51",
+    "clientIpv4": "79.112.73.59",
     "clientIpv6": "",
     "dual_stack": false,
     "country": "ES",
     "country_name": "西班牙",
     "country_cn": "西班牙",
     "country_emoji": "🇪🇸",
-    "asn": "12479",
-    "asOrganization": "YIF Network",
-    "isp": "YIF Network",
+    "asn": "57269",
+    "asOrganization": "DIGI Spain Telecom IPv6",
+    "isp": "DIGI Spain Telecom IPv6",
     "net_type": "isp",
-    "source": "@cmliussss_all"
+    "source": "@danfeng_chat"
   }
 ]
